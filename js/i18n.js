@@ -20,28 +20,12 @@ const translations = {
     'nav.platforms': 'Dispositivi',
     'nav.plans': 'Piani',
     'nav.download': 'Scarica',
-    'nav.focus': 'Per chi',
-    'seo.title': 'KINEVA FIT — Schede, GPS e Apple Watch',
-    'seo.description': 'Palestra, corsa GPS e workout su iPhone e Apple Watch. Personal trainer: schede per i clienti e studio. Pilates e mobilità. Di SYNAPSE DIGITAL.',
-    'seo.keywords': 'KINEVA FIT, schede allenamento, GPS, Apple Watch, palestra, corsa, personal trainer, pilates, mobilità, workout, forza, studio, clienti, routine, allenamento, SYNAPSE DIGITAL',
     'hero.eyebrow': 'Per chi si allena da solo. Anche per trainer e studio.',
     'hero.langsLabel': '5 lingue',
     'hero.langs': '5 lingue · Italiano · English · Deutsch · Français · Español',
-    'hero.title': 'KINEVA FIT — Schede, GPS e Apple Watch',
+    'hero.title': 'KINEVA FIT',
     'hero.line': 'Schede, GPS e Apple Watch sul tuo iPhone. L’iPad, se lo vuoi.',
-    'hero.lead': 'KINEVA FIT è l’app con cui ti alleni da solo: palestra, corsa GPS, workout e forza, su iPhone e Apple Watch. Se alleni altre persone, crei le schede e le invii ai clienti. Pilates e mobilità stanno nello stesso catalogo.',
-    'focus.kicker': 'Le stesse parole dello store',
-    'focus.title': 'Palestra, corsa, personal trainer, Pilates',
-    'focus.lead': 'Chi cerca un allenamento, un trainer o il Pilates arriva qui. Ogni voce apre la parte della pagina che la spiega.',
-    'focus.athlete.title': 'Palestra, corsa e workout',
-    'focus.athlete.body': 'Ti alleni da solo su iPhone e Apple Watch. Schede, corsa GPS e storico. Forza e routine. L’iPad, se lo vuoi. Libreria con GIF e mappa muscolare da Athlete Pro.',
-    'focus.athlete.cta': 'Schede, GPS e Watch',
-    'focus.trainer.title': 'Personal trainer e studio',
-    'focus.trainer.body': 'Crei le schede, le assegni e le invii ai clienti. Piano Pro: fino a 8 clienti. Studio: clienti illimitati. Chi le riceve le importa sul proprio iPhone.',
-    'focus.trainer.cta': 'Schede per i clienti',
-    'focus.pilates.title': 'Pilates e mobilità',
-    'focus.pilates.body': '49 esercizi Pilates, mat e macchina: acquisto una tantum, non incluso nell’abbonamento. Serve Athlete Pro o superiore. Protocolli mobilità da Piano Pro.',
-    'focus.pilates.cta': 'Pilates e mobilità',
+    'hero.lead': 'KINEVA FIT è l’app con cui ti alleni da solo: palestra, corsa e polso, senza un trainer. Se alleni altre persone, gli stessi strumenti diventano clienti, schede e studio.',
     'hero.diff1.title': 'Tipologie e custom',
     'hero.diff1.body': 'Reps, timer, crono, GPS, nuoto · piramide, drop, rest-pause · super set, circuiti, T21.',
     'hero.diff2.title': 'GPS e Apple Watch',
@@ -800,28 +784,12 @@ const translations = {
     'nav.platforms': 'Devices',
     'nav.plans': 'Plans',
     'nav.download': 'Download',
-    'nav.focus': 'Who',
-    'seo.title': 'KINEVA FIT — Programs, GPS & Apple Watch',
-    'seo.description': 'Gym, GPS running and workouts on iPhone and Apple Watch. Personal trainers send programs to clients. Pilates and mobility. By SYNAPSE DIGITAL.',
-    'seo.keywords': 'KINEVA FIT, workout programs, GPS, Apple Watch, gym, running, personal trainer, pilates, mobility, fitness, strength, cardio, studio, clients, coach, SYNAPSE DIGITAL',
     'hero.eyebrow': 'For anyone who trains alone. Also for coaches and studios.',
     'hero.langsLabel': '5 languages',
     'hero.langs': '5 languages · Italiano · English · Deutsch · Français · Español',
-    'hero.title': 'KINEVA FIT — Programs, GPS & Apple Watch',
+    'hero.title': 'KINEVA FIT',
     'hero.line': 'Programs, GPS and Apple Watch on your iPhone. iPad if you want it.',
-    'hero.lead': 'KINEVA FIT is the app you train with on your own: gym, GPS running, workouts and strength, on iPhone and Apple Watch. If you coach other people, you build the programs and send them to clients. Pilates and mobility sit in the same catalog.',
-    'focus.kicker': 'The same words as the store',
-    'focus.title': 'Gym, running, personal trainer, Pilates',
-    'focus.lead': 'Someone looking for a workout, a trainer or Pilates lands here. Each card opens the part of the page that explains it.',
-    'focus.athlete.title': 'Gym, running and workout',
-    'focus.athlete.body': 'You train on your own on iPhone and Apple Watch. Programs, GPS running and history. Strength and routines. iPad if you want it. A library with GIFs and a muscle map from Athlete Pro.',
-    'focus.athlete.cta': 'Programs, GPS and Watch',
-    'focus.trainer.title': 'Personal trainer and studio',
-    'focus.trainer.body': 'You build the programs, assign them and send them to clients. Pro Plan: up to 8 clients. Studio: unlimited clients. Whoever receives them imports them on their own iPhone.',
-    'focus.trainer.cta': 'Programs for clients',
-    'focus.pilates.title': 'Pilates and mobility',
-    'focus.pilates.body': '49 Pilates exercises, mat and machine: a one-time purchase, not included in the subscription. Requires Athlete Pro or higher. Mobility protocols from the Pro Plan.',
-    'focus.pilates.cta': 'Pilates and mobility',
+    'hero.lead': 'KINEVA FIT is the app you train with on your own: gym, running and wrist, with no coach required. If you coach other people, the same tools become clients, programs and a studio.',
     'hero.diff1.title': 'Types & custom',
     'hero.diff1.body': 'Reps, timer, stopwatch, GPS, swim · pyramid, drop, rest-pause · supersets, circuits, T21.',
     'hero.diff2.title': 'GPS & Apple Watch',
@@ -1570,29 +1538,6 @@ window.siteI18n = {
     localStorage.setItem('stride-site-lang', lang);
     document.documentElement.lang = lang;
     const dict = translations[lang] || translations.it;
-    if (dict['seo.title']) document.title = dict['seo.title'];
-    const metaDescription = document.getElementById('meta-description');
-    if (metaDescription && dict['seo.description']) {
-      metaDescription.setAttribute('content', dict['seo.description']);
-    }
-    const metaKeywords = document.getElementById('meta-keywords');
-    if (metaKeywords && dict['seo.keywords']) {
-      metaKeywords.setAttribute('content', dict['seo.keywords']);
-    }
-    const ogTitle = document.getElementById('og-title');
-    const ogDescription = document.getElementById('og-description');
-    const twTitle = document.getElementById('tw-title');
-    const twDescription = document.getElementById('tw-description');
-    if (ogTitle && dict['seo.title']) ogTitle.setAttribute('content', dict['seo.title']);
-    if (ogDescription && dict['seo.description']) {
-      ogDescription.setAttribute('content', dict['seo.description']);
-    }
-    if (twTitle && dict['seo.title']) twTitle.setAttribute('content', dict['seo.title']);
-    if (twDescription && dict['seo.description']) {
-      twDescription.setAttribute('content', dict['seo.description']);
-    }
-    const ogLocale = document.querySelector('meta[property="og:locale"]');
-    if (ogLocale) ogLocale.setAttribute('content', lang === 'en' ? 'en_US' : 'it_IT');
     document.querySelectorAll('[data-i18n]').forEach((el) => {
       const key = el.getAttribute('data-i18n');
       if (dict[key]) el.textContent = dict[key];

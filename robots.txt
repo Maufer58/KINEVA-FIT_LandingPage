@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://kineva-fit.synapse-digital-adv-app.com/sitemap.xml
