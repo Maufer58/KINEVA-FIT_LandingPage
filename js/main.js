@@ -198,6 +198,58 @@ const SHOT_CATALOG = {
 const SHOT_BASE = 'assets/screenshots/';
 const VIDEO_BASE = 'assets/videos/';
 
+/** English captures that exist next to the Italian file (`name.png` → `name-en.png`). */
+const EN_SHOT_FILES = new Set(
+  `01-home-en.png 02-runner-en.png 03-calendar-en.png 04-analytics-ipad-en.png
+   04-progress-en.png 05-history-en.png 06-editor-en.png 07-settings-en.png
+   08-watch-active-en.png 08-watch-done-en.png 08-watch-hero-en.png
+   08-watch-list-en.png 08-watch-start-en.png 09-gps-map-en.png
+   10-anagrafica-detail-ipad-en.png 10-anagrafica-ipad-en.png 10-bio-ipad-en.png
+   10-send-ipad-en.png 10-share-ipad-en.png 10-trainer-ipad-en.png 10-trainer-en.png
+   11-studio-ipad-en.png 12-prep-checklist-en.png 13-ai-import-en.png
+   14-summary-reminder-en.png 15-history-detail-en.png 16-gps-charts-en.png
+   17-exercise-editor-en.png 18-exercise-gif-en.png 19-muscle-map-en.png
+   20-ai-result-en.png 21-mobility-en.png 21-pilates-en.png 21-pilates2-en.png
+   21-runner-rest-en.png 22-swim-setup-en.png 23-swim-session-en.png
+   24-mobility-en.png 25-pilates-en.png 27-assignment-matrix-ipad-en.png
+   28-scheda-a4-en.png 28-scheda-contatti-en.png 28-scheda-menu-en.png`
+    .split(/\s+/)
+    .filter(Boolean),
+);
+
+function localizeShotFile(file) {
+  if (!file) return file;
+  const hashAt = file.indexOf('#');
+  const beforeHash = hashAt >= 0 ? file.slice(0, hashAt) : file;
+  const hashPart = hashAt >= 0 ? file.slice(hashAt) : '';
+  const q = beforeHash.indexOf('?');
+  const path = q >= 0 ? beforeHash.slice(0, q) : beforeHash;
+  const query = q >= 0 ? beforeHash.slice(q) : '';
+  const name = path.split('/').pop();
+  if (!/\.png$/i.test(name) || /-en\.png$/i.test(name) || /-it\.png$/i.test(name)) {
+    return file;
+  }
+  const lang = document.documentElement.lang
+    || (window.siteI18n && window.siteI18n.lang)
+    || 'it';
+  if (lang !== 'en') return file;
+  const enName = name.replace(/\.png$/i, '-en.png');
+  if (!EN_SHOT_FILES.has(enName)) return file;
+  return path.replace(/[^/]+$/, enName) + query + hashPart;
+}
+
+function applyLocalizedShots() {
+  document.querySelectorAll('img[src*="screenshots/"], video[poster*="screenshots/"]').forEach((el) => {
+    const attr = el.tagName === 'VIDEO' ? 'poster' : 'src';
+    if (!el.dataset.shotBase) el.dataset.shotBase = el.getAttribute(attr) || '';
+    const next = localizeShotFile(el.dataset.shotBase);
+    if (next && el.getAttribute(attr) !== next) el.setAttribute(attr, next);
+  });
+}
+
+window.localizeShotFile = localizeShotFile;
+window.applyLocalizedShots = applyLocalizedShots;
+
 window.strideShotFallback = function strideShotFallback(img) {
   const tried = (img.dataset.tried || '').split(',').filter(Boolean);
   // Mark the URL that just failed so we never retry the same 404
@@ -306,7 +358,9 @@ function setShowcaseShot(id) {
 
   if (entry.video && video) {
     setShowcaseMode('broll');
-    video.poster = SHOT_BASE + entry.file;
+    const poster = SHOT_BASE + entry.file;
+    video.dataset.shotBase = poster;
+    video.poster = localizeShotFile(poster);
     video.src = VIDEO_BASE + entry.video;
     video.muted = true;
     video.loop = true;
@@ -324,7 +378,9 @@ function setShowcaseShot(id) {
   img.dataset.fallbacks = (entry.legacy || []).join(',');
   img.alt = `KINEVA FIT screenshot ${id}`;
   img.hidden = false;
-  img.src = SHOT_BASE + entry.file;
+  const shotUrl = SHOT_BASE + entry.file;
+  img.dataset.shotBase = shotUrl;
+  img.src = localizeShotFile(shotUrl);
   if (label) label.textContent = entry.label;
 }
 
@@ -767,7 +823,9 @@ document.addEventListener('DOMContentLoaded', () => {
       if (isWatch) {
         const fig = document.createElement('figure');
         const img = document.createElement('img');
-        img.src = SHOT_BASE + file;
+        const shotUrl = SHOT_BASE + file;
+        img.dataset.shotBase = shotUrl;
+        img.src = localizeShotFile(shotUrl);
         img.alt = caption;
         img.loading = 'lazy';
         img.dataset.fallbacks = fallbacks;
@@ -789,7 +847,9 @@ document.addEventListener('DOMContentLoaded', () => {
         const frame = document.createElement('div');
         frame.className = isIpad ? 'feature-tablet' : 'feature-phone';
         const img = document.createElement('img');
-        img.src = SHOT_BASE + file;
+        const shotUrl = SHOT_BASE + file;
+        img.dataset.shotBase = shotUrl;
+        img.src = localizeShotFile(shotUrl);
         img.alt = caption;
         img.loading = 'lazy';
         img.dataset.fallbacks = fallbacks;
