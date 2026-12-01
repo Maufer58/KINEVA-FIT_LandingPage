@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="description" content="KINEVA FIT per allenarti da solo su iPhone e Apple Watch. L’iPad, se lo vuoi. Schede, GPS e storico. Trainer e studio solo se segui altre persone.">
-  <title>KINEVA FIT — Allenati da solo · iPhone, Watch e iPad</title>
+  <meta id="meta-description" name="description" content="App di fitness per palestra, corsa, workout e forza. Personal trainer e studio inviano le schede ai clienti. Pilates e mobilità. Schede, GPS e Apple Watch.">
+  <title>KINEVA FIT — Schede, GPS e Apple Watch</title>
   <link rel="icon" href="assets/icon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261118e">
+  <link rel="stylesheet" href="css/style.css?v=20261201a">
 </head>
 <body>
   <header class="site-header" id="top">
@@ -18,6 +18,7 @@
         <img class="brand-logo" src="assets/logo-horizontal.png" alt="KINEVA FIT" width="150" height="58">
       </a>
       <nav class="nav-desktop" aria-label="Principale">
+        <a href="#cerca" data-i18n="nav.search">Fitness</a>
         <a href="#schede-cliente" data-i18n="nav.handoff">Schede</a>
         <a href="#story" data-i18n="nav.story">Perché</a>
         <a href="#tipologie" data-i18n="nav.types">Tipologie</a>
@@ -46,6 +47,7 @@
       </button>
     </div>
     <nav class="nav-mobile" id="navMobile" hidden>
+      <a href="#cerca" data-i18n="nav.search">Fitness</a>
       <a href="#schede-cliente" data-i18n="nav.handoff">Schede</a>
       <a href="#story" data-i18n="nav.story">Perché</a>
       <a href="#tipologie" data-i18n="nav.types">Tipologie</a>
@@ -78,7 +80,7 @@
         <div class="hero-copy">
           <h1 class="hero-brand">
             <img class="hero-logo" src="assets/logo-horizontal.png" alt="KINEVA FIT" width="420" height="162">
-            <span class="visually-hidden" data-i18n="hero.title">KINEVA FIT</span>
+            <span class="visually-hidden" data-i18n="hero.title">KINEVA FIT — Schede, GPS e Apple Watch</span>
           </h1>
           <div class="hero-langs">
             <p class="hero-langs__label" data-i18n="hero.langsLabel">5 lingue</p>
@@ -92,7 +94,7 @@
           </div>
           <p class="hero-eyebrow" data-i18n="hero.eyebrow">Per chi si allena da solo. Anche per trainer e studio.</p>
           <p class="hero-line" data-i18n="hero.line">Schede, GPS e Apple Watch sul tuo iPhone. L’iPad, se lo vuoi.</p>
-          <p class="lead" data-i18n="hero.lead">KINEVA FIT è l’app con cui ti alleni da solo: palestra, corsa e polso, senza un trainer. Se alleni altre persone, gli stessi strumenti diventano clienti, schede e studio.</p>
+          <p class="lead" data-i18n="hero.lead">KINEVA FIT è l’app di fitness per palestra, corsa, Pilates e mobilità. Il personal trainer e lo studio creano le schede e le inviano ai clienti. Schede, GPS e Apple Watch.</p>
           <ul class="hero-diff" aria-label="Cosa distingue KINEVA FIT">
             <li>
               <span class="hero-diff__n" aria-hidden="true">01</span>
@@ -164,6 +166,34 @@
         </div>
       </div>
       <p class="hero-platforms" data-i18n="platforms.strip">Android · iPhone · iPad · Apple Watch</p>
+    </section>
+
+    <section class="search-copy section" id="cerca" aria-labelledby="search-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="search-kicker" data-i18n="search.kicker">App di fitness</p>
+          <h2 id="search-title" data-i18n="search.title">Palestra, Pilates, mobilità, trainer e studio</h2>
+          <p data-i18n="search.lead">Chi cerca un’app di fitness, di Pilates, di mobilità, per il personal trainer o per lo studio trova lo stesso prodotto.</p>
+        </div>
+        <div class="search-grid reveal">
+          <article class="search-card">
+            <h3 data-i18n="search.fitness.title">App di fitness: palestra, workout e forza</h3>
+            <p data-i18n="search.fitness.body">Per chi si allena da solo. Schede, routine e allenamento di forza in palestra, corsa GPS e storico su iPhone e Apple Watch. L’iPad, se lo vuoi. Libreria con GIF e mappa muscolare da Athlete Pro.</p>
+          </article>
+          <article class="search-card">
+            <h3 data-i18n="search.trainer.title">App per personal trainer e studio</h3>
+            <p data-i18n="search.trainer.body">Crei le schede, le assegni e le invii ai clienti. Piano Pro: fino a 8 clienti. Studio: clienti illimitati. Chi le riceve le importa sul proprio iPhone.</p>
+          </article>
+          <article class="search-card">
+            <h3 data-i18n="search.pilates.title">App di Pilates</h3>
+            <p data-i18n="search.pilates.body">49 esercizi Pilates, mat e macchina: acquisto una tantum, non incluso nell’abbonamento. Serve Athlete Pro o superiore.</p>
+          </article>
+          <article class="search-card">
+            <h3 data-i18n="search.mobility.title">App di mobilità</h3>
+            <p data-i18n="search.mobility.body">Protocolli di mobilità e postura da Piano Pro e da Studio. Il catalogo mobilità è in libreria da Piano Pro e si assegna ai clienti.</p>
+          </article>
+        </div>
+      </div>
     </section>
 
     <section class="handoff section" id="schede-cliente" aria-labelledby="handoff-title">
@@ -1643,10 +1673,10 @@
     <section class="promo promo-mobility section" id="mobility-pilates">
       <div class="container promo-grid reveal">
         <div class="promo-copy">
-          <p class="promo-kicker" data-i18n="mobility.kicker">Mobilità &amp; Pilates</p>
-          <h2 data-i18n="mobility.title">Oltre la forza: recupero, postura e mat</h2>
-          <p class="promo-line" data-i18n="mobility.line">Due percorsi dedicati nella stessa app.</p>
-          <p class="promo-lead" data-i18n="mobility.body">Esercizi di mobilità per prevenire e recuperare; Pacchetto Pilates come add-on con esercizi mat e macchina, note e silhouette anatomiche.</p>
+          <p class="promo-kicker" data-i18n="mobility.kicker">Pilates e mobilità</p>
+          <h2 data-i18n="mobility.title">Pilates, mat e macchina. Mobilità e postura.</h2>
+          <p class="promo-line" data-i18n="mobility.line">Due percorsi nella stessa app di fitness.</p>
+          <p class="promo-lead" data-i18n="mobility.body">49 esercizi Pilates, mat e macchina: acquisto una tantum, non incluso nell’abbonamento. Serve Athlete Pro o superiore. I protocolli di mobilità partono dal Piano Pro.</p>
           <ol class="promo-steps">
             <li>
               <strong data-i18n="mobility.s1.title">Esercizi di mobilità</strong>
