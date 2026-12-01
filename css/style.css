@@ -772,6 +772,7 @@ code {
   font-size: 1rem;
   line-height: 1.55;
 }
+.search-card--wide { grid-column: 1 / -1; }
 @media (max-width: 720px) {
   .search-grid { grid-template-columns: 1fr; }
 }
