@@ -1232,7 +1232,7 @@ function onRequest() {
 }
 __name(onRequest, "onRequest");
 
-// ../.wrangler/tmp/pages-egxiFn/functionsRoutes-0.3658379291288094.mjs
+// ../.wrangler/tmp/pages-s5h8s5/functionsRoutes-0.4194259563918792.mjs
 var routes = [
   {
     routePath: "/api/studio-code",
