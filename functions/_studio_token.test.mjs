@@ -86,7 +86,7 @@ test('only annual trainer and studio plans get a code', () => {
   }, now), null);
 });
 
-test('the code records mobility and the pilates pack separately', async () => {
+test('the code records mobility and Pilates access separately', async () => {
   const withPack = await issueToken(secret, 'pro', 1_700_000_000, true);
   const packed = await verifyToken(secret, withPack, 1_700_000_000);
   assert.deepEqual(licenseFromPayload(packed.payload), {
@@ -97,29 +97,50 @@ test('the code records mobility and the pilates pack separately', async () => {
   });
   const plainCode = await issueToken(secret, 'studio', 1_700_000_000, false);
   const plain = await verifyToken(secret, plainCode, 1_700_000_000);
-  assert.equal(licenseFromPayload(plain.payload).pilates, false);
+  assert.equal(licenseFromPayload(plain.payload).pilates, true);
   assert.equal(licenseFromPayload(plain.payload).mobility, true);
   assert.equal(licenseFromPayload({ p: 'pro', e: 10 }).mobility, true);
   assert.equal(licenseFromPayload({ p: 'pro', e: 10 }).pilates, false);
 });
 
-test('pilates follows the pack entitlement, not the trainer plan', () => {
+test('Studio includes Pilates; Pro requires the standalone pack entitlement', () => {
   const now = Date.parse('2026-10-31T00:00:00Z');
   const later = '2026-12-01T00:00:00Z';
-  assert.equal(pilatesFromSubscriber({
+  const proAnnual = 'com.mauroferrari.FITPlus.pro_trainer.annual';
+  const studioSubscriber = {
     entitlements: {
-      proTrainer: { expires_date: later, period_type: 'normal' },
+      studio: {
+        expires_date: later,
+        period_type: 'normal',
+        product_identifier: 'com.mauroferrari.FITPlus.studio.yearly',
+      },
     },
-  }, now), false);
-  assert.equal(pilatesFromSubscriber({
+  };
+  const studioPlan = planFromSubscriber(studioSubscriber, now);
+  assert.equal(studioPlan, 'studio');
+  assert.equal(pilatesFromSubscriber(studioSubscriber, studioPlan, now), true);
+
+  const proSubscriber = {
     entitlements: {
-      proTrainer: { expires_date: later, period_type: 'normal' },
-      pilates: { expires_date: null, period_type: 'normal' },
+      proTrainer: {
+        expires_date: later,
+        period_type: 'normal',
+        product_identifier: proAnnual,
+      },
     },
-  }, now), true);
+  };
+  const proPlan = planFromSubscriber(proSubscriber, now);
+  assert.equal(proPlan, 'pro');
+  assert.equal(pilatesFromSubscriber(proSubscriber, proPlan, now), false);
+  proSubscriber.entitlements.pilates = {
+    expires_date: null,
+    period_type: 'normal',
+  };
+  assert.equal(pilatesFromSubscriber(proSubscriber, proPlan, now), true);
+
   assert.equal(pilatesFromSubscriber({
     entitlements: {
       pilates: { expires_date: later, period_type: 'trial' },
     },
-  }, now), false);
+  }, null, now), false);
 });

@@ -54,7 +54,7 @@ export async function onRequestPost(context) {
     signingKey,
     plan,
     Math.floor(Date.now() / 1000),
-    pilatesFromSubscriber(subscriber),
+    pilatesFromSubscriber(subscriber, plan),
   );
   return new Response(JSON.stringify({
     code,

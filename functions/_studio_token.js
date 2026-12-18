@@ -99,8 +99,9 @@ export function portalDenial(subscriber, nowMs = Date.now()) {
   return 'forbidden';
 }
 
-/** Pilates is a separate pack. A paid Pro or Studio plan does not include it. */
-export function pilatesFromSubscriber(subscriber, nowMs = Date.now()) {
+/** Studio includes Pilates; Pro needs an active standalone pack entitlement. */
+export function pilatesFromSubscriber(subscriber, plan, nowMs = Date.now()) {
+  if (plan === 'studio') return true;
   const ent = subscriber?.entitlements?.pilates;
   if (!isEntitlementActive(ent, nowMs)) return false;
   if (periodBlocksDownload(ent)) return false;
@@ -112,7 +113,7 @@ export async function issueToken(secret, plan, nowSec = Math.floor(Date.now() / 
     v: 1,
     p: plan,
     m: 1,
-    y: pilates ? 1 : 0,
+    y: plan === 'studio' || pilates ? 1 : 0,
     e: nowSec + TTL_SEC,
     n: bytesToB64Url(crypto.getRandomValues(new Uint8Array(9))),
   };
