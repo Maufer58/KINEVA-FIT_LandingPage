@@ -1021,7 +1021,8 @@ function portalDenial(subscriber, nowMs = Date.now()) {
   return "forbidden";
 }
 __name(portalDenial, "portalDenial");
-function pilatesFromSubscriber(subscriber, nowMs = Date.now()) {
+function pilatesFromSubscriber(subscriber, plan, nowMs = Date.now()) {
+  if (plan === "studio") return true;
   const ent = subscriber?.entitlements?.pilates;
   if (!isEntitlementActive(ent, nowMs)) return false;
   if (periodBlocksDownload(ent)) return false;
@@ -1033,7 +1034,7 @@ async function issueToken(secret, plan, nowSec = Math.floor(Date.now() / 1e3), p
     v: 1,
     p: plan,
     m: 1,
-    y: pilates ? 1 : 0,
+    y: plan === "studio" || pilates ? 1 : 0,
     e: nowSec + TTL_SEC,
     n: bytesToB64Url(crypto.getRandomValues(new Uint8Array(9)))
   };
@@ -1134,7 +1135,7 @@ async function onRequestPost(context2) {
     signingKey,
     plan,
     Math.floor(Date.now() / 1e3),
-    pilatesFromSubscriber(subscriber)
+    pilatesFromSubscriber(subscriber, plan)
   );
   return new Response(JSON.stringify({
     code,
@@ -1232,7 +1233,7 @@ function onRequest() {
 }
 __name(onRequest, "onRequest");
 
-// ../.wrangler/tmp/pages-s5h8s5/functionsRoutes-0.4194259563918792.mjs
+// ../.wrangler/tmp/pages-g27Chu/functionsRoutes-0.8851182734427391.mjs
 var routes = [
   {
     routePath: "/api/studio-code",
