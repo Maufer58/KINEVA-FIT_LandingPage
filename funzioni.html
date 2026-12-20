@@ -1,0 +1,2519 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta id="meta-description" name="description" content="App di fitness per palestra, corsa, workout e forza. Personal trainer e studio inviano le schede ai clienti. Pilates e mobilità. Schede, GPS e Apple Watch.">
+  <title>KINEVA FIT — Schede, GPS e Apple Watch</title>
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="canonical" href="https://kineva-fit.synapse-digital-adv-app.com/funzioni.html">
+  <link rel="stylesheet" href="css/style.css?v=20261220k">
+  <script>
+    (function () {
+      function go() {
+        if ((location.hash || '') === '#abstract') location.replace('index.html#abstract');
+      }
+      go();
+      window.addEventListener('hashchange', go);
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="assets/logo-horizontal.png?v=20261204a" alt="KINEVA FIT" width="150" height="58">
+      </a>
+      <nav class="nav-desktop" aria-label="Principale">
+        <a href="index.html" data-i18n="nav.home">Presentazione</a>
+        <a href="index.html#abstract" data-i18n="nav.abstract">In breve</a>
+        <div class="nav-drop">
+          <button type="button" class="nav-drop-btn" aria-expanded="false" data-i18n="nav.group.train">Allenamento</button>
+          <div class="nav-drop-menu">
+            <a href="#cerca" data-i18n="nav.search">Fitness</a>
+            <a href="#schede-cliente" data-i18n="nav.handoff">Schede</a>
+            <a href="#story" data-i18n="nav.story">Perché</a>
+            <a href="#tipologie" data-i18n="nav.types">Tipologie</a>
+            <a href="#features" data-i18n="nav.features">Funzionalità</a>
+            <a href="#autocarico" data-i18n="nav.casa">A casa</a>
+            <a href="#mobility-pilates" data-i18n="nav.mobility">Mobilità</a>
+          </div>
+        </div>
+        <div class="nav-drop">
+          <button type="button" class="nav-drop-btn" aria-expanded="false" data-i18n="nav.group.devices">Dispositivi</button>
+          <div class="nav-drop-menu">
+            <a href="#platforms" data-i18n="nav.platforms">Dispositivi</a>
+            <a href="#watch" data-i18n="nav.watch">Watch</a>
+            <a href="#ipad" data-i18n="nav.ipad">iPad</a>
+            <a href="#screens" data-i18n="nav.screens">App</a>
+          </div>
+        </div>
+        <div class="nav-drop">
+          <button type="button" class="nav-drop-btn" aria-expanded="false" data-i18n="nav.group.studio">Trainer e studio</button>
+          <div class="nav-drop-menu">
+            <a href="#trainer-studio" data-i18n="nav.studio">Studio</a>
+            <a href="#trainer-efficiency" data-i18n="nav.efficiency">Efficienza</a>
+            <a href="#staff-trainers" data-i18n="nav.staff">Staff</a>
+            <a href="#analytics" data-i18n="nav.analytics">Analytics</a>
+            <a href="#history" data-i18n="nav.history">Storico</a>
+            <a href="#backup-export" data-i18n="nav.backup">Dati</a>
+            <a href="#ai-import" data-i18n="nav.ai">AI</a>
+          </div>
+        </div>
+        <a href="#plans" data-i18n="nav.plans">Piani</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="Cambia lingua">EN</button>
+        <a class="btn btn-primary btn-sm" href="#download" data-i18n="nav.download">Scarica</a>
+      </div>
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="nav-mobile" id="navMobile" hidden>
+      <a href="index.html" data-i18n="nav.home">Presentazione</a>
+      <a href="index.html#abstract" data-i18n="nav.abstract">In breve</a>
+      <p class="nav-mobile-label" data-i18n="nav.group.train">Allenamento</p>
+      <a href="#cerca" data-i18n="nav.search">Fitness</a>
+      <a href="#schede-cliente" data-i18n="nav.handoff">Schede</a>
+      <a href="#story" data-i18n="nav.story">Perché</a>
+      <a href="#tipologie" data-i18n="nav.types">Tipologie</a>
+      <a href="#features" data-i18n="nav.features">Funzionalità</a>
+      <a href="#autocarico" data-i18n="nav.casa">A casa</a>
+      <a href="#mobility-pilates" data-i18n="nav.mobility">Mobilità</a>
+      <p class="nav-mobile-label" data-i18n="nav.group.devices">Dispositivi</p>
+      <a href="#platforms" data-i18n="nav.platforms">Dispositivi</a>
+      <a href="#watch" data-i18n="nav.watch">Watch</a>
+      <a href="#ipad" data-i18n="nav.ipad">iPad</a>
+      <a href="#screens" data-i18n="nav.screens">App</a>
+      <p class="nav-mobile-label" data-i18n="nav.group.studio">Trainer e studio</p>
+      <a href="#trainer-studio" data-i18n="nav.studio">Studio</a>
+      <a href="#trainer-efficiency" data-i18n="nav.efficiency">Efficienza</a>
+      <a href="#staff-trainers" data-i18n="nav.staff">Staff</a>
+      <a href="#analytics" data-i18n="nav.analytics">Analytics</a>
+      <a href="#history" data-i18n="nav.history">Storico</a>
+      <a href="#backup-export" data-i18n="nav.backup">Dati</a>
+      <a href="#ai-import" data-i18n="nav.ai">AI</a>
+      <a href="#plans" data-i18n="nav.plans">Piani</a>
+      <a href="#download" data-i18n="nav.download">Scarica</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-atmosphere" aria-hidden="true">
+        <div class="hero-lanes"></div>
+        <div class="hero-glow"></div>
+      </div>
+      <div class="container hero-stage">
+        <div class="hero-copy">
+          <h1 class="hero-brand">
+            <img class="hero-logo" src="assets/logo-horizontal.png?v=20261204a" alt="KINEVA FIT" width="420" height="162">
+            <span class="visually-hidden" data-i18n="hero.title">KINEVA FIT — Schede, GPS e Apple Watch</span>
+          </h1>
+          <div class="hero-langs">
+            <p class="hero-langs__label" data-i18n="hero.langsLabel">5 lingue</p>
+            <ul class="hero-flags" aria-label="Italiano, English, Deutsch, Français, Español">
+              <li><span class="hero-flag" aria-hidden="true">🇮🇹</span> Italiano</li>
+              <li><span class="hero-flag" aria-hidden="true">🇬🇧</span> English</li>
+              <li><span class="hero-flag" aria-hidden="true">🇩🇪</span> Deutsch</li>
+              <li><span class="hero-flag" aria-hidden="true">🇫🇷</span> Français</li>
+              <li><span class="hero-flag" aria-hidden="true">🇪🇸</span> Español</li>
+            </ul>
+          </div>
+          <p class="hero-eyebrow" data-i18n="hero.eyebrow">Per chi si allena da solo. Anche per trainer e studio.</p>
+          <p class="hero-line" data-i18n="hero.line">Schede, GPS e Apple Watch sul tuo iPhone. L’iPad, se lo vuoi.</p>
+          <p class="lead" data-i18n="hero.lead">KINEVA FIT è l’app di fitness per palestra, corsa, Pilates e mobilità. Il personal trainer e lo studio creano le schede e le inviano ai clienti. Schede, GPS e Apple Watch.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#download" data-i18n="hero.ctaPrimary">Inizia con KINEVA FIT</a>
+            <a class="btn btn-ghost" href="#tipologie" data-i18n="hero.ctaSecondary">Vedi le tipologie</a>
+          </div>
+          <ul class="hero-diff" aria-label="Cosa distingue KINEVA FIT">
+            <li>
+              <span class="hero-diff__n" aria-hidden="true">01</span>
+              <span class="hero-diff__text">
+                <strong data-i18n="hero.diff1.title">Tipologie e custom</strong>
+                <span data-i18n="hero.diff1.body">Reps, timer, crono, GPS, nuoto · piramide, drop, rest-pause · super set, circuiti, T21.</span>
+              </span>
+            </li>
+            <li>
+              <span class="hero-diff__n" aria-hidden="true">02</span>
+              <span class="hero-diff__text">
+                <strong data-i18n="hero.diff2.title">GPS e Apple Watch</strong>
+                <span data-i18n="hero.diff2.body">Outdoor e polso sincronizzati con le tue sessioni.</span>
+              </span>
+            </li>
+            <li>
+              <span class="hero-diff__n" aria-hidden="true">03</span>
+              <span class="hero-diff__text">
+                <strong data-i18n="hero.diff3.title">iPhone, Watch e iPad</strong>
+                <span data-i18n="hero.diff3.body">Ti alleni da iPhone e Apple Watch. L’iPad è lo schermo più grande, se lo vuoi. Non serve un trainer.</span>
+              </span>
+            </li>
+          </ul>
+          <p class="hero-types-strip" data-i18n="hero.typesStrip">Serie · Timer · Crono · Piramide · Drop · Rest-pause · Super set · Circuiti · T21 · GPS · Nuoto</p>
+        </div>
+        <div class="hero-visual" aria-label="KINEVA FIT su iPhone, Apple Watch e iPad">
+          <div class="hero-trio">
+            <div class="hero-trio__watch float-y float-y-delay-a">
+              <div class="watch-bezel watch-bezel-hero">
+                <img class="hero-watch-shot lang-it"
+                     src="assets/screenshots/08-watch-hero.png?v=20261201c"
+                     alt="Apple Watch — KINEVA FIT al polso"
+                     width="390"
+                     height="390"
+                     data-fallbacks="08-watch-list.png,08-watch.png,watch.png"
+                     onerror="window.strideWatchShotFallback && window.strideWatchShotFallback(this)">
+                <img class="hero-watch-shot lang-en"
+                     src="assets/screenshots/08-watch-hero-en.png?v=20261201c"
+                     alt="Apple Watch — KINEVA FIT on the wrist"
+                     width="390"
+                     height="390"
+                     data-fallbacks="08-watch-hero-en.png,08-watch-list-en.png"
+                     onerror="window.strideWatchShotFallback && window.strideWatchShotFallback(this)">
+              </div>
+            </div>
+            <div class="hero-trio__phone float-y">
+              <div class="device-bezel hero-phone-bezel">
+                <img class="hero-phone-shot lang-it"
+                     src="assets/screenshots/01-home.png?v=20261201c"
+                     alt="KINEVA FIT su iPhone — home schede"
+                     width="1080"
+                     height="2400"
+                     data-fallbacks="home.png"
+                     onerror="window.strideShotFallback && window.strideShotFallback(this)">
+                <img class="hero-phone-shot lang-en"
+                     src="assets/screenshots/01-home-en.png?v=20261201c"
+                     alt="KINEVA FIT on iPhone — routines home"
+                     width="1080"
+                     height="2400"
+                     data-fallbacks="01-home-en.png"
+                     onerror="window.strideShotFallback && window.strideShotFallback(this)">
+              </div>
+            </div>
+            <div class="hero-trio__ipad float-y float-y-delay-b">
+              <div class="hero-ipad-frame">
+                <div class="hero-ipad-chrome">
+                  <span class="hero-ipad-cam" aria-hidden="true"></span>
+                  <div class="hero-ipad-screen">
+                    <img class="hero-ipad-shot lang-it"
+                         src="assets/screenshots/10-trainer-ipad.png?v=20261201c"
+                         alt="KINEVA FIT su iPad — lo stesso allenamento su uno schermo più grande"
+                         data-fallbacks="10-trainer-ipad.png,10-trainer.png,11-studio-ipad.png,06-editor-ipad.png,ipad-editor.png"
+                         onerror="window.strideIpadShotFallback && window.strideIpadShotFallback(this)">
+                    <img class="hero-ipad-shot lang-en"
+                         src="assets/screenshots/10-trainer-ipad-en.png?v=20261201c"
+                         alt="KINEVA FIT on iPad — the same workout on a larger screen"
+                         data-fallbacks="10-trainer-ipad-en.png,10-ipad-hero-en.png"
+                         onerror="window.strideIpadShotFallback && window.strideIpadShotFallback(this)">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="hero-platforms" data-i18n="platforms.strip">Android · iPhone · iPad · Apple Watch</p>
+    </section>
+
+    <section class="search-copy section" id="cerca" aria-labelledby="search-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="search-kicker" data-i18n="search.kicker">App di fitness</p>
+          <h2 id="search-title" data-i18n="search.title">Palestra, Pilates, mobilità, trainer e studio</h2>
+          <p data-i18n="search.lead">Chi cerca un’app di fitness, di Pilates, di mobilità, per il personal trainer o per lo studio trova lo stesso prodotto.</p>
+        </div>
+        <div class="search-grid reveal">
+          <article class="search-card">
+            <h3 data-i18n="search.fitness.title">App di fitness: palestra, workout e forza</h3>
+            <p data-i18n="search.fitness.body">Per chi si allena da solo. Schede, routine e allenamento di forza in palestra, corsa GPS e storico su iPhone e Apple Watch. L’iPad, se lo vuoi. Da Athlete Pro puoi creare e modificare esercizi tuoi: carichi una GIF animata personalizzata o un’immagine, e nell’editor della mappa muscolare indichi i muscoli.</p>
+          </article>
+          <article class="search-card">
+            <h3 data-i18n="search.trainer.title">App per personal trainer e studio</h3>
+            <p data-i18n="search.trainer.body">Crei le schede, le assegni e le invii ai clienti. Piano Pro: fino a 8 clienti. Studio: clienti illimitati. Chi le riceve le importa sul proprio iPhone.</p>
+          </article>
+          <article class="search-card">
+            <h3 data-i18n="search.pilates.title">App di Pilates</h3>
+            <p data-i18n="search.pilates.body">49 esercizi Pilates, mat e macchina. Incluso nell’abbonamento Studio &amp; Gym; acquisto una tantum per Athlete Pro e Piano Pro.</p>
+          </article>
+          <article class="search-card">
+            <h3 data-i18n="search.mobility.title">App di mobilità</h3>
+            <p data-i18n="search.mobility.body">Protocolli di mobilità e postura da Piano Pro e da Studio. Il catalogo mobilità è in libreria da Piano Pro e si assegna ai clienti.</p>
+          </article>
+          <article class="search-card search-card--wide">
+            <h3 data-i18n="search.privacy.title">I dati restano sul dispositivo</h3>
+            <p data-i18n="search.privacy.body">Schede, clienti e storico non stanno su un cloud di KINEVA FIT: restano sul telefono o sull’iPad. Il backup è un file che crei tu e puoi salvarlo senza usare un cloud. Se un giorno scegli un cloud, è il tuo, non un passaggio obbligato.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="handoff section" id="schede-cliente" aria-labelledby="handoff-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="handoff-kicker" data-i18n="handoff.kicker">Dal trainer al cliente</p>
+          <h2 id="handoff-title" data-i18n="handoff.title">Il trainer invia la scheda. Il cliente la importa e si allena.</h2>
+          <p class="handoff-lead" data-i18n="handoff.lead">Se ti alleni da solo, le schede le scrivi tu su iPhone. Questo passaggio serve solo se un trainer te ne manda una: ricevi un file, lo apri in KINEVA FIT e la scheda finisce sul tuo profilo. Poi ti alleni in palestra, all’aperto o con l’Apple Watch.</p>
+        </div>
+        <ol class="handoff-steps reveal">
+          <li class="handoff-step">
+            <span class="handoff-step__n">01</span>
+            <h3 data-i18n="handoff.s1.title">Il trainer prepara e invia</h3>
+            <p data-i18n="handoff.s1.body">Scrive la scheda in app o in KINEVA FIT Studio, poi usa Esporta / Invia Schede. Esce un file JSON con gli esercizi, non il backup dell’app.</p>
+            <p class="handoff-step__plan" data-i18n="handoff.s1.plan">Piano Pro o Studio &amp; Gym, a pagamento</p>
+          </li>
+          <li class="handoff-step">
+            <span class="handoff-step__n">02</span>
+            <h3 data-i18n="handoff.s2.title">Il file arriva al cliente</h3>
+            <p data-i18n="handoff.s2.body">File, Email, WhatsApp o cloud. Lo stesso file può andare a un collega, che sceglie i clienti destinazione. Per il cliente è la sua scheda.</p>
+            <p class="handoff-step__plan" data-i18n="handoff.s2.plan">Non è lo storico e non è il backup completo</p>
+          </li>
+          <li class="handoff-step">
+            <span class="handoff-step__n">03</span>
+            <h3 data-i18n="handoff.s3.title">Il cliente importa</h3>
+            <p data-i18n="handoff.s3.body">Impostazioni → Base → Importa schede dal trainer. Le schede finiscono sul suo profilo. Non crea altri clienti e non diventa trainer.</p>
+            <p class="handoff-step__plan" data-i18n="handoff.s3.plan">Athlete Pro a pagamento, non in prova</p>
+          </li>
+        </ol>
+        <div class="handoff-foot reveal">
+          <p class="handoff-note" data-i18n="handoff.note">Sul piano Free e in prova l’import è chiuso. Il PDF della scheda resta una consegna da leggere o stampare: in app si reimporta solo il JSON.</p>
+          <div class="handoff-actions">
+            <a class="btn btn-primary" href="#plans" data-i18n="handoff.ctaPlans">Vedi i piani</a>
+            <a class="btn btn-ghost" href="#backup-export" data-i18n="handoff.ctaFiles">Quale file usare</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="story section" id="story">
+      <div class="container story-grid reveal">
+        <p class="story-kicker" data-i18n="story.kicker">Prima di tutto, per te</p>
+        <h2 data-i18n="story.title">Ti alleni da solo, con iPhone e Apple Watch.</h2>
+        <p class="story-body" data-i18n="story.body">Schede, runner, GPS e storico sono tuoi: non serve un trainer e non serve un cliente. L’iPad, se lo vuoi, è lo stesso allenamento su uno schermo più grande. Trainer e studio arrivano dopo, solo per chi segue altre persone.</p>
+      </div>
+    </section>
+
+    <section class="types section" id="tipologie" aria-labelledby="types-title">
+      <div class="container types-inner reveal">
+        <p class="types-kicker" data-i18n="types.kicker">Tipologie e custom</p>
+        <h2 id="types-title" data-i18n="types.title">Ogni modo di misurare. Ogni tecnica. Ogni struttura.</h2>
+        <p class="types-body" data-i18n="types.body">In editor puoi combinare misura, metodo e struttura sullo stesso esercizio o scheda: genera le serie, personalizzale una per una e allena con runner, voce e recuperi. Qui il quadro completo; sotto, il dettaglio funzione per funzione.</p>
+
+        <div class="types-grid">
+          <article class="types-group">
+            <h3 data-i18n="types.m.title">Come misuri il lavoro</h3>
+            <p data-i18n="types.m.body">Reps (serie a ripetizioni, anche MAX) · Timer a durata fissa · Crono libero · Distanza / GPS (km target o 0 = libero, con o senza timer di lavoro) · Nuoto a vasche (lunghezza piscina, target o libero, stili).</p>
+          </article>
+          <article class="types-group">
+            <h3 data-i18n="types.t.title">Tecniche di forza (su reps)</h3>
+            <p data-i18n="types.t.body">Normale · Piramidale · Drop set · Rest-pause. Da carico e reps di riferimento: Genera serie, modifica ogni SET (reps, kg, recupero, % vs precedente) e Rigenera solo le serie non toccate.</p>
+          </article>
+          <article class="types-group">
+            <h3 data-i18n="types.s.title">Strutture di scheda</h3>
+            <p data-i18n="types.s.body">Super set (collega al successivo) · Circuiti (giri 1–20 + recupero di fine giro, figli misti) · Sistema T21 (obiettivi, livelli basic/intermediate/advanced, sezioni LOWER/UPPER/CORE con target durata e timer di recupero).</p>
+          </article>
+          <article class="types-group">
+            <h3 data-i18n="types.c.title">Mondi del catalogo</h3>
+            <p data-i18n="types.c.body">Fitness · Mobilità · Isometria · Pilates · Nuoto / cardio · gruppo Autocarico (casa). Su ogni esercizio: note, kg, recupero per serie, TTS uno-due, auto-avanza al blocco successivo.</p>
+          </article>
+        </div>
+        <p class="types-more">
+          <a href="#features" data-i18n="types.cta">Dettaglio funzioni →</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="platforms section" id="platforms" aria-labelledby="platforms-title">
+      <div class="container platforms-inner reveal">
+        <p class="platforms-kicker" data-i18n="platforms.kicker">Dispositivi</p>
+        <h2 id="platforms-title" data-i18n="platforms.title">Un'unica esperienza su tutti i tuoi dispositivi</h2>
+        <p class="platforms-body" data-i18n="platforms.body">Ti alleni da iPhone e, se lo abbini, da Apple Watch. L’iPad è facoltativo: lo stesso allenamento su uno schermo più grande. Android copre smartphone e tablet. Gli strumenti per i clienti stanno su Piano Pro e Studio: non servono per allenarti.</p>
+        <ul class="platforms-list">
+          <li>
+            <strong data-i18n="platforms.android.name">Android</strong>
+            <span data-i18n="platforms.android">Smartphone e tablet</span>
+          </li>
+          <li>
+            <strong data-i18n="platforms.iphone.name">iPhone</strong>
+            <span data-i18n="platforms.iphone">Schede, GPS e sessioni</span>
+          </li>
+          <li class="platforms-item platforms-item--ipad">
+            <a href="#ipad">
+              <strong data-i18n="platforms.ipad.name">iPad</strong>
+              <span data-i18n="platforms.ipad">Lo stesso allenamento, schermo più grande</span>
+            </a>
+          </li>
+          <li>
+            <strong data-i18n="platforms.watch.name">Apple Watch</strong>
+            <span data-i18n="platforms.watch">Al polso, insieme all’iPhone</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="features section" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 data-i18n="features.title">Cosa puoi fare</h2>
+          <p data-i18n="features.subtitle">Dalla scheda al polso: le funzioni che fanno la differenza.</p>
+        </div>
+        <p class="features-hint reveal" data-i18n="features.hint">Tocca una voce: anteprima e dettagli si aprono qui sotto, senza lasciare la lista.</p>
+        <div class="feature-list" id="featureList">
+          <article class="feature-item reveal" data-shots="01-home.png">
+            <button type="button" class="feature-row" aria-expanded="false">
+              <span class="feature-num">01</span>
+              <span class="feature-text">
+                <strong data-i18n="features.routines.title">Routine e schede</strong>
+                <span data-i18n="features.routines.body">Gruppi, template e filtri libreria (Tutti / Fitness / Mobilità / Pilates) su un catalogo completo. Super set, circuiti e T21; misure reps, timer, crono, GPS e nuoto.</span>
+              </span>
+              <span class="feature-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="feature-panel" hidden></div>
+          </article>
+          <article class="feature-item reveal" data-shots="06-editor.png,17-exercise-editor.png">
+            <button type="button" class="feature-row" aria-expanded="false">
+              <span class="feature-num">06</span>
+              <span class="feature-text">
+                <strong data-i18n="features.advanced.title">Tecniche avanzate</strong>
+                <span data-i18n="features.advanced.body">Su reps: Normale, Piramidale, Drop set e Rest-pause. Genera serie da carico/reps, modifica ogni SET e rigenera solo ciò che non hai toccato. Timer e Crono restano misure a sé; si combinano con super set e circuiti.</span>
+              </span>
+              <span class="feature-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="feature-panel" hidden></div>
+          </article>
+          <article class="feature-item reveal" data-shots="02-runner.png,21-runner-rest.png">
+            <button type="button" class="feature-row" aria-expanded="false">
+              <span class="feature-num">02</span>
+              <span class="feature-text">
+                <strong data-i18n="features.runner.title">Runner guidato</strong>
+                <span data-i18n="features.runner.body">Timer, TTS con volume, guida uno-due, sospensione/ripresa e riepilogo — inclusa la schermata di recupero tra le serie. Opzionale: checklist borsa e avviso a fine scheda.</span>
+              </span>
+              <span class="feature-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="feature-panel" hidden></div>
+          </article>
+          <article class="feature-item reveal" data-shots="12-prep-checklist.png">
+            <button type="button" class="feature-row" aria-expanded="false">
+              <span class="feature-num">12</span>
+              <span class="feature-text">
+                <strong data-i18n="features.prep.title">Checklist e promemoria</strong>
+                <span data-i18n="features.prep.body">Checklist borsa/attrezzatura (ON/OFF): pulsante dedicato sulla Home da usare a casa prima di uscire. Messaggio a fine allenamento globale — anche su Apple Watch.</span>
+              </span>
+              <span class="feature-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="feature-panel" hidden></div>
+          </article>
+          <article class="feature-item reveal" data-shots="14-summary-reminder.png">
+            <button type="button" class="feature-row" aria-expanded="false">
+              <span class="feature-num">14</span>
+              <span class="feature-text">
+                <strong data-i18n="features.summary.title">Avviso a fine scheda</strong>
+                <span data-i18n="features.summary.body">Dopo l’allenamento compare il riepilogo con badge AVVISO e il messaggio globale (es. borraccia, asciugamano) impostato in Promemoria.</span>
+              </span>
+              <span class="feature-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="feature-panel" hidden></div>
+          </article>
+          <article class="feature-item reveal" data-shots="04-progress.png">
+            <button type="button" class="feature-row" aria-expanded="false">
+              <span class="feature-num">04</span>
+              <span class="feature-text">
+                <strong data-i18n="features.analytics.title">Analizza dati</strong>
+                <span data-i18n="features.analytics.body">Composizione, performance e insights: mappa muscolare storica, aderenza al calendario e export JSON/PDF.</span>
+              </span>
+              <span class="feature-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="feature-panel" hidden></div>
+          </article>
+          <article class="feature-item reveal" data-shots="18-exercise-gif.png,19-muscle-map.png,06-editor.png">
+            <button type="button" class="feature-row" aria-expanded="false">
+              <span class="feature-num">07</span>
+              <span class="feature-text">
+                <strong data-i18n="features.muscleMap.title">Mappa muscolare schede</strong>
+                <span data-i18n="features.muscleMap.body">Per ogni esercizio del catalogo: GIF e consigli di esecuzione, più la mappa dei gruppi muscolari primari e secondari. Da Athlete Pro puoi creare e modificare un esercizio tuo: carichi una GIF animata personalizzata o un’immagine, e nell’editor della mappa muscolare indichi i muscoli.</span>
+              </span>
+              <span class="feature-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="feature-panel" hidden></div>
+          </article>
+          <article class="feature-item reveal" data-shots="09-gps-map.png,16-gps-charts.png">
+            <button type="button" class="feature-row" aria-expanded="false">
+              <span class="feature-num">09</span>
+              <span class="feature-text">
+                <strong data-i18n="features.gps.title">GPS outdoor</strong>
+                <span data-i18n="features.gps.body">Corsa, camminata o bici: mappa, passo, voce al km (0 km = misura libera) — Athlete Pro+ (non nel Free). Anche da Watch.</span>
+              </span>
+              <span class="feature-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="feature-panel" hidden></div>
+          </article>
+          <article class="feature-item reveal" data-shots="08-watch-list.png,08-watch-start.png,08-watch-active.png,08-watch-done.png" data-watch="1">
+            <button type="button" class="feature-row" aria-expanded="false">
+              <span class="feature-num">08</span>
+              <span class="feature-text">
+                <strong data-i18n="features.watch.title">Apple Watch</strong>
+                <span data-i18n="features.watch.body">Lista, avvio, sessione e fine al polso; invio batch, badge «su Watch» e complications KINEVA FIT / KINEVA Intervals.</span>
+              </span>
+              <span class="feature-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="feature-panel" hidden></div>
+          </article>
+          <article class="feature-item reveal" data-shots="10-trainer.png,10-trainer-ipad.png" data-shot-caps="features.trainer.capPhone,features.trainer.capIpad">
+            <button type="button" class="feature-row" aria-expanded="false">
+              <span class="feature-num">10</span>
+              <span class="feature-text">
+                <strong data-i18n="features.trainer.title">Trainer Pro → Studio &amp; Gym</strong>
+                <span data-i18n="features.trainer.body">Schede massive, clienti, multi‑trainer con Supervisore (3 posti + turni), assegnazione/condivisione atleti, trasferimento trainer tra device, File/Email/WhatsApp e PDF — area PIN. In più: Efficienza, attrezzi della palestra e categoria esercizio. Dettaglio in Staff.</span>
+              </span>
+              <span class="feature-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="feature-panel" hidden></div>
+          </article>
+          <article class="feature-item reveal" data-shots="">
+            <button type="button" class="feature-row" aria-expanded="false">
+              <span class="feature-num">28</span>
+              <span class="feature-text">
+                <strong data-i18n="features.sheet.title">Scheda da palestra, A4 orizzontale</strong>
+                <span data-i18n="features.sheet.body">Piano Pro e Studio &amp; Gym: dalla Home stampi la scheda illustrata sulla stampante già collegata. Tre foto, QR, note, serie, target, recupero, kg salvati e la colonna da compilare. In testata telefono, indirizzo ed email se li hai inseriti.</span>
+              </span>
+              <span class="feature-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="feature-panel" hidden></div>
+          </article>
+          <article class="feature-item reveal" data-shots="">
+            <button type="button" class="feature-row" aria-expanded="false">
+              <span class="feature-num">26</span>
+              <span class="feature-text">
+                <strong data-i18n="features.backup.title">Backup ≠ Export / Import</strong>
+                <span data-i18n="features.backup.body">Chi può inviare cosa a chi: backup completo (tu → tuo altro device), schede JSON tra trainer/colleghi, storico ZIP personale, PDF al cliente. Dettaglio in Dati.</span>
+              </span>
+              <span class="feature-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="feature-panel" hidden></div>
+          </article>
+          <article class="feature-item reveal" data-shots="03-calendar.png">
+            <button type="button" class="feature-row" aria-expanded="false">
+              <span class="feature-num">03</span>
+              <span class="feature-text">
+                <strong data-i18n="features.calendar.title">Calendario smart</strong>
+                <span data-i18n="features.calendar.body">Pianifica gruppi e schede con orario opzionale. Appuntamenti trainer e storico delle sessioni completate.</span>
+              </span>
+              <span class="feature-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="feature-panel" hidden></div>
+          </article>
+          <article class="feature-item reveal" data-shots="05-history.png,15-history-detail.png">
+            <button type="button" class="feature-row" aria-expanded="false">
+              <span class="feature-num">05</span>
+              <span class="feature-text">
+                <strong data-i18n="features.history.title">Cronologia e export</strong>
+                <span data-i18n="features.history.body">Storico sessioni filtrabile, export JSON/ZIP Pro e PDF schede via File, Email o WhatsApp.</span>
+              </span>
+              <span class="feature-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="feature-panel" hidden></div>
+          </article>
+          <article class="feature-item reveal" data-shots="13-ai-import.png,20-ai-result.png">
+            <button type="button" class="feature-row" aria-expanded="false">
+              <span class="feature-num">13</span>
+              <span class="feature-text">
+                <strong data-i18n="features.ai.title">Importa scheda da foto (AI)</strong>
+                <span data-i18n="features.ai.body">Scatta o scegli la foto di una scheda in italiano, inglese, tedesco, francese o spagnolo. L’AI legge nome, serie, ripetizioni, kg e recupero e li apre nell’editor. Una colonna assente resta vuota. Controlla sempre il risultato.</span>
+              </span>
+              <span class="feature-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="feature-panel" hidden></div>
+          </article>
+          <article class="feature-item reveal" data-shots="22-swim-setup.png,23-swim-session.png">
+            <button type="button" class="feature-row" aria-expanded="false">
+              <span class="feature-num">11</span>
+              <span class="feature-text">
+                <strong data-i18n="features.swim.title">Nuoto in vasca</strong>
+                <span data-i18n="features.swim.body">Vasche target, lunghezza piscina, stili e riepilogo serie — sul telefono e sul Watch.</span>
+              </span>
+              <span class="feature-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="feature-panel" hidden></div>
+          </article>
+          <article class="feature-item reveal" data-shots="21-mobility.png">
+            <button type="button" class="feature-row" aria-expanded="false">
+              <span class="feature-num">24</span>
+              <span class="feature-text">
+                <strong data-i18n="features.mobility.title">Esercizi di mobilità</strong>
+                <span data-i18n="features.mobility.body">Libreria mobilità/postura e protocolli assegnabili: filtra per limiti motori e costruisci schede di recupero e prevenzione.</span>
+              </span>
+              <span class="feature-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="feature-panel" hidden></div>
+          </article>
+          <article class="feature-item reveal" data-shots="21-pilates.png,21-pilates2.png" data-shot-caps="features.pilates.cap1,features.pilates.cap2">
+            <button type="button" class="feature-row" aria-expanded="false">
+              <span class="feature-num">25</span>
+              <span class="feature-text">
+                <strong data-i18n="features.pilates.title">Pacchetto Pilates</strong>
+                <span data-i18n="features.pilates.body">Pacchetto con esercizi mat e macchina, note e silhouette. Incluso in Studio &amp; Gym; acquisto una tantum per Athlete Pro e Piano Pro.</span>
+              </span>
+              <span class="feature-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="feature-panel" hidden></div>
+          </article>
+        </div>
+        <p class="feature-more reveal">
+          <a href="#backup-export" data-i18n="features.moreBackup">Backup e Export/Import →</a>
+          <a href="#mobility-pilates" data-i18n="features.moreMobility">Mobilità e Pilates →</a>
+          <a href="#screens" data-i18n="features.more">Esplora tutte le schermate →</a>
+          <a href="#plans" data-i18n="features.morePlans">Vedi i piani →</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="promo promo-analytics section" id="analytics">
+      <div class="container">
+        <div class="promo-analytics-head reveal">
+          <p class="promo-kicker" data-i18n="analytics.kicker">Analizza dati</p>
+          <h2 data-i18n="analytics.title">Progressi che raccontano il lavoro fatto</h2>
+          <p class="promo-lead" data-i18n="analytics.lead">Quattro viste collegate — composizione muscolare, performance, insights cardio/bio e aderenza al calendario — con mappa corporea KINEVA e filtri per periodo e cliente.</p>
+        </div>
+
+        <div class="analytics-showcase reveal">
+          <div class="analytics-visual">
+            <figure class="promo-broll analytics-broll analytics-shot">
+              <img class="analytics-shot-img"
+                   src="assets/screenshots/04-analytics-ipad.png?v=20261118g"
+                   alt="Analizza dati — volume, aderenza e cronologia su iPad (tutti gli atleti)"
+                   width="2732"
+                   height="2048"
+                   loading="lazy"
+                   decoding="async"
+                   data-fallbacks="04-analytics-ipad.png,04-progress.png,progress.png"
+                   onerror="window.strideShotFallback && window.strideShotFallback(this)">
+            </figure>
+            <div class="analytics-gym-chip" aria-hidden="true">
+              <span class="analytics-gym-dot"></span>
+              <span data-i18n="analytics.gymVisual">Analizza dati · iPad</span>
+            </div>
+          </div>
+
+          <div class="analytics-panels">
+            <article class="analytics-panel">
+              <span class="analytics-panel-icon" aria-hidden="true">📊</span>
+              <h3 data-i18n="analytics.p1.title">Composizione</h3>
+              <p data-i18n="analytics.p1.body">Distribuzione macro muscoli, top esercizi, frequenza sessioni e mappa corporea storica fronte/retro con evidenziazione zone lavorate.</p>
+            </article>
+            <article class="analytics-panel">
+              <span class="analytics-panel-icon" aria-hidden="true">🏆</span>
+              <h3 data-i18n="analytics.p2.title">Performance</h3>
+              <p data-i18n="analytics.p2.body">Intensità forza per fasce, zone cardio da FC, record personali e media di intensità nel periodo scelto.</p>
+            </article>
+            <article class="analytics-panel">
+              <span class="analytics-panel-icon" aria-hidden="true">🔬</span>
+              <h3 data-i18n="analytics.p3.title">Insights</h3>
+              <p data-i18n="analytics.p3.body">Trend passo, FC e dislivello; correlazioni carico ↔ biometria; panoramica team multi-cliente (Piano Pro e Gym).</p>
+            </article>
+            <article class="analytics-panel">
+              <span class="analytics-panel-icon" aria-hidden="true">📅</span>
+              <h3 data-i18n="analytics.p4.title">Aderenza e periodo</h3>
+              <p data-i18n="analytics.p4.body">Sessioni programmate vs completate, toggle bucket corrente o intero arco temporale, export JSON/PDF filtrato (Athlete Pro+).</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="analytics-muscle reveal">
+          <div class="analytics-muscle-copy">
+            <h3 data-i18n="analytics.muscle.title">Mappa muscolare sulle schede</h3>
+            <p data-i18n="analytics.muscle.body">Su home e nell’editor ogni routine mostra barra macro o silhouette anatomica KINEVA: capisci a colpo d’occhio upper, lower, core e zone target — prima ancora di avviare la sessione.</p>
+          </div>
+          <ul class="analytics-muscle-tags" aria-label="Zone muscolari">
+            <li data-i18n="analytics.muscle.tag1">Upper body</li>
+            <li data-i18n="analytics.muscle.tag2">Lower body</li>
+            <li data-i18n="analytics.muscle.tag3">Core</li>
+            <li data-i18n="analytics.muscle.tag4">Mobilità</li>
+          </ul>
+        </div>
+
+        <p class="promo-analytics-foot reveal">
+          <a class="btn btn-primary" href="#plans" data-i18n="analytics.cta">Vedi piani con analytics</a>
+          <span class="promo-caption" data-i18n="analytics.caption">Athlete Pro · Piano Pro · Studio &amp; Gym</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="promo promo-history section" id="history">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="promo-kicker" data-i18n="hist.kicker">Storico</p>
+          <h2 data-i18n="hist.title">La seduta, poi le finestre di tempo</h2>
+          <p class="promo-lead" data-i18n="hist.lead">Dopo l’allenamento i numeri già salvati restano sul telefono: tempo attivo, carico, calorie, frequenza e sforzo. Sotto, 7, 28 e 90 giorni. Non è un referto.</p>
+        </div>
+        <ol class="efficiency-cards reveal">
+          <li>
+            <strong data-i18n="hist.c1.title">Cinque numeri</strong>
+            <span data-i18n="hist.c1.body">Tempo attivo, carico (chili, chilometri o vasche), calorie, frequenza media e sforzo da 1 a 5. In tutti i piani, anche Free.</span>
+          </li>
+          <li>
+            <strong data-i18n="hist.c2.title">7, 28 e 90 giorni</strong>
+            <span data-i18n="hist.c2.body">Sedute fatte rispetto a quelle in calendario, carico e, se c’è una corsa, il passo. Dal Piano Athlete Pro il grafico delle settimane e la freccia rispetto alla stessa scheda precedente.</span>
+          </li>
+          <li>
+            <strong data-i18n="hist.c3.title">Clienti e studio</strong>
+            <span data-i18n="hist.c3.body">Piano Pro e Studio: gli ultimi 28 giorni su ogni cliente. Studio &amp; Gym: in cima all’elenco il totale dello studio e, se ci sono più trainer, la divisione.</span>
+          </li>
+        </ol>
+        <div class="efficiency-shots history-shots reveal">
+          <figure class="efficiency-shot efficiency-shot-it efficiency-shot-ipad">
+            <div class="hero-ipad-chrome efficiency-shot-frame history-shot-frame">
+              <img src="assets/screenshots/29-history-session-iphone-it.png?v=20261118g" alt="Riepilogo della seduta su iPad: tempo, carico, calorie, frequenza e sforzo" width="768" height="1024" onerror="this.closest('.history-shot-frame').classList.add('is-missing'); this.remove();">
+              <p class="history-slot-name">29-history-session-iphone-it.png</p>
+            </div>
+            <figcaption data-i18n="hist.shot.session">iPad — cinque numeri della seduta</figcaption>
+          </figure>
+          <figure class="efficiency-shot efficiency-shot-en efficiency-shot-ipad">
+            <div class="hero-ipad-chrome efficiency-shot-frame history-shot-frame">
+              <img src="assets/screenshots/29-history-session-iphone-en.png?v=20261118g" alt="Session readout on iPad: time, load, calories, heart rate and effort" width="768" height="1024" onerror="this.closest('.history-shot-frame').classList.add('is-missing'); this.remove();">
+              <p class="history-slot-name">29-history-session-iphone-en.png</p>
+            </div>
+            <figcaption data-i18n="hist.shot.session">iPad — five session figures</figcaption>
+          </figure>
+          <figure class="efficiency-shot efficiency-shot-it efficiency-shot-ipad">
+            <div class="hero-ipad-chrome efficiency-shot-frame history-shot-frame">
+              <img src="assets/screenshots/29-history-windows-iphone-it.png?v=20261118g" alt="Finestre di 7, 28 e 90 giorni su iPad" width="768" height="1024" onerror="this.closest('.history-shot-frame').classList.add('is-missing'); this.remove();">
+              <p class="history-slot-name">29-history-windows-iphone-it.png</p>
+            </div>
+            <figcaption data-i18n="hist.shot.windows">iPad — finestre di 7, 28 e 90 giorni</figcaption>
+          </figure>
+          <figure class="efficiency-shot efficiency-shot-en efficiency-shot-ipad">
+            <div class="hero-ipad-chrome efficiency-shot-frame history-shot-frame">
+              <img src="assets/screenshots/29-history-windows-iphone-en.png?v=20261118g" alt="7-, 28- and 90-day windows on iPad" width="768" height="1024" onerror="this.closest('.history-shot-frame').classList.add('is-missing'); this.remove();">
+              <p class="history-slot-name">29-history-windows-iphone-en.png</p>
+            </div>
+            <figcaption data-i18n="hist.shot.windows">iPad — 7-, 28- and 90-day windows</figcaption>
+          </figure>
+          <figure class="efficiency-shot efficiency-shot-it efficiency-shot-ipad">
+            <div class="hero-ipad-chrome efficiency-shot-frame history-shot-frame">
+              <img src="assets/screenshots/29-history-studio-ipad-it.png?v=20261118g" alt="Totale dello studio e divisione per trainer su iPad" width="900" height="720" onerror="this.closest('.history-shot-frame').classList.add('is-missing'); this.remove();">
+              <p class="history-slot-name">29-history-studio-ipad-it.png</p>
+            </div>
+            <figcaption data-i18n="hist.shot.studio">iPad — totale dello studio</figcaption>
+          </figure>
+          <figure class="efficiency-shot efficiency-shot-en efficiency-shot-ipad">
+            <div class="hero-ipad-chrome efficiency-shot-frame history-shot-frame">
+              <img src="assets/screenshots/29-history-studio-ipad-en.png?v=20261118g" alt="Studio total and per-trainer split on iPad" width="900" height="720" onerror="this.closest('.history-shot-frame').classList.add('is-missing'); this.remove();">
+              <p class="history-slot-name">29-history-studio-ipad-en.png</p>
+            </div>
+            <figcaption data-i18n="hist.shot.studio">iPad — studio total</figcaption>
+          </figure>
+        </div>
+        <p class="efficiency-shot-note reveal" data-i18n="hist.shot.note">Slot pronti per le catture. Se il file non c’è ancora, resta il nome da salvare in assets/screenshots. I numeri sono il registro dell’allenamento, non un referto.</p>
+      </div>
+    </section>
+
+    <section class="promo promo-casa section" id="autocarico">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="promo-kicker" data-i18n="casa.kicker">Autocarico</p>
+          <h2 data-i18n="casa.title">Esercizi da fare a casa</h2>
+          <p class="promo-lead" data-i18n="casa.lead">Quarantadue esercizi hanno la classe Autocarico: si svolgono a casa, senza attrezzi da palestra. In libreria stanno nel gruppo Autocarico, come Mobilità e Pilates. Attrezzo e tipo restano.</p>
+        </div>
+        <ol class="efficiency-cards reveal">
+          <li>
+            <strong data-i18n="casa.c1.title">Autocarico, da fare a casa</strong>
+            <span data-i18n="casa.c1.body">È il nome in scheda. Per chi si allena vuol dire: si fa a casa, solo con il corpo. Il piegamento resta Body weight e Compound, e in più Autocarico.</span>
+          </li>
+          <li>
+            <strong data-i18n="casa.c2.title">Tutto il corpo</strong>
+            <span data-i18n="casa.c2.body">Squat, affondi, ponte, piegamenti, schiena a terra, addome, cardio e stretching. Si fanno a casa: niente sbarra, panca o box.</span>
+          </li>
+          <li>
+            <strong data-i18n="casa.c3.title">Il gruppo in libreria</strong>
+            <span data-i18n="casa.c3.body">Il chip Autocarico apre il gruppo degli esercizi da fare a casa. Muscolo, attrezzo e tipo si possono ancora combinare.</span>
+          </li>
+        </ol>
+        <div class="efficiency-shots history-shots reveal">
+          <figure class="efficiency-shot efficiency-shot-it efficiency-shot-ipad">
+            <div class="hero-ipad-chrome efficiency-shot-frame history-shot-frame">
+              <img src="assets/screenshots/30-autocarico-library-iphone-it.png?v=20261118g" alt="Libreria con il filtro Autocarico: esercizi da fare a casa" width="1290" height="2796" onerror="this.closest('.history-shot-frame').classList.add('is-missing'); this.remove();">
+              <p class="history-slot-name">30-autocarico-library-iphone-it.png</p>
+            </div>
+            <figcaption data-i18n="casa.shot.library">iPhone — esercizi da fare a casa</figcaption>
+          </figure>
+          <figure class="efficiency-shot efficiency-shot-en efficiency-shot-ipad">
+            <div class="hero-ipad-chrome efficiency-shot-frame history-shot-frame">
+              <img src="assets/screenshots/30-autocarico-library-iphone-en.png?v=20261118g" alt="Library with the Autocarico filter: exercises you can do at home" width="1290" height="2796" onerror="this.closest('.history-shot-frame').classList.add('is-missing'); this.remove();">
+              <p class="history-slot-name">30-autocarico-library-iphone-en.png</p>
+            </div>
+            <figcaption data-i18n="casa.shot.library">iPhone — exercises you can do at home</figcaption>
+          </figure>
+          <figure class="efficiency-shot efficiency-shot-it efficiency-shot-ipad">
+            <div class="hero-ipad-chrome efficiency-shot-frame history-shot-frame">
+              <img src="assets/screenshots/30-autocarico-detail-iphone-it.png?v=20261118g" alt="Dettaglio esercizio Autocarico, da fare a casa" width="1290" height="2796" onerror="this.closest('.history-shot-frame').classList.add('is-missing'); this.remove();">
+              <p class="history-slot-name">30-autocarico-detail-iphone-it.png</p>
+            </div>
+            <figcaption data-i18n="casa.shot.detail">iPhone — dettaglio Autocarico</figcaption>
+          </figure>
+          <figure class="efficiency-shot efficiency-shot-en efficiency-shot-ipad">
+            <div class="hero-ipad-chrome efficiency-shot-frame history-shot-frame">
+              <img src="assets/screenshots/30-autocarico-detail-iphone-en.png?v=20261118g" alt="Autocarico exercise detail, for home" width="1290" height="2796" onerror="this.closest('.history-shot-frame').classList.add('is-missing'); this.remove();">
+              <p class="history-slot-name">30-autocarico-detail-iphone-en.png</p>
+            </div>
+            <figcaption data-i18n="casa.shot.detail">iPhone — Autocarico detail</figcaption>
+          </figure>
+        </div>
+        <p class="efficiency-shot-note reveal" data-i18n="casa.shot.note">Slot pronti per le catture. Se il file non c’è ancora, resta il nome da salvare in assets/screenshots.</p>
+      </div>
+    </section>
+
+    <section class="promo promo-watch section" id="watch">
+      <div class="container">
+        <div class="promo-watch-head reveal">
+          <p class="promo-kicker" data-i18n="watch.kicker">Apple Watch</p>
+          <h2 data-i18n="watch.title">KINEVA FIT</h2>
+          <p class="promo-line" data-i18n="watch.line">L’allenamento al polso, in sync con iPhone.</p>
+          <p class="promo-lead" data-i18n="watch.body">Invio schede (anche in batch), lista, avvio, serie e fine sessione al polso — analytics e storico tornano su iPhone. Complications KINEVA FIT (FC) e KINEVA Intervals sul quadrante.</p>
+        </div>
+
+        <div class="watch-showcase reveal">
+          <div class="watch-sequence" id="watchSequence" role="list" aria-label="Flusso Apple Watch">
+            <button type="button" class="watch-seq-item is-active" data-watch-promo="list" role="listitem" aria-pressed="true">
+              <div class="watch-bezel watch-bezel-lg">
+                <img class="screen-watch-shot"
+                     src="assets/screenshots/08-watch-list.png?v=20261118g"
+                     alt="Apple Watch · lista schede"
+                     data-fallbacks="08-watch.png,watch.png"
+                     onerror="window.strideWatchShotFallback && window.strideWatchShotFallback(this)">
+                <div class="screen screen-watch watch-mock" data-mock="list" hidden>
+                  <strong>Schede</strong>
+                  <span>Full Body A</span>
+                  <span>Push Day</span>
+                  <small>Sync iPhone</small>
+                </div>
+              </div>
+              <span class="watch-seq-cap" data-i18n="watch.cap1">1 · Lista</span>
+            </button>
+            <button type="button" class="watch-seq-item" data-watch-promo="start" role="listitem" aria-pressed="false">
+              <div class="watch-bezel watch-bezel-lg">
+                <img class="screen-watch-shot"
+                     src="assets/screenshots/08-watch-start.png?v=20261118g"
+                     alt="Apple Watch · avvio"
+                     data-fallbacks="08-watch.png,watch.png"
+                     onerror="window.strideWatchShotFallback && window.strideWatchShotFallback(this)">
+                <div class="screen screen-watch watch-mock" data-mock="start" hidden>
+                  <strong>Avvia</strong>
+                  <span>Full Body A</span>
+                  <small>4 esercizi</small>
+                </div>
+              </div>
+              <span class="watch-seq-cap" data-i18n="watch.cap2">2 · Avvio</span>
+            </button>
+            <button type="button" class="watch-seq-item" data-watch-promo="active" role="listitem" aria-pressed="false">
+              <div class="watch-bezel watch-bezel-lg">
+                <img class="screen-watch-shot"
+                     src="assets/screenshots/08-watch-active.png?v=20261118g"
+                     alt="Apple Watch · sessione"
+                     data-fallbacks="08-watch.png,watch.png"
+                     onerror="window.strideWatchShotFallback && window.strideWatchShotFallback(this)">
+                <div class="screen screen-watch watch-mock" data-mock="active" hidden>
+                  <strong>Serie 2</strong>
+                  <span>8 / 10</span>
+                  <small>Rec 0:45</small>
+                </div>
+              </div>
+              <span class="watch-seq-cap" data-i18n="watch.cap3">3 · Sessione</span>
+            </button>
+            <button type="button" class="watch-seq-item" data-watch-promo="done" role="listitem" aria-pressed="false">
+              <div class="watch-bezel watch-bezel-lg">
+                <img class="screen-watch-shot"
+                     src="assets/screenshots/08-watch-done.png?v=20261118g"
+                     alt="Apple Watch · fine"
+                     data-fallbacks="08-watch.png,watch.png"
+                     onerror="window.strideWatchShotFallback && window.strideWatchShotFallback(this)">
+                <div class="screen screen-watch watch-mock" data-mock="done" hidden>
+                  <strong>Fine</strong>
+                  <span>Sync OK</span>
+                  <small>→ iPhone</small>
+                </div>
+              </div>
+              <span class="watch-seq-cap" data-i18n="watch.cap4">4 · Fine</span>
+            </button>
+          </div>
+
+          <div class="watch-promo-steps" role="tablist" aria-label="Passi Apple Watch">
+            <button type="button" class="watch-promo-step active" data-watch-promo="list" role="tab" aria-selected="true">
+              <strong data-i18n="watch.s1.title">Lista schede</strong>
+              <span data-i18n="watch.s1.body">Le schede inviate da iPhone (singola o Gestione batch) appaiono al polso, con badge «su Watch» sul telefono.</span>
+            </button>
+            <button type="button" class="watch-promo-step" data-watch-promo="start" role="tab" aria-selected="false">
+              <strong data-i18n="watch.s2.title">Avvio rapido</strong>
+              <span data-i18n="watch.s2.body">Confermi la sessione e parti senza sbloccare il telefono.</span>
+            </button>
+            <button type="button" class="watch-promo-step" data-watch-promo="active" role="tab" aria-selected="false">
+              <strong data-i18n="watch.s3.title">Serie e recupero</strong>
+              <span data-i18n="watch.s3.body">Reps, serie e timer di riposo restano leggibili durante l’esercizio.</span>
+            </button>
+            <button type="button" class="watch-promo-step" data-watch-promo="done" role="tab" aria-selected="false">
+              <strong data-i18n="watch.s4.title">Fine e sync</strong>
+              <span data-i18n="watch.s4.body">Chiudi la sessione: dati e analytics tornano su iPhone.</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="watch-extras reveal">
+          <article class="watch-extra">
+            <h3 data-i18n="watch.x1.title">Complications</h3>
+            <p data-i18n="watch.x1.body">KINEVA FIT (FC / workout) e KINEVA Intervals (timer) sul quadrante — dopo aver aperto l’app Watch, aggiungile da Modifica quadrante.</p>
+          </article>
+          <article class="watch-extra">
+            <h3 data-i18n="watch.x2.title">Invio batch</h3>
+            <p data-i18n="watch.x2.body">Home → Gestione: seleziona più schede o un gruppo e inviale al polso in un unico transfer.</p>
+          </article>
+          <article class="watch-extra">
+            <h3 data-i18n="watch.x3.title">Pausa al polso</h3>
+            <p data-i18n="watch.x3.body">Tap per pausa, doppio tap per riprendere. Nuoto in vasca e GPS outdoor restano guidati anche da Watch.</p>
+          </article>
+        </div>
+
+        <p class="promo-watch-foot reveal">
+          <a class="btn btn-primary" href="#plans" data-i18n="watch.cta">Vedi piani Athlete</a>
+          <span class="promo-caption" data-i18n="watch.caption">Apple Watch · sync con iPhone</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="promo promo-ipad section" id="ipad">
+      <div class="container">
+        <div class="promo-ipad-head reveal">
+          <p class="promo-kicker" data-i18n="ipad.kicker">iPad, se lo vuoi</p>
+          <h2 data-i18n="ipad.title">KINEVA FIT</h2>
+          <p class="promo-line" data-i18n="ipad.line">Lo schermo più grande, per te o per lo studio.</p>
+          <aside class="ipad-recommend">
+            <p class="ipad-recommend-kicker" data-i18n="ipad.recommend.kicker">Piano Pro e Studio &amp; Gym, su iPhone e su iPad</p>
+            <p class="ipad-recommend-body" data-i18n="ipad.recommend.body">Anche chi si allena da solo può usare l’iPad. Su iPhone il piano è completo. Su iPad schede e grafici restano affiancati: più cose visibili insieme. Il layout si adatta da solo.</p>
+            <p class="ipad-recommend-seat" data-i18n="ipad.recommend.seat">L’iPad conta come un dispositivo della licenza (Piano Pro: 2 posti, Studio &amp; Gym: 3, Apple Watch escluso).</p>
+          </aside>
+          <p class="promo-lead" data-i18n="ipad.body">Su iPad gestisci profili, schede e consegna: File, Email o WhatsApp, PDF illustrato (GIF + QR) — da Trainer Pro fino a Studio &amp; Gym.</p>
+        </div>
+
+        <div class="ipad-showcase reveal">
+          <div class="ipad-visual">
+            <div class="ipad-hero" id="ipadHeroCarousel" data-ipad-carousel>
+              <div class="ipad-pro-frame" aria-hidden="false">
+                <div class="ipad-pro-chrome">
+                  <span class="ipad-pro-cam" aria-hidden="true"></span>
+                  <div class="ipad-pro-screen">
+                    <div class="ipad-carousel-slides" aria-live="polite">
+                      <img class="ipad-pro-shot is-active"
+                           data-ipad-slide="0"
+                           src="assets/screenshots/10-anagrafica-ipad.png?v=20261118g"
+                           alt="iPad Pro · anagrafiche a quadratoni"
+                           data-caption-key="ipad.carousel.cap1"
+                           data-fallbacks="10-trainer-ipad.png,10-trainer.png"
+                           onerror="window.strideIpadShotFallback && window.strideIpadShotFallback(this)">
+                      <img class="ipad-pro-shot"
+                           data-ipad-slide="1"
+                           src="assets/screenshots/10-anagrafica-detail-ipad.png?v=20261118g"
+                           alt="iPad Pro · dettaglio anagrafica cliente"
+                           data-caption-key="ipad.carousel.cap2"
+                           hidden
+                           data-fallbacks="10-anagrafica-ipad.png,10-trainer-ipad.png,10-trainer.png"
+                           onerror="window.strideIpadShotFallback && window.strideIpadShotFallback(this)">
+                      <img class="ipad-pro-shot"
+                           data-ipad-slide="2"
+                           src="assets/screenshots/10-bio-ipad.png?v=20261118g"
+                           alt="iPad Pro · dati biometrici"
+                           data-caption-key="ipad.carousel.cap3"
+                           hidden
+                           data-fallbacks="10-anagrafica-detail-ipad.png,10-trainer-ipad.png,10-trainer.png"
+                           onerror="window.strideIpadShotFallback && window.strideIpadShotFallback(this)">
+                    </div>
+                    <div class="ipad-pro-mock" id="ipadHeroMock" hidden>
+                      <aside class="ipad-mock-side">
+                        <strong>Clienti</strong>
+                        <small>Anna · Marco · Luca</small>
+                      </aside>
+                      <div class="ipad-mock-main">
+                        <p class="ipad-mock-title">Full Body A</p>
+                        <p class="ipad-mock-meta">Assegna · WhatsApp · PDF</p>
+                        <div class="ipad-mock-rows">
+                          <span></span><span></span><span></span><span></span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <p class="ipad-pro-badge">iPad Pro</p>
+              </div>
+              <div class="ipad-carousel-controls">
+                <button type="button" class="ipad-carousel-nav" data-ipad-carousel-prev aria-label="Immagine precedente">‹</button>
+                <div class="ipad-carousel-dots" role="tablist" aria-label="Snapshot tavolo di lavoro" data-ipad-carousel-dots></div>
+                <button type="button" class="ipad-carousel-nav" data-ipad-carousel-next aria-label="Immagine successiva">›</button>
+              </div>
+              <p class="ipad-hero-caption" id="ipadHeroCaption" data-i18n="ipad.carousel.cap1">iPad Pro · Anagrafiche a quadratoni</p>
+              <p class="ipad-carousel-hint" data-i18n="ipad.carousel.hint">3 snapshot · scorri · clic per zoom</p>
+            </div>
+          </div>
+
+          <div class="ipad-steps" role="tablist" aria-label="Funzioni iPad">
+            <button type="button" class="ipad-step-btn active" data-ipad-step="clients" role="tab" aria-selected="true">
+              <strong data-i18n="ipad.s1.title">Profili clienti</strong>
+              <span data-i18n="ipad.s1.body">Su iPad anagrafiche a quadratoni con Apri: note, limitazioni, sport e biometria — area protetta da PIN.</span>
+            </button>
+            <button type="button" class="ipad-step-btn" data-ipad-step="editor" role="tab" aria-selected="false">
+              <strong data-i18n="ipad.s2.title">Schede e editor</strong>
+              <span data-i18n="ipad.s2.body">Crea e personalizza routine sul canvas ampio del tablet; tecniche avanzate e T21.</span>
+            </button>
+            <button type="button" class="ipad-step-btn" data-ipad-step="send" role="tab" aria-selected="false">
+              <strong data-i18n="ipad.s3.title">Invio all’app</strong>
+              <span data-i18n="ipad.s3.body">Assegna e trasmetti le schede alle app dei tuoi atleti, con stato di consegna.</span>
+            </button>
+            <button type="button" class="ipad-step-btn" data-ipad-step="share" role="tab" aria-selected="false">
+              <strong data-i18n="ipad.s4.title">File, Email, WhatsApp</strong>
+              <span data-i18n="ipad.s4.body">PDF compatto o illustrato (QR YouTube, silhouette — GIF Gym Visual solo in-app), immagine HD e JSON — File, Email o WhatsApp; copia sempre salvata.</span>
+            </button>
+            <button type="button" class="ipad-step-btn" data-ipad-step="studio" role="tab" aria-selected="false">
+              <strong data-i18n="ipad.s5.title">Studio &amp; Gym</strong>
+              <span data-i18n="ipad.s5.body">Clienti illimitati, multi‑trainer, sospensioni, condivisione atleti, mobilità/postura e report su tutta la rosa.</span>
+            </button>
+          </div>
+        </div>
+
+        <p class="promo-ipad-foot reveal">
+          <a class="btn btn-primary" href="#plans" data-i18n="ipad.cta">Vedi piani Trainer e Studio</a>
+          <span class="promo-caption" data-i18n="ipad.caption">iPad · Trainer Pro → Studio &amp; Gym</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="promo promo-studio section" id="trainer-studio">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="promo-kicker" data-i18n="studio.kicker">Piano Pro · Studio &amp; Gym</p>
+          <h2 data-i18n="studio.title">Il back-office della tua palestra</h2>
+          <p data-i18n="studio.subtitle">Schede del profilo, clienti, Oggi della sala, anagrafica, calendario e disponibilità, multi‑trainer con Supervisore, griglia schede per trainer, stampa dei registri, sospensione, condivisione atleti, consegna File/Email/WhatsApp, PDF illustrati e backup — area protetta da PIN.</p>
+        </div>
+        <p class="studio-ipad-banner reveal">
+          <span data-i18n="studio.ipadBanner">Su iPhone il piano è completo. Su iPad anagrafiche, schede e grafici restano affiancati e il layout si adatta da solo.</span>
+          <a href="#ipad" data-i18n="studio.ipadBannerLink">Vedi il layout iPad</a>
+        </p>
+
+        <ol class="studio-workflow reveal" aria-label="Flusso trainer">
+          <li>
+            <strong data-i18n="studio.flow1.title">1 · Crea le schede del profilo</strong>
+            <span data-i18n="studio.flow1.body">Componi sul tuo profilo: template, tecniche avanzate e T21.</span>
+          </li>
+          <li>
+            <strong data-i18n="studio.flow2.title">2 · Assegna a clienti e trainer</strong>
+            <span data-i18n="studio.flow2.body">Una scheda a un cliente, o una scheda a un trainer. In Studio la griglia non manda tutto a tutti.</span>
+          </li>
+          <li>
+            <strong data-i18n="studio.flow3.title">3 · Consegna, stampa e governa</strong>
+            <span data-i18n="studio.flow3.body">PDF, stampa dei registri e, per il Supervisore, autorizzazione a modificare la scheda dello studio.</span>
+          </li>
+        </ol>
+
+        <div class="sheet-print reveal" id="sheet-print">
+          <h3 data-i18n="studio.sheet.title">Scheda da consegnare in palestra</h3>
+          <p data-i18n="studio.sheet.body">Solo Piano Pro e Studio &amp; Gym, con abbonamento a pagamento. Home → ⋯ → Stampa manda la scheda illustrata in A4 orizzontale alla stampante Wi-Fi o Bluetooth già collegata. Restano foto, QR, note, serie, target, recupero e kg; Fatte si compila a mano. Telefono, indirizzo ed email compaiono se li salvi in Dati Studio.</p>
+          <div class="sheet-print-slots">
+            <figure class="studio-snap-frame studio-snap-slot">
+              <img src="assets/screenshots/28-scheda-menu.png?v=20261118g" alt="" width="1290" height="2796" loading="lazy" decoding="async">
+              <span class="studio-snap-slot-label" data-i18n="studio.sheet.slotMenu">Slot · 28-scheda-menu.png — Home → ⋯ → Stampa</span>
+            </figure>
+            <figure class="studio-snap-frame studio-snap-slot">
+              <img src="assets/screenshots/28-scheda-a4.png?v=20261118g" alt="" width="1240" height="1754" loading="lazy" decoding="async">
+              <span class="studio-snap-slot-label" data-i18n="studio.sheet.slotPage">Slot · 28-scheda-a4.png — pagina A4 orizzontale</span>
+            </figure>
+            <figure class="studio-snap-frame studio-snap-slot">
+              <img src="assets/screenshots/28-scheda-contatti.png?v=20261118g" alt="" width="1290" height="2796" loading="lazy" decoding="async">
+              <span class="studio-snap-slot-label" data-i18n="studio.sheet.slotContacts">Slot · 28-scheda-contatti.png — Dati Studio</span>
+            </figure>
+          </div>
+        </div>
+
+        <div class="sheet-print reveal" id="studio-sheets">
+          <h3 data-i18n="studio.sheets.title">Schede dello studio e registri</h3>
+          <p data-i18n="studio.sheets.body">Il supervisore assegna una scheda a un trainer per volta, da una griglia. Senza autorizzazione il trainer non la modifica: può mandarla ai clienti e adattare solo la loro copia. Trainer Pro e Studio stampano, in A4 orizzontale, la matrice clienti/trainer e la matrice schede/trainer.</p>
+          <div class="sheet-print-slots sheet-print-slots--pair">
+            <figure class="studio-snap-frame studio-snap-slot lang-it">
+              <img src="assets/screenshots/31-schede-trainer-ipad-it.png?v=20261118g" alt="iPad — griglia schede per trainer, italiano" width="2732" height="2048" loading="lazy" decoding="async">
+              <span class="studio-snap-slot-label" data-i18n="studio.sheets.slotGridIt">Slot iPad · 31-schede-trainer-ipad-it.png — Assegna schede ai trainer</span>
+            </figure>
+            <figure class="studio-snap-frame studio-snap-slot lang-en">
+              <img src="assets/screenshots/31-schede-trainer-ipad-en.png?v=20261118g" alt="iPad — routine per trainer grid, English" width="2732" height="2048" loading="lazy" decoding="async">
+              <span class="studio-snap-slot-label" data-i18n="studio.sheets.slotGridEn">Slot iPad · 31-schede-trainer-ipad-en.png — Assign routines to trainers</span>
+            </figure>
+            <figure class="studio-snap-frame studio-snap-slot lang-it">
+              <img src="assets/screenshots/31-registri-ipad-it.png?v=20261118g" alt="iPad — stampa registri, italiano" width="2732" height="2048" loading="lazy" decoding="async">
+              <span class="studio-snap-slot-label" data-i18n="studio.sheets.slotPrintIt">Slot iPad · 31-registri-ipad-it.png — Stampa registri</span>
+            </figure>
+            <figure class="studio-snap-frame studio-snap-slot lang-en">
+              <img src="assets/screenshots/31-registri-ipad-en.png?v=20261118g" alt="iPad — print registers, English" width="2732" height="2048" loading="lazy" decoding="async">
+              <span class="studio-snap-slot-label" data-i18n="studio.sheets.slotPrintEn">Slot iPad · 31-registri-ipad-en.png — Print registers</span>
+            </figure>
+          </div>
+        </div>
+
+        <div class="sheet-print reveal" id="client-registry">
+          <h3 data-i18n="studio.registry.title">Stampa anagrafica clienti</h3>
+          <p data-i18n="studio.registry.body">Da Anagrafica clienti, l’icona stampante prepara il PDF in A4 orizzontale. Ci finiscono i clienti visibili a chi stampa. I campi che il proprietario ha nascosto restano fuori dalla pagina. Il file nasce sul dispositivo e va solo alla stampante o al canale scelto da chi stampa.</p>
+          <div class="sheet-print-slots sheet-print-slots--one">
+            <figure class="studio-snap-frame studio-snap-slot lang-it">
+              <img src="assets/screenshots/32-anagrafica-clienti-ipad-it.png?v=20261118g" alt="iPad — stampa anagrafica clienti, italiano" width="2732" height="2048" loading="lazy" decoding="async">
+              <span class="studio-snap-slot-label" data-i18n="studio.registry.slotIt">Slot iPad · 32-anagrafica-clienti-ipad-it.png — Anagrafica clienti</span>
+            </figure>
+            <figure class="studio-snap-frame studio-snap-slot lang-en">
+              <img src="assets/screenshots/32-anagrafica-clienti-ipad-en.png?v=20261118g" alt="iPad — print client registry, English" width="2732" height="2048" loading="lazy" decoding="async">
+              <span class="studio-snap-slot-label" data-i18n="studio.registry.slotEn">iPad slot · 32-anagrafica-clienti-ipad-en.png — Client registry</span>
+            </figure>
+          </div>
+        </div>
+
+        <div class="sheet-print reveal" id="sala-clienti">
+          <h3 data-i18n="studio.floor.title">Sala, clienti e giornata</h3>
+          <p data-i18n="studio.floor.lead">Piano Pro e Studio &amp; Gym. La Home si apre su Oggi. Anagrafica, calendario e disponibilità restano sul dispositivo.</p>
+          <ol class="efficiency-cards">
+            <li>
+              <strong data-i18n="studio.floor.c1.title">Oggi</strong>
+              <span data-i18n="studio.floor.c1.body">Sedute del giorno in ordine di orario, e chi è da richiamare. Avvia, Assente e Completa. Una seduta completata può tornare pianificata o assente. Il trainer vede i propri clienti; il supervisore vede la sala.</span>
+            </li>
+            <li>
+              <strong data-i18n="studio.floor.c2.title">Anagrafica clienti</strong>
+              <span data-i18n="studio.floor.c2.body">Elenco a tutta pagina, filtri Tutti, Attivi e Sospesi, e su Studio uno o più trainer. Sotto ogni nome: date di presenza e di assenza. Quattro segnali dicono se ci sono schede, storico, biometria e calendario. Il filtro cerca anche sport, limitazioni e mobilità.</span>
+            </li>
+            <li>
+              <strong data-i18n="studio.floor.c3.title">Calendario e disponibilità</strong>
+              <span data-i18n="studio.floor.c3.body">Il profilo resta di chi è entrato. I clienti si scelgono in colonna, anche in ordine alfabetico. Il supervisore ha giorno, settimana, mese e anno. Da Oggi si aprono le fasce orarie: se il supervisore le blocca, la modifica del trainer resta in attesa.</span>
+            </li>
+            <li>
+              <strong data-i18n="studio.floor.c4.title">Foto e profilo</strong>
+              <span data-i18n="studio.floor.c4.body">Le foto di clienti, trainer e studio si accendono da Immagini in anagrafica. Ogni utente, anche il supervisore e il trainer, apre la propria anagrafica e i dati biometrici. Su Piano Pro e Studio: Backup totale clienti e Svuota dati clienti, con presa visione e PIN.</span>
+            </li>
+          </ol>
+        </div>
+
+        <div class="studio-portal reveal" id="studio-portal">
+          <h3 data-i18n="studio.portal.title">Portale da scrivania</h3>
+          <p data-i18n="studio.portal.body">Anagrafiche, schede e note esercizio da Mac o PC, poi Importa Schede sull’app. Il file si scarica solo con il codice personale dell’abbonamento annuale di Piano Pro o Studio &amp; Gym, da Impostazioni → Trainer Pro. Non vale per il mensile, in prova, né con Free o Athlete Pro. Nel portale, Mobilità compare solo con quel codice; Pilates è incluso con Studio &amp; Gym, mentre con Piano Pro serve il Pacchetto Pilates acquistato. Il programma non contiene le GIF animate: ogni esercizio ha al massimo tre immagini fisse.</p>
+          <form id="studio-portal-form" autocomplete="off">
+            <label for="studio-portal-code" data-i18n="studio.portal.label">Codice del portale</label>
+            <input id="studio-portal-code" name="code" type="text" inputmode="text" autocomplete="off" spellcheck="false" required>
+            <button class="btn btn-primary" type="submit" data-i18n="studio.portal.submit">Scarica il portale</button>
+            <p id="studio-portal-msg" role="status" hidden></p>
+          </form>
+          <p data-i18n="studio.portal.disclaimer">KINEVA FIT Studio è lo stesso strumento dell’app: un diario di allenamento, non un dispositivo medico. Non fa diagnosi, terapie o prescrizioni. Schede e carichi li scrive chi usa il programma. Con una patologia, in gravidanza, dopo un infortunio o sotto i 18 anni, consulta un medico prima di iniziare.</p>
+          <p data-i18n="studio.portal.images">Le GIF animate restano nell’app. Il programma non le contiene: per ogni esercizio mostra al massimo tre fotogrammi fissi (inizio, metà, fine), con licenza Gym Visual. È vietato estrarli, copiarli, cederli o ridistribuirli, e usarli in modo non conforme a quella licenza. Non sono un catalogo a parte.</p>
+        </div>
+
+        <div class="studio-snaps-head reveal">
+          <h3 data-i18n="studio.snaps.title">Snapshot iPad in carosello</h3>
+          <p data-i18n="studio.snaps.lead">Una cornice alla volta: gestione trainer, assegnazione, tabella clienti × trainer, trasferimento, anagrafica a quadratoni e biometria — scorri o clicca per zoom.</p>
+        </div>
+
+        <div class="studio-carousel reveal" id="studioCarousel" data-studio-carousel>
+          <div class="studio-carousel-stage">
+            <button type="button" class="studio-carousel-nav studio-carousel-nav--prev" data-studio-carousel-prev aria-label="Snapshot precedente">‹</button>
+            <div class="studio-snapshots" id="studioSnapshots" aria-live="polite" aria-roledescription="carosello" aria-label="Snapshot iPad Studio">
+              <article class="studio-snap is-active" data-studio-slide="0">
+                <figure class="studio-snap-frame">
+                  <img src="assets/screenshots/11-studio-ipad.png?v=20261118g"
+                       alt="iPad — Gestione trainer e posti Supervisore"
+                       width="2732"
+                       height="2048"
+                       loading="lazy"
+                       decoding="async"
+                       data-fallbacks="11-studio-ipad.png,10-trainer-ipad.png,10-trainer.png">
+                  <span class="studio-snap-badge" data-i18n="studio.snap1.badge">01 · Gestione trainer</span>
+                </figure>
+                <h4 data-i18n="studio.snap1.title">Gestione trainer e posti sul device</h4>
+                <p data-i18n="studio.snap1.body">Il Supervisore crea fino a 3 trainer (nome + PIN), abilita chi entra nei turni e sospende lo staff senza cancellare i dati. Un Supervisore + 3 posti; in testata vedi sempre il ruolo attivo.</p>
+                <p class="studio-snap-path" data-i18n="studio.snap1.path">Percorso: login (rotella + PIN) → Gestione trainer · Piano Studio &amp; Gym</p>
+              </article>
+
+              <article class="studio-snap" data-studio-slide="1" hidden>
+                <figure class="studio-snap-frame">
+                  <img src="assets/screenshots/10-send-ipad.png?v=20261118g"
+                       alt="iPad — assegnazione schede e clienti all’atleta"
+                       width="2732"
+                       height="2048"
+                       loading="lazy"
+                       decoding="async"
+                       data-fallbacks="10-send-ipad.png,10-trainer-ipad.png,10-trainer.png">
+                  <span class="studio-snap-badge" data-i18n="studio.snap2.badge">02 · Assegnazione clienti</span>
+                </figure>
+                <h4 data-i18n="studio.snap2.title">Assegnare clienti e schede allo staff</h4>
+                <p data-i18n="studio.snap2.body">Chi crea l’atleta ne è proprietario. Il supervisore può darsi un nome e condividere il cliente. Il ricevente consulta schede e storico. In anagrafica Modifica si apre in sola lettura e Duplica è disabilitato. Solo proprietario e Supervisore cancellano o cambiano la condivisione.</p>
+                <p class="studio-snap-path" data-i18n="studio.snap2.path">Percorso: ☰ drawer → ⋯ sul cliente → Condividi con i trainer · oppure assegna schede dal catalogo master</p>
+              </article>
+
+              <article class="studio-snap" data-studio-slide="2" hidden>
+                <figure class="studio-snap-frame studio-snap-slot">
+                  <img src="assets/screenshots/27-assignment-matrix-ipad.png?v=20261118g"
+                       alt="iPad — tabella assegnazioni clienti e trainer"
+                       width="2732"
+                       height="2048"
+                       loading="lazy"
+                       decoding="async">
+                  <span class="studio-snap-slot-label" data-i18n="studio.snapMatrix.slot">Slot snapshot · salva il file come 27-assignment-matrix-ipad.png</span>
+                  <span class="studio-snap-badge" data-i18n="studio.snapMatrix.badge">03 · Tabella assegnazioni</span>
+                </figure>
+                <h4 data-i18n="studio.snapMatrix.title">Tabella assegnazioni: clienti e trainer</h4>
+                <p data-i18n="studio.snapMatrix.body">Solo il Supervisore. Ogni riga è un cliente, ogni colonna un trainer. Nella legenda: una persona è il proprietario, due persone la condivisione, il trattino nessun legame. La cella assegna, condivide o toglie. La colonna sospende o riattiva. Il nome apre l’anagrafica.</p>
+                <p class="studio-snap-path" data-i18n="studio.snapMatrix.path">Percorso: Altro → Trainer Pro → Strumenti studio → Gestione trainer → Assegnazioni · Piano Studio &amp; Gym</p>
+              </article>
+
+              <article class="studio-snap" data-studio-slide="3" hidden>
+                <figure class="studio-snap-frame">
+                  <img src="assets/screenshots/10-share-ipad.png?v=20261118g"
+                       alt="iPad — condivisione e trasferimento clienti / esportazioni"
+                       width="2732"
+                       height="2048"
+                       loading="lazy"
+                       decoding="async"
+                       data-fallbacks="10-share-ipad.png,10-send-ipad.png,10-trainer-ipad.png">
+                  <span class="studio-snap-badge" data-i18n="studio.snap3.badge">04 · Trasferimento</span>
+                </figure>
+                <h4 data-i18n="studio.snap3.title">Trasferire clienti e profili trainer</h4>
+                <p data-i18n="studio.snap3.body">Sullo stesso device: togli o sposta la condivisione tra trainer senza perdere lo storico del proprietario. Tra iPad/iPhone: export/import del profilo trainer (clienti + schede + storico) — distinto dal Backup Completo e dal solo JSON schede.</p>
+                <p class="studio-snap-path" data-i18n="studio.snap3.path">Percorso: Condividi con i trainer · Export/import profilo trainer · vedi anche #staff-trainers e #backup-export</p>
+              </article>
+
+              <article class="studio-snap" data-studio-slide="4" hidden>
+                <figure class="studio-snap-frame">
+                  <img src="assets/screenshots/10-anagrafica-ipad.png?v=20261118g"
+                       alt="iPad — anagrafiche clienti a quadratoni, area protetta PIN"
+                       width="2732"
+                       height="2048"
+                       loading="lazy"
+                       decoding="async"
+                       data-fallbacks="10-anagrafica-ipad.png,10-trainer-ipad.png,10-trainer.png">
+                  <span class="studio-snap-badge" data-i18n="studio.snap4.badge">05 · Anagrafica</span>
+                </figure>
+                <h4 data-i18n="studio.snap4.title">Anagrafiche clienti a quadratoni</h4>
+                <p data-i18n="studio.snap4.body">Su iPad l’elenco clienti è una griglia di tile grandi: nome, stato scheda e pulsante Apri. Tocca un quadratone per entrare nel profilo (note, limitazioni, sport) nell’area protetta da PIN — più leggibile del semplice elenco.</p>
+                <p class="studio-snap-path" data-i18n="studio.snap4.path">Percorso: Anagrafica clienti (tablet) · area PIN Trainer / Studio</p>
+              </article>
+
+              <article class="studio-snap" data-studio-slide="5" hidden>
+                <figure class="studio-snap-frame">
+                  <img src="assets/screenshots/10-bio-ipad.png?v=20261118g"
+                       alt="iPad — dati biometrici del cliente selezionato"
+                       width="2732"
+                       height="2048"
+                       loading="lazy"
+                       decoding="async"
+                       data-fallbacks="10-bio-ipad.png,10-anagrafica-ipad.png,10-trainer-ipad.png">
+                  <span class="studio-snap-badge" data-i18n="studio.snap5.badge">06 · Biometria</span>
+                </figure>
+                <h4 data-i18n="studio.snap5.title">Dati biometrici del cliente</h4>
+                <p data-i18n="studio.snap5.body">Dopo Apri, sul tablet vedi peso, altezza, composizione e storico misure accanto all’anagrafica — master–detail pensato per il canvas iPad, senza lasciare la scheda cliente.</p>
+                <p class="studio-snap-path" data-i18n="studio.snap5.path">Percorso: Anagrafica clienti → Apri tile → pannello biometria</p>
+              </article>
+            </div>
+            <button type="button" class="studio-carousel-nav studio-carousel-nav--next" data-studio-carousel-next aria-label="Snapshot successiva">›</button>
+          </div>
+          <div class="studio-carousel-dots" role="tablist" aria-label="Scegli snapshot" data-studio-carousel-dots></div>
+          <p class="studio-carousel-hint" data-i18n="studio.snaps.carouselHint">Scorri · 6 snapshot · clic per zoom</p>
+        </div>
+
+        <figure class="promo-broll studio-broll reveal">
+          <video class="promo-broll-video"
+                 muted
+                 loop
+                 playsinline
+                 autoplay
+                 preload="metadata"
+                 poster="assets/screenshots/10-trainer.png?v=20261118g"
+                 aria-label="Demo area trainer">
+            <source src="assets/videos/broll-trainer.mp4" type="video/mp4">
+          </video>
+          <figcaption data-i18n="studio.brollCaption">Clienti e strumenti Trainer Pro — anteprima in-app</figcaption>
+        </figure>
+
+        <div class="studio-groups reveal">
+          <div class="studio-group">
+            <h3 class="studio-group-title" data-i18n="studio.g1.title">Gestione massiva schede</h3>
+            <div class="studio-grid">
+              <article class="studio-card">
+                <span class="studio-card-num">01</span>
+                <h4 data-i18n="studio.g1.c1.title">Distribuzione da catalogo master</h4>
+                <p data-i18n="studio.g1.c1.body">Seleziona gruppi o schede dal profilo master e assegnale in blocco a N clienti; avviso se esistono già schede omonime.</p>
+              </article>
+              <article class="studio-card">
+                <span class="studio-card-num">02</span>
+                <h4 data-i18n="studio.g1.c2.title">Archivia ed elimina in batch</h4>
+                <p data-i18n="studio.g1.c2.body">Vista per atleta o per scheda: cerca, seleziona multiplo, archivia o elimina. Notifica email BCC opzionale agli interessati.</p>
+              </article>
+              <article class="studio-card">
+                <span class="studio-card-num">03</span>
+                <h4 data-i18n="studio.g1.c3.title">Pulizia multi-cliente</h4>
+                <p data-i18n="studio.g1.c3.body">Elimina schede obsolete su più profili in un’unica operazione — ideale per cambi stagione o fine ciclo.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="studio-group">
+            <h3 class="studio-group-title" data-i18n="studio.g2.title">Consegna schede ai clienti</h3>
+            <div class="studio-grid">
+              <article class="studio-card">
+                <span class="studio-card-num">04</span>
+                <h4 data-i18n="studio.g2.c1.title">JSON importabile in KINEVA FIT</h4>
+                <p data-i18n="studio.g2.c1.body">Export con profilo, schede ed esercizi custom incorporati. L’atleta con Athlete Pro a pagamento le importa sul proprio profilo. Un collega con Piano Pro o Studio sceglie i clienti destinazione.</p>
+              </article>
+              <article class="studio-card">
+                <span class="studio-card-num">05</span>
+                <h4 data-i18n="studio.g2.c2.title">PDF illustrato e compatto</h4>
+                <p data-i18n="studio.g2.c2.body">Tabella compatta o illustrata: QR YouTube, silhouette e istruzioni sulla riga (GIF Gym Visual solo in-app), stesso numero #. Logo studio; export massivo sequenziale.</p>
+              </article>
+              <article class="studio-card">
+                <span class="studio-card-num">06</span>
+                <h4 data-i18n="studio.g2.c3.title">File, Email, WhatsApp e HD</h4>
+                <p data-i18n="studio.g2.c3.body">Dopo il formato scegli dove mandare il file. Copia sempre salvata sul dispositivo. Immagine HD per la chat; badge «INVIATA» e invio alle Apple Watch dei clienti.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="studio-group">
+            <h3 class="studio-group-title" data-i18n="studio.g3.title">Database e personalizzazione</h3>
+            <div class="studio-grid">
+              <article class="studio-card">
+                <span class="studio-card-num">07</span>
+                <h4 data-i18n="studio.g3.c3.title">Enciclopedia PDF (segmenti + completa)</h4>
+                <p data-i18n="studio.g3.c3.body">Segmenti Upper/Lower/Core/Mobilità (Pro/Studio). Dump catalogo solo Studio & Gym: QR YouTube, silhouette e branding (GIF solo in-app).</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="studio-group">
+            <h3 class="studio-group-title" data-i18n="studio.g4.title">Sicurezza profilo ↔ esercizi</h3>
+            <div class="studio-grid">
+              <article class="studio-card">
+                <span class="studio-card-num">08</span>
+                <h4 data-i18n="studio.g4.c1.title">Limitazioni nel profilo cliente</h4>
+                <p data-i18n="studio.g4.c1.body">Anagrafica completa: limitazioni motorie attive, sport, protocolli mobilità (Piano Pro e Studio), biometria e obiettivi — tutto filtrato per cliente.</p>
+              </article>
+              <article class="studio-card">
+                <span class="studio-card-num">09</span>
+                <h4 data-i18n="studio.g4.c2.title">Filtro «Nascondi inadatti»</h4>
+                <p data-i18n="studio.g4.c2.body">In selezione esercizi gli movimenti in conflitto con il profilo vengono nascosti; banner in sessione e avvisi su PDF/immagini export.</p>
+              </article>
+              <article class="studio-card">
+                <span class="studio-card-num">10</span>
+                <h4 data-i18n="studio.g4.c3.title">Smart Swap muscolare</h4>
+                <p data-i18n="studio.g4.c3.body">In allenamento, sostituisci un esercizio restando sullo stesso gruppo muscolare — coerenza di stimolo senza rifare la scheda.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="studio-group">
+            <h3 class="studio-group-title" data-i18n="studio.g5.title">Clienti, dati e continuità</h3>
+            <div class="studio-grid">
+              <article class="studio-card">
+                <span class="studio-card-num">11</span>
+                <h4 data-i18n="studio.g5.c1.title">Gestione clienti multi-profilo</h4>
+                <p data-i18n="studio.g5.c1.body">Fino a 8 clienti (Pro) o illimitati (Studio): ricerca, duplica, sospendi/riattiva ed elimina batch; export CSV biometria e storico.</p>
+              </article>
+              <article class="studio-card">
+                <span class="studio-card-num">12</span>
+                <h4 data-i18n="studio.g5.c2.title">Backup ≠ Export / Import</h4>
+                <p data-i18n="studio.g5.c2.body">Flussi distinti: Backup Completo (tu→tuo device), JSON schede (trainer↔collega via Importa Schede), ZIP storico (tu→archivio→tu), PDF al cliente. Dettaglio in #backup-export.</p>
+              </article>
+              <article class="studio-card">
+                <span class="studio-card-num">13</span>
+                <h4 data-i18n="studio.g5.c3.title">Calendario PT e branding</h4>
+                <p data-i18n="studio.g5.c3.body">Appuntamenti trainer nel calendario, logo e nome studio su ogni PDF, area Pro con PIN, Face ID / Touch ID, codice recupero 8 cifre e condivisione file tra colleghi.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="studio-group">
+            <h3 class="studio-group-title" data-i18n="studio.g6.title">Analytics e reportistica</h3>
+            <div class="studio-grid">
+              <article class="studio-card">
+                <span class="studio-card-num">14</span>
+                <h4 data-i18n="studio.g6.c1.title">Export progressi JSON/PDF</h4>
+                <p data-i18n="studio.g6.c1.body">Esporta workout, biometria e analytics per uno o più clienti con filtri su periodo e intervallo date — share sheet nativo.</p>
+              </article>
+              <article class="studio-card">
+                <span class="studio-card-num">15</span>
+                <h4 data-i18n="studio.g6.c2.title">Panoramica team e aderenza</h4>
+                <p data-i18n="studio.g6.c2.body">Tabella riepilogo per atleta: sessioni nel periodo, volume o distanza, ultima sessione e aderenza al calendario programmato.</p>
+              </article>
+              <article class="studio-card">
+                <span class="studio-card-num">16</span>
+                <h4 data-i18n="studio.g6.c3.title">Bio ↔ carico di lavoro</h4>
+                <p data-i18n="studio.g6.c3.body">Insights che incrociano trend volume/distanza con peso, massa grassa e muscolare — utili per check-in e aggiustamenti di ciclo.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="studio-group">
+            <h3 class="studio-group-title" data-i18n="studio.g7.title">Multi‑trainer, sospensioni e condivisione</h3>
+            <div class="studio-grid">
+              <article class="studio-card">
+                <span class="studio-card-num">17</span>
+                <h4 data-i18n="studio.g7.c1.title">Gestione trainer (Supervisore)</h4>
+                <p data-i18n="studio.g7.c1.body">Solo il Supervisore crea i trainer (nome + PIN), può darsi un nome, abilita l’accesso e gestisce i posti: 3 trainer per dispositivo + supervisore. In testata vedi sempre il ruolo attivo.</p>
+              </article>
+              <article class="studio-card">
+                <span class="studio-card-num">18</span>
+                <h4 data-i18n="studio.g7.c2.title">Login multi-profilo con PIN</h4>
+                <p data-i18n="studio.g7.c2.body">All’avvio scegli Supervisore o Trainer (rotella) e digita il PIN. Ogni trainer modifica solo i propri clienti. Su un condiviso, in anagrafica Modifica si apre in sola lettura e Duplica è disabilitato. Dalla Home, Esci torna al login se il PIN è attivo.</p>
+              </article>
+              <article class="studio-card">
+                <span class="studio-card-num">19</span>
+                <h4 data-i18n="studio.g7.c3.title">Condivisione clienti tra trainer</h4>
+                <p data-i18n="studio.g7.c3.body">Dal drawer, sul cliente di cui sei proprietario: ⋯ → «Condividi con i trainer». Puoi nascondere campi biometrici. Il ricevente vede il resto in sola lettura. Togliere la condivisione non cancella i dati del proprietario.</p>
+              </article>
+              <article class="studio-card">
+                <span class="studio-card-num">20</span>
+                <h4 data-i18n="studio.g7.c4.title">Sospendi / riattiva trainer</h4>
+                <p data-i18n="studio.g7.c4.body">In Gestione trainer sospendi uno o più colleghi (anche in batch): il login dello staff sospeso si blocca finché non lo riattivi. Eliminare un trainer non libera subito il posto (cooldown 30 giorni).</p>
+              </article>
+              <article class="studio-card">
+                <span class="studio-card-num">21</span>
+                <h4 data-i18n="studio.g7.c5.title">Sospendi / riattiva clienti</h4>
+                <p data-i18n="studio.g7.c5.body">Metti in pausa atleti fuori stagione o inattivi senza cancellare schede e storico; badge «Sospeso» e riattivazione quando tornano in palestra — anche in selezione multipla.</p>
+              </article>
+              <article class="studio-card">
+                <span class="studio-card-num">22</span>
+                <h4 data-i18n="studio.g7.c6.title">Trasferimento trainer tra dispositivi</h4>
+                <p data-i18n="studio.g7.c6.body">Export/import del profilo trainer (clienti, schede e storico) per spostare uno staff da un iPad/iPhone a un altro, senza mescolare gli spazi degli altri trainer.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <p class="studio-note reveal" data-i18n="studio.note">File, Email e WhatsApp: il PDF/JSON/immagine resta sempre salvato in locale, poi si apre la condivisione. Multi‑trainer, sospensioni e condivisione clienti richiedono Studio &amp; Gym (Supervisore). Free e Athlete: profilo personale singolo; multi-cliente da Piano Pro.</p>
+
+        <p class="feature-more reveal">
+          <a href="#staff-trainers" data-i18n="features.moreStaff">Staff, posti e clienti →</a>
+          <a href="#backup-export" data-i18n="features.moreBackup">Backup e Export/Import →</a>
+          <a href="#plans" data-i18n="studio.cta">Confronta Piano Pro e Studio →</a>
+          <a href="#ipad" data-i18n="features.moreIpad">Vedi iPad →</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="promo promo-efficiency section" id="trainer-efficiency">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="promo-kicker" data-i18n="eff.kicker">Trainer Pro</p>
+          <h2 data-i18n="eff.title">Efficienza e libreria della palestra</h2>
+          <p class="promo-lead" data-i18n="eff.lead">Quattro strumenti sul dispositivo: chi richiamare, gli attrezzi della sala, la categoria dell’esercizio e uno storico che resta cancellato.</p>
+        </div>
+        <ol class="efficiency-cards reveal">
+          <li>
+            <strong data-i18n="eff.c1.title">Efficienza</strong>
+            <span data-i18n="eff.c1.body">Aderenza di settimana e 28 giorni, sessioni fatte e mancate, lista «Da richiamare». Su iPhone un grafico alla volta, a schermo intero; su iPad la lista a sinistra e i tre grafici a destra. Un tocco sul cliente apre i Progressi. È un registro di allenamento, non un referto.</span>
+          </li>
+          <li>
+            <strong data-i18n="eff.c2.title">Nuovi attrezzi</strong>
+            <span data-i18n="eff.c2.body">Dal menu trainer aggiungi i nomi degli attrezzi della palestra. Compaiono nel menu Attrezzo quando crei un esercizio. Muscoli e tipi restano le liste del catalogo.</span>
+          </li>
+          <li>
+            <strong data-i18n="eff.c3.title">Categoria dell’esercizio</strong>
+            <span data-i18n="eff.c3.body">In creazione o modifica scegli Fitness, Mobilità, Isometria o Pilates. L’esercizio finisce in quella sezione della libreria.</span>
+          </li>
+          <li>
+            <strong data-i18n="eff.c4.title">Storico permanente</strong>
+            <span data-i18n="eff.c4.body">«Svuota Storico Allenamenti» cancella le sessioni e non le ricostruisce al riavvio. Il pacchetto dimostrativo torna solo se lo ricarichi.</span>
+          </li>
+        </ol>
+
+        <div class="efficiency-example reveal">
+          <h3 data-i18n="eff.ex.title">Esempio del pacchetto demo</h3>
+          <p data-i18n="eff.ex.lead">Stessi clienti e stesse schede già nel pacchetto. Le ultime otto settimane di calendario e storico sono allineate, così la lista mostra le tre fasce.</p>
+          <ol class="efficiency-bands">
+            <li class="band-on">
+              <strong data-i18n="eff.ex.on.title">In linea</strong>
+              <span data-i18n="eff.ex.on.body">Marco V. (Atleta), Demo Cardio · Template, Elena Rossi e Luca M. Il calendario c’è e manca una sola sessione recente.</span>
+            </li>
+            <li class="band-follow">
+              <strong data-i18n="eff.ex.follow.title">Da richiamare</strong>
+              <span data-i18n="eff.ex.follow.body">Andrea P., Sarah J. e Francesco K. hanno fatto quasi solo l’allenamento di oggi. Giulia W. e Sofia L. hanno l’ultima sessione a 22 giorni fa.</span>
+            </li>
+            <li class="band-none">
+              <strong data-i18n="eff.ex.none.title">Senza calendario</strong>
+              <span data-i18n="eff.ex.none.body">Roberto Bianchi e Davide G. si sono allenati, ma non hanno schede in agenda nelle ultime quattro settimane.</span>
+            </li>
+          </ol>
+          <p class="efficiency-assign" data-i18n="eff.ex.assign">Supervisore: Marco V., Demo Cardio e Andrea P. Giulia Ferri: Elena Rossi, Sarah J., Giulia W., Davide G. e Luca M. in condivisione. Andrea Conti: Luca M., Roberto Bianchi, Francesco K. e Sofia L. Nel pacchetto demo il PIN di Giulia e Andrea è 1234; il Supervisore vede tutti e 11.</p>
+        </div>
+
+        <div class="efficiency-shots reveal">
+          <figure class="efficiency-shot efficiency-shot-it">
+            <div class="hero-phone-bezel efficiency-shot-frame">
+              <img src="assets/screenshots/26-efficiency-iphone-it.png?v=20261118g" alt="Efficienza su iPhone: lista Da richiamare e grafico di aderenza" width="390" height="900">
+            </div>
+            <figcaption data-i18n="eff.shot.phone">iPhone — un grafico e la lista «Da richiamare»</figcaption>
+          </figure>
+          <figure class="efficiency-shot efficiency-shot-en">
+            <div class="hero-phone-bezel efficiency-shot-frame">
+              <img src="assets/screenshots/26-efficiency-iphone-en.png?v=20261118g" alt="Efficiency on iPhone: follow-up list and adherence chart" width="390" height="900">
+            </div>
+            <figcaption data-i18n="eff.shot.phone">iPhone — one chart and the “To call” list</figcaption>
+          </figure>
+          <figure class="efficiency-shot efficiency-shot-it efficiency-shot-ipad">
+            <div class="hero-ipad-chrome efficiency-shot-frame">
+              <img src="assets/screenshots/26-efficiency-ipad-it.png?v=20261118g" alt="Efficienza su iPad: lista a sinistra e tre grafici a destra" width="900" height="720">
+            </div>
+            <figcaption data-i18n="eff.shot.ipad">iPad — lista a sinistra, tre grafici a destra</figcaption>
+          </figure>
+          <figure class="efficiency-shot efficiency-shot-en efficiency-shot-ipad">
+            <div class="hero-ipad-chrome efficiency-shot-frame">
+              <img src="assets/screenshots/26-efficiency-ipad-en.png?v=20261118g" alt="Efficiency on iPad: list on the left and three charts on the right" width="900" height="720">
+            </div>
+            <figcaption data-i18n="eff.shot.ipad">iPad — list on the left, three charts on the right</figcaption>
+          </figure>
+        </div>
+        <p class="efficiency-shot-note reveal" data-i18n="eff.shot.note">Schermate del pacchetto demo, filtro iniziale «Da richiamare». Clicca per ingrandire. I numeri sono l’aderenza delle schede in agenda, non un referto.</p>
+
+        <p class="feature-more reveal">
+          <a href="#trainer-studio" data-i18n="eff.cta">Torna a Studio e Gym →</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="promo promo-staff section" id="staff-trainers">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="promo-kicker" data-i18n="staff.kicker">Studio &amp; Gym · Staff</p>
+          <h2 data-i18n="staff.title">Multi-trainer: posti sul device, turni, clienti e trasferimenti</h2>
+          <p class="promo-lead" data-i18n="staff.lead">Nella palestra un Supervisore governa lo staff sullo stesso iPad/iPhone: crea i trainer, decide chi può accedere (turni), assegna o condivide i clienti e sposta un trainer su un altro dispositivo senza mescolare gli spazi altrui.</p>
+          <p class="staff-path" data-i18n="staff.path">Percorsi: login (rotella profilo + PIN) · Impostazioni / Gestione trainer (solo Supervisore) · drawer ☰ → ⋯ sul cliente → Condividi con i trainer · Export/import profilo trainer.</p>
+        </div>
+
+        <p class="staff-rule reveal" data-i18n="staff.rule">Regola pratica: sul device convivono 1 Supervisore (non consuma posto) + fino a 3 posti trainer. Puoi abilitare al login 1, 2 o tutti e 3 per i turni: usa l’app una persona alla volta, ma i profili e i clienti restano separati.</p>
+
+        <div class="backup-flows reveal">
+          <article class="backup-flow staff-flow-seats">
+            <p class="backup-flow-label" data-i18n="staff.seats.label">1 · Posti e turni sullo stesso device</p>
+            <h3 data-i18n="staff.seats.title">Studio gym → staff sullo stesso iPad/iPhone</h3>
+            <dl class="backup-dl">
+              <div>
+                <dt data-i18n="backup.who">Chi</dt>
+                <dd data-i18n="staff.seats.who">Piano Studio &amp; Gym. Il Supervisore (titolare) non occupa un posto trainer; i 3 posti staff sono per i trainer operativi.</dd>
+              </div>
+              <div>
+                <dt data-i18n="backup.to">A chi</dt>
+                <dd data-i18n="staff.seats.to">Fino a 3 trainer nello stesso dispositivo. Per i turni mattina/sera abilita solo chi deve entrare: 1, 2 o tutti e 3. Chi non è abilitato non appare al login.</dd>
+              </div>
+              <div>
+                <dt data-i18n="backup.how">Come</dt>
+                <dd data-i18n="staff.seats.how">Gestione trainer: crea profilo (nome + PIN) e abilita i posti per il turno. All’avvio: rotella → Supervisore o Trainer → PIN sul tastierino. In testata vedi sempre il ruolo attivo.</dd>
+              </div>
+              <div>
+                <dt data-i18n="backup.noteLabel">Importante</dt>
+                <dd data-i18n="staff.seats.not">Eliminare un trainer non libera subito il posto (cooldown 30 giorni): evita di ruotare oltre i 3 staff. La sostituzione posto e la pulizia «fantasma» seguono le regole di licenza / menu produttore.</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="backup-flow staff-flow-create">
+            <p class="backup-flow-label" data-i18n="staff.create.label">2 · Creare e governare i trainer</p>
+            <h3 data-i18n="staff.create.title">Supervisore → trainer dello studio</h3>
+            <dl class="backup-dl">
+              <div>
+                <dt data-i18n="backup.who">Chi</dt>
+                <dd data-i18n="staff.create.who">Solo il Supervisore: crea, sospende, riattiva ed elimina i trainer; gestisce i posti e vede tutti i clienti dello studio.</dd>
+              </div>
+              <div>
+                <dt data-i18n="backup.to">A chi</dt>
+                <dd data-i18n="staff.create.to">Ai trainer dello staff. Un trainer modifica solo i clienti di cui è proprietario. Un cliente condiviso si consulta (anagrafica consentita, schede e storico): in anagrafica Modifica si apre in sola lettura e Duplica è disabilitato. Non si esporta e non si invia. Non crea altri trainer e non vede i clienti non condivisi.</dd>
+              </div>
+              <div>
+                <dt data-i18n="backup.how">Come</dt>
+                <dd data-i18n="staff.create.how">Gestione trainer → nuovo profilo (nome + PIN 4 cifre). Sospendi in batch per bloccare il login senza cancellare i dati. Il trainer lavora con le stesse funzioni operative (schede, PDF, Watch, analytics sui suoi atleti).</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="backup-flow staff-flow-assign">
+            <p class="backup-flow-label" data-i18n="staff.assign.label">3 · Assegnare e condividere i clienti</p>
+            <h3 data-i18n="staff.assign.title">Proprietario / Supervisore → uno o più trainer</h3>
+            <dl class="backup-dl">
+              <div>
+                <dt data-i18n="backup.who">Chi</dt>
+                <dd data-i18n="staff.assign.who">Chi crea il cliente ne è proprietario. Supervisore e proprietario decidono la condivisione. Il ricevente consulta anagrafica consentita, schede e storico. In anagrafica Modifica si apre in sola lettura e Duplica è disabilitato. Non può avviare, esportare o inviare.</dd>
+              </div>
+              <div>
+                <dt data-i18n="backup.to">A chi</dt>
+                <dd data-i18n="staff.assign.to">A uno o più trainer dello stesso device: lo stesso atleta può essere seguito da più staff (es. forza + mobilità) con un unico record cliente.</dd>
+              </div>
+              <div>
+                <dt data-i18n="backup.how">Come</dt>
+                <dd data-i18n="staff.assign.how">Drawer ☰ → ⋯ sul cliente di cui sei proprietario → «Condividi con i trainer»: imposta chi può consultarlo e quali campi biometrici restano nascosti. La tabella Assegnazioni in Gestione trainer mostra tutta la rosa: persona = proprietario, due persone = condivisione. Togliere la condivisione la fa il proprietario o il supervisore; i dati restano al proprietario. Per il ricevente, Modifica in anagrafica è in sola lettura e Duplica è disabilitato.</dd>
+              </div>
+              <div>
+                <dt data-i18n="backup.not">Non usare per</dt>
+                <dd data-i18n="staff.assign.not">Spostare un intero trainer su un altro iPad (serve l’export profilo trainer). Né per mandare solo schede a un collega esterno (usa JSON schede in Dati).</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="backup-flow staff-flow-transfer">
+            <p class="backup-flow-label" data-i18n="staff.transfer.label">4 · Trasferire un trainer tra dispositivi</p>
+            <h3 data-i18n="staff.transfer.title">Trainer A su device 1 → stesso trainer su device 2</h3>
+            <dl class="backup-dl">
+              <div>
+                <dt data-i18n="backup.who">Chi</dt>
+                <dd data-i18n="staff.transfer.who">Supervisore / studio: esporta il pacchetto del profilo trainer (clienti, schede e storico di quello staff), non un Backup Completo di tutta la palestra.</dd>
+              </div>
+              <div>
+                <dt data-i18n="backup.to">A chi</dt>
+                <dd data-i18n="staff.transfer.to">Al secondo iPhone/iPad dello studio dove deve lavorare quel trainer. Gli altri trainer sul device di partenza non vengono mescolati nel file.</dd>
+              </div>
+              <div>
+                <dt data-i18n="backup.how">Come</dt>
+                <dd data-i18n="staff.transfer.how">Export profilo trainer → File/Email/cloud → import sul device destinazione: riallinea id stabili di clienti e schede. Distinto da «Esporta / Invia Schede» (solo programmi) e dal Backup Completo (tutta l’app).</dd>
+              </div>
+              <div>
+                <dt data-i18n="backup.noteLabel">Importante</dt>
+                <dd data-i18n="staff.transfer.not">Sul device destinazione serve Studio &amp; Gym e un posto libero (o lo stesso trainer già allineato). Non sostituisce la condivisione clienti sullo stesso device.</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="backup-flow staff-flow-pause">
+            <p class="backup-flow-label" data-i18n="staff.pause.label">5 · Pause e continuità</p>
+            <h3 data-i18n="staff.pause.title">Supervisore ↔ staff e clienti</h3>
+            <p data-i18n="staff.pause.body">Sospendi trainer (niente login fino alla riattivazione) o clienti fuori stagione senza cancellare schede e storico. Badge «Sospeso», anche in selezione multipla. Per liberare un posto dopo uscita staff: cooldown 30 giorni / sostituzione posto — non basta eliminare il profilo.</p>
+          </article>
+        </div>
+
+        <aside class="backup-matrix staff-matrix reveal" aria-label="Riepilogo staff">
+          <h3 data-i18n="staff.matrix.title">Riepilogo rapido</h3>
+          <ul class="backup-matrix-list">
+            <li data-i18n="staff.matrix.i1">1 Supervisore + max 3 trainer per device; abilita 1–3 profili per i turni.</li>
+            <li data-i18n="staff.matrix.i2">Solo il Supervisore crea/sospende i trainer e governa i posti.</li>
+            <li data-i18n="staff.matrix.i3">Cliente: un proprietario + condivisioni a più trainer sullo stesso device.</li>
+            <li data-i18n="staff.matrix.i4">Ricevente: in anagrafica Modifica si apre in sola lettura e Duplica è disabilitato. Vede schede e storico. Non esporta e non toglie da solo la condivisione.</li>
+            <li data-i18n="staff.matrix.i5">Trasferimento device: export/import profilo trainer (non Backup Completo né solo JSON schede).</li>
+            <li data-i18n="staff.matrix.i6">Eliminare un trainer non libera subito il posto (cooldown 30 giorni).</li>
+          </ul>
+        </aside>
+
+        <p class="feature-more reveal">
+          <a href="#trainer-studio" data-i18n="staff.ctaStudio">Torna a Studio &amp; Gym →</a>
+          <a href="#backup-export" data-i18n="staff.ctaBackup">Backup e Export/Import →</a>
+          <a href="#plans" data-i18n="staff.ctaPlans">Vedi piano Studio &amp; Gym →</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="promo promo-backup section" id="backup-export">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="promo-kicker" data-i18n="backup.kicker">Dati · chi → chi</p>
+          <h2 data-i18n="backup.title">Backup, export e import: chi invia, chi riceve, come</h2>
+          <p class="promo-lead" data-i18n="backup.lead">In Trainer Pro le azioni sono separate: un Backup Completo non è uno scambio di schede; un JSON schede non si apre con «Ripristina da Backup»; uno ZIP storico non ripristina le schede. Ogni file ha un solo ingresso corretto.</p>
+          <p class="backup-path" data-i18n="backup.path">Percorsi: Altro → Trainer Pro (Backup / Export e import) · Impostazioni → Base (storico ZIP atleta) · Home → ⋯ sulla scheda (PDF/immagine al cliente).</p>
+        </div>
+
+        <p class="backup-rule reveal" data-i18n="backup.rule">Regola pratica: scegli il canale (File, Email, WhatsApp o cloud) solo dopo aver creato il file giusto. Il destinatario deve usare la voce di import corrispondente — non quella di un’altra categoria.</p>
+
+        <div class="backup-flows reveal">
+          <article class="backup-flow backup-flow-full">
+            <p class="backup-flow-label" data-i18n="backup.full.label">1 · Backup e ripristino app</p>
+            <h3 data-i18n="backup.full.title">Tu → te stesso (altro iPhone/iPad o dopo wipe)</h3>
+            <dl class="backup-dl">
+              <div>
+                <dt data-i18n="backup.who">Chi</dt>
+                <dd data-i18n="backup.full.who">Il titolare dell’app con Athlete Pro+ a pagamento (non in prova). Tipico: trainer o atleta che cambia dispositivo.</dd>
+              </div>
+              <div>
+                <dt data-i18n="backup.to">A chi</dt>
+                <dd data-i18n="backup.full.to">Solo a te: salvi il file e lo ripristini sullo stesso account/dispositivo nuovo. Non è uno scambio con un collega.</dd>
+              </div>
+              <div>
+                <dt data-i18n="backup.how">Come</dt>
+                <dd data-i18n="backup.full.how">Trainer Pro → Crea Backup Completo → salva via File/Email/cloud → sull’altro device Trainer Pro → Ripristina da Backup. Contiene clienti, schede, storico e impostazioni.</dd>
+              </div>
+              <div>
+                <dt data-i18n="backup.not">Non usare per</dt>
+                <dd data-i18n="backup.full.not">Mandare solo schede a un collega o solo lo storico. Se apri un JSON schede da «Ripristina», l’app ti propone «Importa Schede».</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="backup-flow backup-flow-routines">
+            <p class="backup-flow-label" data-i18n="backup.routines.label">2 · Schede dal trainer al cliente (JSON)</p>
+            <h3 data-i18n="backup.routines.title">Trainer → cliente</h3>
+            <dl class="backup-dl">
+              <div>
+                <dt data-i18n="backup.who">Chi</dt>
+                <dd data-i18n="backup.routines.who">Mittente: Piano Pro o Studio &amp; Gym a pagamento (non in prova). Voce: Esporta / Invia Schede (anche da Strumenti studio / Admin).</dd>
+              </div>
+              <div>
+                <dt data-i18n="backup.to">A chi</dt>
+                <dd data-i18n="backup.routines.to">Prima il cliente, con Athlete Pro a pagamento: importa sul proprio profilo. Lo stesso JSON può andare a un collega con Piano Pro o Studio, che sceglie i clienti. Canale: File, Email, WhatsApp o cloud.</dd>
+              </div>
+              <div>
+                <dt data-i18n="backup.how">Come</dt>
+                <dd data-i18n="backup.routines.how">Mittente esporta → invia il file. Un collega con Piano Pro o Studio apre Importa Schede e sceglie i clienti (può creare i mancanti). Un atleta con Athlete Pro a pagamento le importa sul proprio profilo da Impostazioni → Base, senza altri clienti.</dd>
+              </div>
+              <div>
+                <dt data-i18n="backup.noteLabel">Importante</dt>
+                <dd data-i18n="backup.routines.not">Il JSON di «Esporta / Invia Schede» si reimporta solo con «Importa Schede» — mai con «Ripristina da Backup» né con l’import storico ZIP.</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="backup-flow backup-flow-personal">
+            <p class="backup-flow-label" data-i18n="backup.personal.label">3 · Export JSON personale (schede del profilo)</p>
+            <h3 data-i18n="backup.personal.title">Il tuo profilo → import come schede</h3>
+            <dl class="backup-dl">
+              <div>
+                <dt data-i18n="backup.who">Chi</dt>
+                <dd data-i18n="backup.personal.who">Athlete Pro+ a pagamento: «Esporta i miei dati (JSON schede)» dal profilo corrente.</dd>
+              </div>
+              <div>
+                <dt data-i18n="backup.to">A chi</dt>
+                <dd data-i18n="backup.personal.to">A te su un altro device, o a un trainer/collega che importi con «Importa Schede» (stesso formato di ingresso delle schede batch).</dd>
+              </div>
+              <div>
+                <dt data-i18n="backup.how">Come</dt>
+                <dd data-i18n="backup.personal.how">Esporta i miei dati → salva/invia il JSON. Sul device destinazione: Importa schede dal trainer (Athlete Pro) oppure Importa Schede (Piano Pro / Studio). Non sostituisce un Backup Completo (mancano storico e impostazioni globali).</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="backup-flow backup-flow-pdf">
+            <p class="backup-flow-label" data-i18n="backup.pdf.label">4 · PDF / immagine di una scheda al cliente</p>
+            <h3 data-i18n="backup.pdf.title">Atleta o trainer → persona (carta o chat)</h3>
+            <dl class="backup-dl">
+              <div>
+                <dt data-i18n="backup.who">Chi</dt>
+                <dd data-i18n="backup.pdf.who">Chiunque con piano a pagamento adeguato: dalla Home → ⋯ sulla scheda → Esporta programma (tabella PDF, manuale, immagine HD).</dd>
+              </div>
+              <div>
+                <dt data-i18n="backup.to">A chi</dt>
+                <dd data-i18n="backup.pdf.to">Al cliente umano (o a te) via File, Email o WhatsApp. È una consegna leggibile — non un file da reimportare in KINEVA FIT come JSON schede.</dd>
+              </div>
+              <div>
+                <dt data-i18n="backup.how">Come</dt>
+                <dd data-i18n="backup.pdf.how">Scegli formato → canale. Il file resta anche salvato in locale. GIF Gym Visual restano solo in-app (in PDF: silhouette e QR YouTube).</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="backup-flow backup-flow-history">
+            <p class="backup-flow-label" data-i18n="backup.history.label">5 · Storico e grafici (ZIP)</p>
+            <h3 data-i18n="backup.history.title">Tu → archivio cloud/File → di nuovo tu</h3>
+            <dl class="backup-dl">
+              <div>
+                <dt data-i18n="backup.who">Chi</dt>
+                <dd data-i18n="backup.history.who">Athlete Pro+ (non in prova). Percorso: Impostazioni → Base → Export / Import · Storico, oppure Trainer Pro → Export e import → Storico.</dd>
+              </div>
+              <div>
+                <dt data-i18n="backup.to">A chi</dt>
+                <dd data-i18n="backup.history.to">A te stesso: archivi sessioni e grafici sul tuo cloud o nei File, poi li reimporti sullo stesso o su un altro device.</dd>
+              </div>
+              <div>
+                <dt data-i18n="backup.how">Come</dt>
+                <dd data-i18n="backup.history.how">Esporta ZIP → salva → Importa storico: Unisci (aggiunge solo sessioni mancanti) oppure Sostituisci tutto. Non ripristina schede né clienti.</dd>
+              </div>
+              <div>
+                <dt data-i18n="backup.not">Non usare per</dt>
+                <dd data-i18n="backup.history.not">Uno ZIP storico non è un Backup Completo. Se carichi un full backup qui, l’app ti indirizza a «Ripristina da Backup».</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="backup-flow backup-flow-mgmt">
+            <p class="backup-flow-label" data-i18n="backup.mgmt.label">6 · Gestione (non è uno scambio file)</p>
+            <h3 data-i18n="backup.mgmt.title">Trainer sul proprio roster</h3>
+            <p data-i18n="backup.mgmt.body">In Export e import → Gestione trovi strumenti come la pulizia multipla schede: operano sui clienti già in app, non generano un pacchetto da mandare a un collega. Per CSV biometria/storico per cliente usa le voci dedicate in area trainer (abbonamento a pagamento).</p>
+          </article>
+        </div>
+
+        <aside class="backup-matrix reveal" aria-label="Riepilogo da-chi-a-chi">
+          <h3 data-i18n="backup.matrix.title">Riepilogo rapido</h3>
+          <ul class="backup-matrix-list">
+            <li data-i18n="backup.matrix.i1">Backup Completo — solo tu → tuo altro device (disaster recovery).</li>
+            <li data-i18n="backup.matrix.i2">JSON schede — trainer/collega → trainer/collega (o tuo 2° device); ingresso: Importa Schede.</li>
+            <li data-i18n="backup.matrix.i3">JSON personale — il tuo profilo → Importa Schede (non è full backup).</li>
+            <li data-i18n="backup.matrix.i4">PDF / immagine — tu → cliente in chat/stampa (non si reimporta come schede).</li>
+            <li data-i18n="backup.matrix.i5">ZIP storico — tu → tuo archivio → tu (Unisci/Sostituisci); niente schede.</li>
+            <li data-i18n="backup.matrix.i6">Prova gratuita — queste export/import a pagamento non sono disponibili.</li>
+          </ul>
+        </aside>
+
+        <p class="feature-more reveal">
+          <a href="#staff-trainers" data-i18n="backup.ctaStaff">Staff e multi-trainer →</a>
+          <a href="#trainer-studio" data-i18n="backup.ctaStudio">Torna a Studio &amp; Gym →</a>
+          <a href="#plans" data-i18n="backup.ctaPlans">Vedi piani e limiti →</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="promo promo-mobility section" id="mobility-pilates">
+      <div class="container promo-grid reveal">
+        <div class="promo-copy">
+          <p class="promo-kicker" data-i18n="mobility.kicker">Pilates e mobilità</p>
+          <h2 data-i18n="mobility.title">Pilates, mat e macchina. Mobilità e postura.</h2>
+          <p class="promo-line" data-i18n="mobility.line">Due percorsi nella stessa app di fitness.</p>
+          <p class="promo-lead" data-i18n="mobility.body">49 esercizi Pilates, mat e macchina: incluso in Studio &amp; Gym e acquistabile una tantum da Athlete Pro e Piano Pro. I protocolli di mobilità partono dal Piano Pro.</p>
+          <ol class="promo-steps">
+            <li>
+              <strong data-i18n="mobility.s1.title">Esercizi di mobilità</strong>
+              <span data-i18n="mobility.s1.body">Il catalogo mobilità è in libreria da Piano Pro. I protocolli si assegnano ai clienti da Piano Pro e da Studio & Gym, con filtri su limiti motori e focus posturali.</span>
+            </li>
+            <li>
+              <strong data-i18n="mobility.s2.title">Pacchetto Pilates</strong>
+              <span data-i18n="mobility.s2.body">49 esercizi mat + macchina. Incluso in Studio &amp; Gym; acquisto una tantum da Athlete Pro e Piano Pro. In app: Nuova Routine → Pacchetto Pilates.</span>
+            </li>
+            <li>
+              <strong data-i18n="mobility.s3.title">Stesso editor e runner</strong>
+              <span data-i18n="mobility.s3.body">GIF, mappa muscolare e guida in sessione restano allineati al resto del catalogo KINEVA FIT.</span>
+            </li>
+          </ol>
+          <a class="btn btn-primary" href="#plans" data-i18n="mobility.cta">Vedi piani e add-on</a>
+        </div>
+        <div class="promo-visual promo-visual-mobility">
+          <div class="promo-phone-pair" aria-label="Mobilità e Pacchetto Pilates">
+            <figure class="promo-phone-fig">
+              <div class="device device-phone promo-phone">
+                <div class="device-bezel">
+                  <img class="screen-shot"
+                       src="assets/screenshots/21-mobility.png?v=20261118g"
+                       alt="Esercizi di mobilità in KINEVA FIT"
+                       data-fallbacks="21-mobility.png,24-mobility.png,18-exercise-gif.png,01-home.png,home.png"
+                       onerror="window.strideShotFallback && window.strideShotFallback(this)">
+                </div>
+              </div>
+              <figcaption data-i18n="mobility.capMobility">1 · Mobilità</figcaption>
+            </figure>
+            <figure class="promo-phone-fig">
+              <div class="device device-phone promo-phone">
+                <div class="device-bezel">
+                  <img class="screen-shot"
+                       src="assets/screenshots/21-pilates.png?v=20261118g"
+                       alt="Pacchetto Pilates in KINEVA FIT"
+                       data-fallbacks="21-pilates.png,25-pilates.png,19-muscle-map.png,06-editor.png"
+                       onerror="window.strideShotFallback && window.strideShotFallback(this)">
+                </div>
+              </div>
+              <figcaption data-i18n="mobility.capPilates">2 · Pilates</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo promo-ai section" id="ai-import">
+      <div class="container promo-grid promo-grid-flip reveal">
+        <div class="promo-visual promo-visual-ai">
+          <div class="promo-phone-pair" aria-label="Import AI: foto e risultato">
+            <figure class="promo-phone-fig">
+              <div class="device device-phone promo-phone">
+                <div class="device-bezel">
+                  <img class="screen-shot"
+                       src="assets/screenshots/13-ai-import.png?v=20261118g"
+                       alt="Import scheda da foto con AI"
+                       data-fallbacks="13-ai-import.png,06-editor.png,01-home.png,home.png"
+                       onerror="window.strideShotFallback && window.strideShotFallback(this)">
+                </div>
+              </div>
+              <figcaption data-i18n="ai.capPhoto">1 · Foto scheda</figcaption>
+            </figure>
+            <figure class="promo-phone-fig">
+              <div class="device device-phone promo-phone">
+                <div class="device-bezel">
+                  <img class="screen-shot"
+                       src="assets/screenshots/20-ai-result.png?v=20261118g"
+                       alt="Scheda riconosciuta dall’AI nell’editor"
+                       data-fallbacks="20-ai-result.png,06-editor.png,13-ai-import.png"
+                       onerror="window.strideShotFallback && window.strideShotFallback(this)">
+                </div>
+              </div>
+              <figcaption data-i18n="ai.capResult">2 · Risultato AI</figcaption>
+            </figure>
+          </div>
+          <div class="ai-orbit" aria-hidden="true">
+            <span data-i18n="ai.chip1">Foto</span>
+            <span data-i18n="ai.chip2">5 lingue</span>
+            <span data-i18n="ai.chip3">Bozza</span>
+          </div>
+        </div>
+        <div class="promo-copy">
+          <p class="promo-kicker" data-i18n="ai.kicker">AI KINEVA FIT</p>
+          <h2 data-i18n="ai.title">KINEVA FIT</h2>
+          <p class="promo-line" data-i18n="ai.line">Import da foto di una scheda.</p>
+          <p class="promo-lead" data-i18n="ai.body">L’AI attiva è l’import da foto: fotografi un foglio o uno screenshot e controlli la bozza nell’editor. I crediti del piano arrivano all’attivazione e non si ricaricano al rinnovo; i pack booster si sommano al saldo.</p>
+          <ol class="promo-steps">
+            <li>
+              <strong data-i18n="ai.s2.title">Import da foto</strong>
+              <span data-i18n="ai.s2.body">Foglio o screenshot in italiano, inglese, tedesco, francese o spagnolo. Legge nome, serie, ripetizioni, kg e recupero. I nomi restano come sul foglio; titolo e note seguono la lingua dell’app. Una colonna assente resta vuota.</span>
+            </li>
+          </ol>
+          <a class="btn btn-primary" href="#download" data-i18n="ai.cta">Provala in app</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo promo-more section" id="highlights">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="promo-kicker" data-i18n="more.kicker">Ancora di più</p>
+          <h2 data-i18n="more.title">Funzioni da non perdere</h2>
+          <p data-i18n="more.subtitle">Oltre a iPad e AI, KINEVA FIT spinge su analytics, ritmo, privacy, sicurezza e controllo.</p>
+        </div>
+        <div class="highlight-rail reveal">
+          <article class="highlight-item">
+            <h3 data-i18n="more.h1.title">Analizza dati avanzato</h3>
+            <p data-i18n="more.h1.body">Composizione con mappa muscolare KINEVA, performance, insights cardio/bio, aderenza calendario e export JSON/PDF.</p>
+          </article>
+          <article class="highlight-item">
+            <h3 data-i18n="more.h9.title">Mappa muscolare schede</h3>
+            <p data-i18n="more.h9.body">Toggle barra macro o silhouette anatomica su home e editor — preview dello stimolo muscolare di ogni routine.</p>
+          </article>
+          <article class="highlight-item">
+            <h3 data-i18n="more.h2.title">Editor T21</h3>
+            <p data-i18n="more.h2.body">Metodologia strutturata per obiettivi e livelli: schede coerenti, non improvvisate.</p>
+          </article>
+          <article class="highlight-item">
+            <h3 data-i18n="more.h3.title">Protocolli di mobilità</h3>
+            <p data-i18n="more.h3.body">Su Piano Pro e Studio i protocolli di mobilità e postura si assegnano ai clienti.</p>
+          </article>
+          <article class="highlight-item">
+            <h3 data-i18n="more.h13.title">Pacchetto Pilates</h3>
+            <p data-i18n="more.h13.body">Pacchetto una tantum (9,99 €) per Athlete Pro e Piano Pro; incluso in Studio &amp; Gym. 49 esercizi mat e macchina, distinto dai protocolli mobilità.</p>
+          </article>
+          <article class="highlight-item">
+            <h3 data-i18n="more.h4.title">Nuoto e outdoor</h3>
+            <p data-i18n="more.h4.body">Vasche con stili target; GPS corsa/camminata/bici con mappa e voce al km — anche da Watch.</p>
+          </article>
+          <article class="highlight-item">
+            <h3 data-i18n="more.h5.title">Calendario e storico</h3>
+            <p data-i18n="more.h5.body">Pianifica sessioni, riprendi da dove hai lasciato, esporta JSON/ZIP e PDF brandizzati (File, Email o WhatsApp).</p>
+          </article>
+          <article class="highlight-item">
+            <h3 data-i18n="more.h12.title">Export schede File · Email · WhatsApp</h3>
+            <p data-i18n="more.h12.body">Dalla Home: tabella PDF compatta o illustrata (GIF, QR, silhouette, stesso #), manuale Pro e immagine HD. Il file resta sempre sul dispositivo.</p>
+          </article>
+          <article class="highlight-item">
+            <h3 data-i18n="more.h14.title">Backup ≠ Export / Import</h3>
+            <p data-i18n="more.h14.body">Trainer Pro: disaster recovery dell’intera app separato da export/import per schede, storico ZIP e gestione. Stessa logica della guida utente.</p>
+          </article>
+          <article class="highlight-item">
+            <h3 data-i18n="more.h7.title">Enciclopedia PDF trainer</h3>
+            <p data-i18n="more.h7.body">Manuali Upper/Lower/Core/Mobilità (Piano Pro/Studio): QR YouTube, silhouette e logo studio (GIF solo in-app). Dump catalogo completo: solo Studio & Gym.</p>
+          </article>
+          <article class="highlight-item">
+            <h3 data-i18n="more.h8.title">Batch schede e clienti</h3>
+            <p data-i18n="more.h8.body">Assegna, archivia ed elimina schede su più atleti; duplica profili e export CSV biometria/storico.</p>
+          </article>
+          <article class="highlight-item">
+            <h3 data-i18n="more.h6.title">5 lingue</h3>
+            <p data-i18n="more.h6.body">Interfaccia IT, EN, DE, FR, ES — schede e date localizzate per atleti e studi misti.</p>
+          </article>
+          <article class="highlight-item">
+            <h3 data-i18n="more.h10.title">Dati sul dispositivo</h3>
+            <p data-i18n="more.h10.body">Schede, clienti e storico restano sul telefono. Il backup è un file tuo: puoi salvarlo senza un cloud. GPS e traccia non vanno su server KINEVA FIT. HealthKit, se lo autorizzi, legge sessioni e frequenza.</p>
+          </article>
+          <article class="highlight-item">
+            <h3 data-i18n="more.h11.title">PIN, Face ID e recupero</h3>
+            <p data-i18n="more.h11.body">Area trainer con PIN a 4 cifre, sblocco Face ID / Touch ID e codice di recupero a 8 cifre. KINEVA FIT non è un dispositivo medico.</p>
+          </article>
+        </div>
+        <p class="feature-more reveal">
+          <a href="#screens" data-i18n="more.cta">Vedi le schermate →</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="screens section" id="screens">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 data-i18n="screens.title">Dentro l'app</h2>
+          <p data-i18n="screens.subtitle">Scorri le viste principali: dove c’è una demo video, parte in automatico (senza audio).</p>
+        </div>
+
+        <div class="screens-tabs reveal" role="tablist" aria-label="Schermate">
+          <button class="tab active" role="tab" aria-selected="true" data-tab="home" data-shot="01" data-i18n="screens.tabHome">01 · Home</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="runner" data-shot="02" data-i18n="screens.tabRunner">02 · Runner</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="calendar" data-shot="03" data-i18n="screens.tabCalendar">03 · Calendario</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="progress" data-shot="04" data-i18n="screens.tabProgress">04 · Progressi</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="history" data-shot="05" data-i18n="screens.tabHistory">05 · Storico</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="editor" data-shot="06" data-i18n="screens.tabEditor">06 · Editor</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="settings" data-shot="07" data-i18n="screens.tabSettings">07 · Impostazioni</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="watch" data-shot="08" data-i18n="screens.tabWatch">08 · Watch</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="gps" data-shot="09" data-i18n="screens.tabGps">09 · GPS</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="trainer" data-shot="10" data-i18n="screens.tabTrainer">10 · Trainer</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="prep" data-shot="12" data-i18n="screens.tabPrep">12 · Checklist</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="summary" data-shot="14" data-i18n="screens.tabSummary">14 · Riepilogo</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="historyDetail" data-shot="15" data-i18n="screens.tabHistoryDetail">15 · Dettaglio</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="gpsCharts" data-shot="16" data-i18n="screens.tabGpsCharts">16 · Grafici GPS</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="exerciseEditor" data-shot="17" data-i18n="screens.tabExerciseEditor">17 · Esercizio</button>
+        </div>
+
+        <div class="screens-showcase reveal">
+          <div class="showcase-copy">
+            <div class="tab-panel active" data-panel="home">
+              <p class="shot-ref">#01 · <code>01-home.png</code></p>
+              <h3 data-i18n="screens.home.title">Home e gestione schede</h3>
+              <p data-i18n="screens.home.body">Gruppi, routine, template e avvio. Anteprima mappa muscolare ed export schede (File, Email, WhatsApp).</p>
+              <ul>
+                <li data-i18n="screens.home.l1">Gruppi e schede con colori e ordinamento</li>
+                <li data-i18n="screens.home.l2">Toggle barra/mappa muscolare KINEVA per routine</li>
+                <li data-i18n="screens.home.l3">Invio Watch (singolo o Gestione batch) con stato Consegnato / In coda / Errore</li>
+                <li data-i18n="screens.home.l4">Esporta programma: File, Email o WhatsApp — tabella compatta o illustrata (GIF + QR)</li>
+              </ul>
+            </div>
+            <div class="tab-panel" data-panel="runner">
+              <p class="shot-ref">#02 · <code>02-runner.png</code> · <code>21-runner-rest.png</code></p>
+              <h3 data-i18n="screens.runner.title">Sessione di allenamento</h3>
+              <p data-i18n="screens.runner.body">Guida esercizio per esercizio: recupero, TTS, uno-due, tecniche avanzate e riepilogo finale.</p>
+              <ul>
+                <li data-i18n="screens.runner.l1">Timer, volume voce e guida ripetizioni</li>
+                <li data-i18n="screens.runner.l2">Super set, circuiti, piramide, drop, rest-pause</li>
+                <li data-i18n="screens.runner.l3">Sospensione e ripresa sessione</li>
+              </ul>
+            </div>
+            <div class="tab-panel" data-panel="calendar">
+              <p class="shot-ref">#03 · <code>03-calendar.png</code></p>
+              <h3 data-i18n="screens.calendar.title">Calendario e appuntamenti</h3>
+              <p data-i18n="screens.calendar.body">Vista mensile e giornaliera con sessioni programmate, completate e appuntamenti PT.</p>
+              <ul>
+                <li data-i18n="screens.calendar.l1">Orario opzionale per ogni sessione</li>
+                <li data-i18n="screens.calendar.l2">Filtro per scheda specifica</li>
+                <li data-i18n="screens.calendar.l3">Stati vuoti guidati</li>
+              </ul>
+            </div>
+            <div class="tab-panel" data-panel="progress">
+              <p class="shot-ref">#04 · <code>04-progress.png</code> · sezione → <code>04-analytics-ipad.png</code></p>
+              <h3 data-i18n="screens.progress.title">Analizza dati</h3>
+              <p data-i18n="screens.progress.body">Composizione muscolare con mappa KINEVA, performance, insights e aderenza — filtri per periodo e cliente.</p>
+              <ul>
+                <li data-i18n="screens.progress.l1">Composizione: macro, top esercizi, frequenza e body map storica</li>
+                <li data-i18n="screens.progress.l2">Performance: intensità, zone FC, record personali</li>
+                <li data-i18n="screens.progress.l3">Insights, bio, aderenza calendario e export JSON/PDF (Pro+)</li>
+              </ul>
+            </div>
+            <div class="tab-panel" data-panel="history">
+              <p class="shot-ref">#05 · <code>05-history.png</code></p>
+              <h3 data-i18n="screens.history.title">Cronologia sessioni</h3>
+              <p data-i18n="screens.history.body">Storico filtrabile con export JSON e archivio ZIP (Pro) per backup e confronto.</p>
+              <ul>
+                <li data-i18n="screens.history.l1">Filtri per periodo e scheda</li>
+                <li data-i18n="screens.history.l2">Export JSON della lista filtrata</li>
+                <li data-i18n="screens.history.l3">Archivio ZIP Pro</li>
+              </ul>
+            </div>
+            <div class="tab-panel" data-panel="editor">
+              <p class="shot-ref">#06 · <code>06-editor.png</code></p>
+              <h3 data-i18n="screens.editor.title">Editor e tecniche</h3>
+              <p data-i18n="screens.editor.body">Configura serie, recuperi e metodi avanzati; anteprima mappa muscolare della scheda mentre componi.</p>
+              <ul>
+                <li data-i18n="screens.editor.l1">Piramidale, drop set, rest-pause</li>
+                <li data-i18n="screens.editor.l2">Mappa muscolare barra/silhouette in tempo reale</li>
+                <li data-i18n="screens.editor.l3">Layout ampliato su iPad</li>
+              </ul>
+            </div>
+            <div class="tab-panel" data-panel="settings">
+              <p class="shot-ref">#07 · <code>07-settings.png</code></p>
+              <h3 data-i18n="screens.settings.title">Impostazioni</h3>
+              <p data-i18n="screens.settings.body">Voce, volume TTS sync Watch, guida ripetizioni, GPS di sessione, unità, vibrazione, mute e modalità screenshot.</p>
+              <ul>
+                <li data-i18n="screens.settings.l1">Slider volume TTS → Watch</li>
+                <li data-i18n="screens.settings.l2">Mute e pace uno-due</li>
+                <li data-i18n="screens.settings.l3">Lingua, unità, vibrazione, mute e screenshot</li>
+              </ul>
+            </div>
+            <div class="tab-panel" data-panel="watch">
+              <p class="shot-ref">#08 · <code>08-watch-*.png</code></p>
+              <h3 data-i18n="screens.watch.title">Apple Watch</h3>
+              <p data-i18n="screens.watch.body">Dal polso: lista schede ricevute, avvio, sessione e fine — sync iPhone, complications KINEVA FIT e KINEVA Intervals.</p>
+              <ol class="watch-flow-steps">
+                <li>
+                  <button type="button" class="watch-step-btn active" data-watch-step="list" data-i18n="screens.watch.l1">
+                    Lista schede al polso (ricevute da iPhone)
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="watch-step-btn" data-watch-step="start" data-i18n="screens.watch.l2">
+                    Avvio allenamento e conferma sessione
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="watch-step-btn" data-watch-step="active" data-i18n="screens.watch.l3">
+                    Serie, reps e recupero in corso
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="watch-step-btn" data-watch-step="done" data-i18n="screens.watch.l4">
+                    Fine sessione e sync analytics → iPhone
+                  </button>
+                </li>
+              </ol>
+            </div>
+            <div class="tab-panel" data-panel="gps">
+              <p class="shot-ref">#09 · <code>09-gps-map.png</code></p>
+              <h3 data-i18n="screens.gps.title">GPS e mappa</h3>
+              <p data-i18n="screens.gps.body">Traccia outdoor (corsa, camminata, bici), passo, voce al km e target o misura libera (Athlete Pro+).</p>
+              <ul>
+                <li data-i18n="screens.gps.l1">Mappa del percorso — run, walk, bike</li>
+                <li data-i18n="screens.gps.l2">Split e HR per km</li>
+                <li data-i18n="screens.gps.l3">Export analytics da Watch</li>
+              </ul>
+            </div>
+            <div class="tab-panel" data-panel="trainer">
+              <p class="shot-ref">#10 · <code>10-trainer.png</code></p>
+              <h3 data-i18n="screens.trainer.title">Trainer Pro → Studio &amp; Gym</h3>
+              <p data-i18n="screens.trainer.body">Area PIN con clienti, distribuzione schede master, export File/Email/WhatsApp, PDF illustrati, database esercizi e pannello admin.</p>
+              <ul>
+                <li data-i18n="screens.trainer.l1">Pro: 8 clienti, batch schede, enciclopedia PDF a segmenti (GIF + QR); dump completo solo Studio · backup catalogo</li>
+                <li data-i18n="screens.trainer.l2">Studio: clienti illimitati, Pacchetto Pilates incluso ed enciclopedia PDF completa. I protocolli mobilità sono già su Piano Pro.</li>
+                <li data-i18n="screens.trainer.l3">File/Email/WhatsApp, PDF illustrato (GIF + QR), immagine HD, JSON importabile</li>
+                <li data-i18n="screens.trainer.l4">Limitazioni profilo, filtri esercizi, analytics team e export progressi</li>
+              </ul>
+            </div>
+            <div class="tab-panel" data-panel="prep">
+              <p class="shot-ref">#12 · <code>12-prep-checklist.png</code></p>
+              <h3 data-i18n="screens.prep.title">Prepara la borsa</h3>
+              <p data-i18n="screens.prep.body">Checklist attrezzatura da spuntare a casa prima di uscire: voci ON/OFF e avvio allenamento quando sei pronto.</p>
+              <ul>
+                <li data-i18n="screens.prep.l1">Apri dalla Home (icona borsa) o prima del runner</li>
+                <li data-i18n="screens.prep.l2">Voci personalizzabili in Impostazioni → Promemoria</li>
+                <li data-i18n="screens.prep.l3">Salta o Inizia quando la checklist è completa</li>
+              </ul>
+            </div>
+            <div class="tab-panel" data-panel="summary">
+              <p class="shot-ref">#14 · <code>14-summary-reminder.png</code></p>
+              <h3 data-i18n="screens.summary.title">Riepilogo con avviso</h3>
+              <p data-i18n="screens.summary.body">A fine scheda: badge AVVISO e messaggio globale (es. cosa rimettere in borsa), più metriche della sessione.</p>
+              <ul>
+                <li data-i18n="screens.summary.l1">Testo impostato in Promemoria allenamento</li>
+                <li data-i18n="screens.summary.l2">Visibile su iPhone e richiamato su Apple Watch</li>
+                <li data-i18n="screens.summary.l3">Durata, serie, volume e kcal della sessione</li>
+              </ul>
+            </div>
+            <div class="tab-panel" data-panel="historyDetail">
+              <p class="shot-ref">#15 · <code>15-history-detail.png</code></p>
+              <h3 data-i18n="screens.historyDetail.title">Dettaglio sessione</h3>
+              <p data-i18n="screens.historyDetail.body">Nella cronologia: esercizi, blocchi e serie di una sessione completata (anche multi-atleta).</p>
+              <ul>
+                <li data-i18n="screens.historyDetail.l1">Blocchi con check esercizi</li>
+                <li data-i18n="screens.historyDetail.l2">Tempo, serie e kcal della sessione</li>
+                <li data-i18n="screens.historyDetail.l3">Vista trainer su tutti gli atleti</li>
+              </ul>
+            </div>
+            <div class="tab-panel" data-panel="gpsCharts">
+              <p class="shot-ref">#16 · <code>16-gps-charts.png</code></p>
+              <h3 data-i18n="screens.gpsCharts.title">Grafici GPS</h3>
+              <p data-i18n="screens.gpsCharts.body">Dopo la corsa: dislivello, passo al km e frequenza cardiaca colorati per intensità.</p>
+              <ul>
+                <li data-i18n="screens.gpsCharts.l1">Profilo altimetrico D+ / D−</li>
+                <li data-i18n="screens.gpsCharts.l2">Barre passo al km (veloce / medio / lento)</li>
+                <li data-i18n="screens.gpsCharts.l3">FC per km e dettaglio tratte</li>
+              </ul>
+            </div>
+            <div class="tab-panel" data-panel="exerciseEditor">
+              <p class="shot-ref">#17 · <code>17-exercise-editor.png</code></p>
+              <h3 data-i18n="screens.exerciseEditor.title">Editor esercizio</h3>
+              <p data-i18n="screens.exerciseEditor.body">Dentro la scheda: kg, ripetizioni, serie generate e recuperi differenziati per ogni esercizio.</p>
+              <ul>
+                <li data-i18n="screens.exerciseEditor.l1">Riferimento carico × reps → genera serie</li>
+                <li data-i18n="screens.exerciseEditor.l2">Drop set e avanzamento automatico</li>
+                <li data-i18n="screens.exerciseEditor.l3">Recuperi per serie</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="showcase-devices">
+            <div class="showcase-broll" id="showcaseBroll" hidden>
+              <div class="showcase-broll-frame">
+                <video id="showcaseVideo"
+                       class="showcase-broll-video"
+                       muted
+                       loop
+                       playsinline
+                       preload="metadata"
+                       poster="assets/screenshots/01-home.png?v=20261118g"
+                       aria-label="Demo KINEVA FIT">
+                </video>
+              </div>
+              <p class="shot-caption"><span id="showcaseBrollLabel">#01 · demo</span></p>
+            </div>
+            <div class="device device-phone showcase-phone" id="showcasePhone" hidden>
+              <div class="device-bezel">
+                <img id="showcaseShot"
+                     class="screen-shot"
+                     src="assets/screenshots/01-home.png?v=20261118g"
+                     alt="KINEVA FIT screenshot 01"
+                     data-shot="01"
+                     data-fallbacks="home.png"
+                     onerror="window.strideShotFallback && window.strideShotFallback(this)">
+              </div>
+              <p class="shot-caption"><span id="showcaseShotLabel">#01 · 01-home.png</span></p>
+            </div>
+            <div class="showcase-watch-flow" id="showcaseWatchFlow" hidden>
+              <div class="watch-flow-rail" role="list">
+                <figure class="watch-flow-item is-active" data-watch-step="list" role="listitem">
+                  <div class="watch-bezel">
+                    <img class="screen-shot screen-watch-shot"
+                         src="assets/screenshots/08-watch-list.png?v=20261118g"
+                         alt="Watch · lista schede"
+                         data-fallbacks="08-watch.png,watch.png"
+                         onerror="window.strideWatchShotFallback && window.strideWatchShotFallback(this)">
+                    <div class="screen screen-watch watch-mock" data-mock="list" hidden>
+                      <span>LISTA</span>
+                      <strong>Full Body A</strong>
+                      <small>3 schede</small>
+                    </div>
+                  </div>
+                  <figcaption data-i18n="screens.watch.cap1">1 · Lista</figcaption>
+                </figure>
+                <figure class="watch-flow-item" data-watch-step="start" role="listitem">
+                  <div class="watch-bezel">
+                    <img class="screen-shot screen-watch-shot"
+                         src="assets/screenshots/08-watch-start.png?v=20261118g"
+                         alt="Watch · avvio"
+                         data-fallbacks="08-watch.png,watch.png"
+                         onerror="window.strideWatchShotFallback && window.strideWatchShotFallback(this)">
+                    <div class="screen screen-watch watch-mock" data-mock="start" hidden>
+                      <span>AVVIO</span>
+                      <strong>▶ Start</strong>
+                      <small>GPS on</small>
+                    </div>
+                  </div>
+                  <figcaption data-i18n="screens.watch.cap2">2 · Avvio</figcaption>
+                </figure>
+                <figure class="watch-flow-item" data-watch-step="active" role="listitem">
+                  <div class="watch-bezel">
+                    <img class="screen-shot screen-watch-shot"
+                         src="assets/screenshots/08-watch-active.png?v=20261118g"
+                         alt="Watch · in sessione"
+                         data-fallbacks="08-watch.png,watch.png"
+                         onerror="window.strideWatchShotFallback && window.strideWatchShotFallback(this)">
+                    <div class="screen screen-watch watch-mock" data-mock="active" hidden>
+                      <span>SERIE 2/4</span>
+                      <strong>10</strong>
+                      <small>reps · 90s</small>
+                    </div>
+                  </div>
+                  <figcaption data-i18n="screens.watch.cap3">3 · Sessione</figcaption>
+                </figure>
+                <figure class="watch-flow-item" data-watch-step="done" role="listitem">
+                  <div class="watch-bezel">
+                    <img class="screen-shot screen-watch-shot"
+                         src="assets/screenshots/08-watch-done.png?v=20261118g"
+                         alt="Watch · fine sessione"
+                         data-fallbacks="08-watch.png,watch.png"
+                         onerror="window.strideWatchShotFallback && window.strideWatchShotFallback(this)">
+                    <div class="screen screen-watch watch-mock" data-mock="done" hidden>
+                      <span>FINE</span>
+                      <strong>Done</strong>
+                      <small>→ iPhone</small>
+                    </div>
+                  </div>
+                  <figcaption data-i18n="screens.watch.cap4">4 · Fine</figcaption>
+                </figure>
+              </div>
+              <p class="shot-caption"><span id="showcaseWatchLabel">#08 · 08-watch-list.png</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="plans section plans-paywall" id="plans">
+      <div class="container plans-paywall-inner reveal">
+        <div class="paywall-head">
+          <div class="paywall-icon" aria-hidden="true">◆</div>
+          <h2 data-i18n="plans.unlock">Sblocca KINEVA FIT Pro</h2>
+          <p class="paywall-acronym" data-i18n="plans.acronym">Movimento · Ottimizzazione · Vitalità · Evoluzione</p>
+          <p class="paywall-free-note" data-i18n="plans.freeNote">Piano Free: 1 scheda, 1 gruppo, 15 esercizi, 3 crediti AI per la settimana di offerta. Niente distanza/GPS, Watch né PDF scheda (Athlete Pro+). Prova 7 giorni in Store.</p>
+        </div>
+
+        <aside class="plans-free-strip">
+          <strong data-i18n="plans.free.name">Piano Free</strong>
+          <p data-i18n="plans.free.body">1 scheda · 1 gruppo · max 15 esercizi. Runner palestra, calendario, storico e 3 crediti AI per la settimana di offerta. GPS/distanza, Watch, PDF scheda e schede illimitate su Athlete Pro+.</p>
+        </aside>
+
+        <div class="billing-toggle" role="group" aria-label="Periodo">
+          <button type="button" class="billing-btn active" id="billingAnnual" data-billing="annual">
+            <span data-i18n="plans.annual">Annuale</span>
+            <span class="billing-discount" data-i18n="plans.discountBadge">-17%</span>
+          </button>
+          <button type="button" class="billing-btn" id="billingMonthly" data-billing="monthly">
+            <span data-i18n="plans.monthly">Mensile</span>
+          </button>
+        </div>
+        <p class="billing-hint" id="billingHint" data-i18n="plans.annualHint">Pagamento unico · 2 mesi omaggio (−17%)</p>
+
+        <div class="paywall-cards">
+          <article class="paywall-card" data-tier="athlete" style="--tier: #42a5f5">
+            <header class="paywall-card-head">
+              <h3 data-i18n="plans.athlete.name">Athlete PRO</h3>
+            </header>
+            <p class="paywall-price">
+              <span class="paywall-amount" data-annual="49.99€" data-monthly="4.99€">49.99€</span>
+              <span class="paywall-period" data-i18n="plans.perYear">/ anno</span>
+            </p>
+            <p class="paywall-equiv" data-annual-hint-it="equivale a 4.17€ al mese · 2 mesi omaggio" data-annual-hint-en="equals €4.17 / month · 2 months free" data-monthly-hint=""></p>
+            <hr class="paywall-divider">
+            <ul class="paywall-features">
+              <li data-i18n="plans.athlete.f10">GPS outdoor (solo a pagamento): corsa, camminata o bici — km liberi o target, mappa e passo</li>
+              <li data-i18n="plans.athlete.f1">Import scheda da foto (AI)</li>
+              <li data-i18n="plans.athlete.f2">Apple Watch: sessioni, voce al km e complications</li>
+              <li data-i18n="plans.athlete.f3">PDF scheda: tabella compatta o illustrata (GIF + QR YouTube)</li>
+              <li data-i18n="plans.athlete.f4">Salvataggio storico e grafici sul tuo cloud</li>
+              <li data-i18n="plans.athlete.f5">Schede illimitate salvabili</li>
+              <li data-i18n="plans.athlete.f16">Importa le schede del trainer sul tuo profilo (solo import, non in prova)</li>
+              <li data-i18n="plans.athlete.f6">Database completo esercizi (fitness + mobilità in libreria)</li>
+              <li data-i18n="plans.athlete.f17">Crei e modifichi esercizi tuoi: GIF animata o immagine caricata da te, ed editor della mappa muscolare (da Athlete Pro; non nel Free)</li>
+              <li data-i18n="plans.athlete.f7">Metodi avanzati (Piramidale, Drop set, Rest-pause) + Timer/Crono</li>
+              <li data-i18n="plans.athlete.f8">3 crediti AI all’attivazione (import foto), senza ricarica al rinnovo. Pack booster: +2 1,49€ · +10 7,99€ · +30 24,99€, si sommano al saldo. Sul Free: 3 crediti per la settimana di offerta</li>
+              <li data-i18n="plans.athlete.f9">Timer avanzati personalizzabili</li>
+              <li data-i18n="plans.athlete.f12">Analizza dati: composizione, performance, insights e aderenza</li>
+              <li data-i18n="plans.athlete.f13">Mappa muscolare KINEVA su schede e storico composizione</li>
+              <li data-i18n="plans.athlete.f14">Fino a 2 dispositivi contemporanei, stesso account Store anche con iCloud diverso (Apple Watch escluso)</li>
+              <li data-i18n="plans.athlete.f15">Add-on Pacchetto Pilates disponibile (acquisto separato)</li>
+            </ul>
+            <a class="paywall-cta" href="#download" data-i18n="plans.subscribe">Abbonati ora</a>
+          </article>
+
+          <article class="paywall-card paywall-popular" data-tier="trainer" style="--tier: #ff9800">
+            <p class="paywall-popular-badge" data-i18n="plans.popular">Popolare</p>
+            <header class="paywall-card-head">
+              <h3 data-i18n="plans.trainer.name">Piano Pro</h3>
+            </header>
+            <p class="paywall-price">
+              <span class="paywall-amount" data-annual="199.99€" data-monthly="19.99€">199.99€</span>
+              <span class="paywall-period" data-i18n="plans.perYear">/ anno</span>
+            </p>
+            <p class="paywall-equiv" data-annual-hint-it="equivale a 16.67€ al mese · 2 mesi omaggio" data-annual-hint-en="equals €16.67 / month · 2 months free" data-monthly-hint=""></p>
+            <hr class="paywall-divider">
+            <p class="paywall-ipad-note">
+              <span data-i18n="plans.ipadNote">Su iPhone il piano è completo. Su iPad anagrafiche, schede e grafici restano affiancati.</span>
+              <a href="#ipad" data-i18n="plans.ipadNoteLink">Dettaglio iPad</a>
+            </p>
+            <ul class="paywall-features">
+              <li data-i18n="plans.trainer.f1">Tutte le funzioni Athlete PRO</li>
+              <li data-i18n="plans.trainer.f17">Protocolli mobilità/postura assegnabili ai clienti</li>
+              <li data-i18n="plans.trainer.f2">50 crediti AI all’attivazione, senza ricarica al rinnovo</li>
+              <li data-i18n="plans.trainer.f3">Gestione fino a 8 clienti</li>
+              <li data-i18n="plans.trainer.f4">Assegna schede ai clienti e togli schede dai clienti</li>
+              <li data-i18n="plans.trainer.f18">Stampa anagrafica clienti in A4 orizzontale</li>
+              <li data-i18n="plans.trainer.f5">PDF File/Email/WhatsApp, tabella illustrata e manuale</li>
+              <li data-i18n="plans.trainer.f6">Editor Avanzato T21</li>
+              <li data-i18n="plans.trainer.f7">Area Pro protetta da PIN</li>
+              <li data-i18n="plans.trainer.f8">Personalizzazione Logo e Nome Studio</li>
+              <li data-i18n="plans.trainer.f9">Export JSON e import multi-cliente</li>
+              <li data-i18n="plans.trainer.f10">Enciclopedia PDF a segmenti (Upper/Lower/Core/Mobilità) con GIF, QR e DB custom</li>
+              <li data-i18n="plans.trainer.f11">Gestione batch schede e backup catalogo</li>
+              <li data-i18n="plans.trainer.f12">Export CSV biometria e storico clienti</li>
+              <li data-i18n="plans.trainer.f13">Export progressi JSON/PDF multi-cliente</li>
+              <li data-i18n="plans.trainer.f14">Panoramica team, Efficienza (aderenza e da richiamare) e insights bio↔carico</li>
+              <li data-i18n="plans.trainer.f15">Fino a 2 dispositivi contemporanei, stesso account Store anche con iCloud diverso (Apple Watch escluso)</li>
+              <li data-i18n="plans.trainer.f16">Portale da scrivania (Mac e PC) con codice sull’app, solo abbonamento annuale</li>
+              <li data-i18n="plans.trainer.f19">Home su Oggi, anagrafica con presenze e assenze, calendario e disponibilità</li>
+              <li data-i18n="plans.trainer.f20">Backup totale clienti e svuota dati clienti, con presa visione e PIN</li>
+            </ul>
+            <a class="paywall-cta" href="#download" data-i18n="plans.subscribe">Abbonati ora</a>
+          </article>
+
+          <article class="paywall-card" data-tier="studio" style="--tier: #3ecbff">
+            <header class="paywall-card-head">
+              <h3 data-i18n="plans.studio.name">Studio & Gym</h3>
+            </header>
+            <p class="paywall-price">
+              <span class="paywall-amount" data-annual="499.99€" data-monthly="49.99€">499.99€</span>
+              <span class="paywall-period" data-i18n="plans.perYear">/ anno</span>
+            </p>
+            <p class="paywall-equiv" data-annual-hint-it="equivale a 41.67€ al mese · 2 mesi omaggio" data-annual-hint-en="equals €41.67 / month · 2 months free" data-monthly-hint=""></p>
+            <hr class="paywall-divider">
+            <p class="paywall-ipad-note">
+              <span data-i18n="plans.ipadNote">Su iPhone il piano è completo. Su iPad anagrafiche, schede e grafici restano affiancati.</span>
+              <a href="#ipad" data-i18n="plans.ipadNoteLink">Dettaglio iPad</a>
+            </p>
+            <ul class="paywall-features">
+              <li data-i18n="plans.studio.f1">Tutte le funzioni Piano Pro</li>
+              <li data-i18n="plans.studio.f2">150 crediti AI all’attivazione, senza ricarica al rinnovo</li>
+              <li data-i18n="plans.studio.f3">Clienti illimitati</li>
+              <li data-i18n="plans.studio.f7">Multi‑trainer: Supervisore + 3 posti staff</li>
+              <li data-i18n="plans.studio.f8">Sospendi / riattiva trainer e clienti</li>
+              <li data-i18n="plans.studio.f9">Condivisione clienti tra trainer (con privacy bio). Il cliente condiviso si consulta in sola lettura</li>
+              <li data-i18n="plans.studio.f16">Griglia schede per trainer: una scheda a un trainer. Senza autorizzazione la copia resta bloccata; la copia del cliente si adatta</li>
+              <li data-i18n="plans.studio.f17">Stampa matrici e anagrafiche clienti e trainer in A4 orizzontale</li>
+              <li data-i18n="plans.studio.f10">Report e analytics su tutta la rosa clienti</li>
+              <li data-i18n="plans.studio.f11">Condivisione JSON/backup tra dispositivi colleghi</li>
+              <li data-i18n="plans.studio.f12">Analytics team illimitati e report progressi su tutta la rosa clienti</li>
+              <li data-i18n="plans.studio.f13">Fino a 3 dispositivi contemporanei, stesso account Store anche con iCloud diverso (Apple Watch escluso)</li>
+              <li data-i18n="plans.studio.f14">Enciclopedia PDF completa (intero catalogo esercizi) — solo Studio</li>
+              <li data-i18n="plans.studio.f15">Portale da scrivania (Mac e PC) con codice sull’app, solo abbonamento annuale</li>
+              <li data-i18n="plans.studio.f18">Pacchetto Pilates incluso nell’abbonamento Studio &amp; Gym</li>
+              <li data-i18n="plans.studio.f19">Oggi della sala, filtro clienti per trainer, disponibilità oraria e foto in anagrafica</li>
+              <li data-i18n="plans.studio.f20">Backup totale clienti e svuota dati clienti, con presa visione e PIN</li>
+            </ul>
+            <a class="paywall-cta" href="#download" data-i18n="plans.subscribe">Abbonati ora</a>
+          </article>
+        </div>
+
+        <aside class="plans-addon" data-tier="pilates">
+          <div class="plans-addon-copy">
+            <p class="plans-addon-badge" data-i18n="plans.addon.pilates.badge">Add-on</p>
+            <h3 data-i18n="plans.addon.pilates.title">Pacchetto Pilates</h3>
+            <p data-i18n="plans.addon.pilates.body">49 esercizi mat + macchina con note e silhouette. Incluso in Studio &amp; Gym; acquisto una tantum da Athlete Pro e Piano Pro.</p>
+            <div class="plans-addon-shots" aria-label="Snapshot Pacchetto Pilates">
+              <figure class="plans-addon-shot">
+                <img src="assets/screenshots/21-pilates.png?v=20261118g"
+                     alt="Pacchetto Pilates — snapshot 1"
+                     width="390"
+                     height="844"
+                     loading="lazy"
+                     decoding="async"
+                     data-fallbacks="21-pilates.png,25-pilates.png,19-muscle-map.png"
+                     onerror="window.strideShotFallback && window.strideShotFallback(this)">
+              </figure>
+              <figure class="plans-addon-shot">
+                <img src="assets/screenshots/21-pilates2.png?v=20261118g"
+                     alt="Pacchetto Pilates — snapshot 2"
+                     width="390"
+                     height="844"
+                     loading="lazy"
+                     decoding="async"
+                     data-fallbacks="21-pilates2.png,21-pilates.png,25-pilates.png"
+                     onerror="window.strideShotFallback && window.strideShotFallback(this)">
+              </figure>
+            </div>
+          </div>
+          <div class="plans-addon-meta">
+            <p class="plans-addon-price"><span data-i18n="plans.addon.pilates.price">9,99 €</span> <small data-i18n="plans.addon.pilates.once">una tantum</small></p>
+            <p class="plans-addon-note" data-i18n="plans.addon.pilates.note">In app: Nuova Routine → Pacchetto Pilates (accanto a Esercizi di mobilità)</p>
+          </div>
+        </aside>
+
+        <p class="plans-annual-note" data-i18n="plans.annualNote">L’annuale si paga in un’unica soluzione e include 2 mesi omaggio (−17%). Disdici quando vuoi prima del rinnovo.</p>
+        <p class="plans-trial-note" data-i18n="plans.trial">Prova gratuita 7 giorni sugli abbonamenti App Store (offerta introduttiva). Su Google Play arriva presto.</p>
+      </div>
+    </section>
+
+    <section class="download section" id="download">
+      <div class="container download-panel reveal">
+        <div class="download-copy">
+          <h2 data-i18n="download.title">Pronto a partire?</h2>
+          <p data-i18n="download.body">KINEVA FIT è su App Store per iPhone, iPad e Apple Watch. Su Google Play arriva presto.</p>
+          <div class="store-buttons">
+            <a class="store-btn" href="https://apps.apple.com/it/app/kineva-fit/id6824980745" target="_blank" rel="noopener" data-i18n="download.apple">Scarica su App Store</a>
+            <a class="store-btn disabled" href="#" aria-disabled="true" data-i18n="download.google">Google Play — presto</a>
+          </div>
+          <p class="download-note">
+            <span data-i18n="download.contact">Supporto:</span>
+            <a href="mailto:Support@synapse-digital-adv-app.com">Support@synapse-digital-adv-app.com</a>
+          </p>
+        </div>
+        <div class="download-marks">
+          <a class="download-qr" href="https://apple.co/4gb9Mw2" target="_blank" rel="noopener">
+            <img src="assets/app-store-qr.png?v=20261204b" alt="QR Code App Store KINEVA FIT" width="168" height="168">
+            <span data-i18n="download.qr">Inquadra per aprire l’App Store</span>
+          </a>
+          <img src="assets/icon.png" alt="KINEVA FIT" width="112" height="112" class="app-icon-large">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="publisher-band" id="publisher" aria-labelledby="publisher-title">
+    <div class="container publisher-inner">
+      <div class="publisher-brand">
+        <a class="publisher-logo-link" href="https://synapse-digital-adv-app.com/" rel="noopener">
+          <img
+            class="publisher-logo"
+            src="assets/synapse-logo-horizontal.svg"
+            width="280"
+            height="62"
+            alt="SYNAPSE DIGITAL Advanced App Development"
+          />
+        </a>
+        <p class="publisher-kicker" data-i18n="publisher.kicker">Legal entity / publisher</p>
+        <h2 id="publisher-title" data-i18n="publisher.title">SYNAPSE DIGITAL Advanced App Development</h2>
+        <p class="publisher-lead" data-i18n="publisher.lead">
+          KINEVA FIT è sviluppata e pubblicata da SYNAPSE DIGITAL Advanced App Development.
+        </p>
+      </div>
+      <div class="publisher-details">
+        <dl class="publisher-dl">
+          <div>
+            <dt data-i18n="publisher.addressLabel">Sede</dt>
+            <dd>Largo Molinetto n. 1<br />20900 Monza (MB), Italia</dd>
+          </div>
+          <div>
+            <dt data-i18n="publisher.phoneLabel">Telefono</dt>
+            <dd><a href="tel:+393717364261">+39 371 7364261</a></dd>
+          </div>
+          <div>
+            <dt data-i18n="publisher.vatLabel">Partita IVA</dt>
+            <dd>14895130962</dd>
+          </div>
+          <div>
+            <dt data-i18n="publisher.dunsLabel">D-U-N-S</dt>
+            <dd>302873219</dd>
+          </div>
+          <div>
+            <dt data-i18n="publisher.webLabel">Sito aziendale</dt>
+            <dd><a href="https://synapse-digital-adv-app.com/" rel="noopener">synapse-digital-adv-app.com</a></dd>
+          </div>
+          <div>
+            <dt data-i18n="publisher.emailLabel">Contatti</dt>
+            <dd>
+              <a href="tel:+393717364261">+39 371 7364261</a><br />
+              <a href="mailto:info@synapse-digital-adv-app.com">info@synapse-digital-adv-app.com</a><br />
+              <a href="mailto:support@synapse-digital-adv-app.com">support@synapse-digital-adv-app.com</a>
+            </dd>
+          </div>
+        </dl>
+        <a class="btn btn-primary publisher-cta" href="https://synapse-digital-adv-app.com/" rel="noopener" data-i18n="publisher.cta">
+          Visita il sito SYNAPSE DIGITAL
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo" src="assets/logo-horizontal.png?v=20261204a" alt="KINEVA FIT" width="140" height="54">
+        <span class="footer-brand-sep" aria-hidden="true">·</span>
+        <a class="footer-legal-entity" href="https://synapse-digital-adv-app.com/" rel="noopener" title="SYNAPSE DIGITAL Advanced App Development">
+          <img class="footer-logo footer-logo-synapse" src="assets/synapse-logo-horizontal.svg" alt="SYNAPSE DIGITAL Advanced App Development" width="180" height="40">
+        </a>
+      </div>
+      <p class="footer-copy">© <span id="year"></span> <a href="https://synapse-digital-adv-app.com/" rel="noopener">SYNAPSE DIGITAL Advanced App Development</a> · KINEVA FIT · <span data-i18n="footer.rights">Tutti i diritti riservati</span></p>
+      <p class="footer-legal-line">
+        Largo Molinetto n. 1, 20900 Monza (MB) · Tel. +39 371 7364261 · P.IVA 14895130962 · D-U-N-S 302873219
+      </p>
+      <p class="footer-disclaimer" data-i18n="footer.disclaimer">KINEVA FIT è un’app fitness, non un dispositivo medico. I dati restano sul dispositivo.</p>
+      <p class="footer-gif" data-i18n="footer.gif">Alcune animazioni degli esercizi (GIF) sono usate con licenza commerciale di terzi (Gym Visual, gymvisual.com). Il copyright resta del titolare. Non si estraggono, non si copiano e non si ridistribuiscono fuori dall’app. KINEVA FIT Studio non contiene i file GIF: mostra al massimo tre fotogrammi fissi per esercizio. Sulla scheda stampata o inviata vale lo stesso limite. È vietato usarli in modo non conforme a quella licenza. Il testo completo è nell’EULA.</p>
+      <p class="footer-gif" data-i18n="footer.third">Apple, Google, Gemini, YouTube e WhatsApp sono marchi di terzi. L’AI opzionale invia a Gemini la richiesta che avvii tu: la risposta è una bozza da controllare. Il tetto dispositivi della build Store usa il servizio posti del Licenziante su Cloudflare e lo stato dell’abbonamento su RevenueCat. Ogni altro nome di terzo resta del suo titolare. Termini e trattamento sono nell’EULA e nella Privacy.</p>
+      <p class="footer-links">
+        <a href="index.html" data-i18n="nav.home">Presentazione</a>
+        <span aria-hidden="true"> · </span>
+        <a href="#publisher" data-i18n="footer.publisher">Editore</a>
+        <span aria-hidden="true"> · </span>
+        <a href="guides/index.html" data-i18n="footer.guides">Guide</a>
+        <span aria-hidden="true"> · </span>
+        <a href="guides/it/index.html" data-i18n="footer.guidesIt">IT</a>
+        <span aria-hidden="true"> · </span>
+        <a href="guides/en/index.html" data-i18n="footer.guidesEn">EN</a>
+        <span aria-hidden="true"> · </span>
+        <a href="https://kineva-fit.synapse-digital-adv-app.com/privacy.html" data-i18n="footer.privacy" data-legal-doc="privacy">Privacy</a>
+        <span aria-hidden="true"> · </span>
+        <a href="https://kineva-fit.synapse-digital-adv-app.com/eula.html" data-i18n="footer.eula" data-legal-doc="eula">EULA</a>
+        <span aria-hidden="true"> · </span>
+        <a href="mailto:support@synapse-digital-adv-app.com" data-i18n="footer.support">Supporto</a>
+        <span aria-hidden="true"> · </span>
+        <a href="https://apps.apple.com/it/app/kineva-fit/id6824980745" target="_blank" rel="noopener">App Store</a>
+        <span aria-hidden="true"> · </span>
+        <a href="legal/index.html" data-i18n="footer.legal">Legal</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js?v=20261220i"></script>
+  <script src="js/main.js?v=20261220i"></script>
+</body>
+</html>

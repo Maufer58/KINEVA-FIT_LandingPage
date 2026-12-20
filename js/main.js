@@ -428,6 +428,32 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  const drops = document.querySelectorAll('.nav-drop');
+  const closeDrops = (except) => {
+    drops.forEach((drop) => {
+      if (drop === except) return;
+      drop.classList.remove('is-open');
+      drop.querySelector('.nav-drop-btn')?.setAttribute('aria-expanded', 'false');
+    });
+  };
+  drops.forEach((drop) => {
+    const btn = drop.querySelector('.nav-drop-btn');
+    btn?.addEventListener('click', (event) => {
+      event.stopPropagation();
+      const open = !drop.classList.contains('is-open');
+      closeDrops(drop);
+      drop.classList.toggle('is-open', open);
+      btn.setAttribute('aria-expanded', String(open));
+    });
+    drop.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => closeDrops());
+    });
+  });
+  document.addEventListener('click', () => closeDrops());
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') closeDrops();
+  });
+
   const tabs = document.querySelectorAll('.screens-tabs .tab');
   const panels = document.querySelectorAll('.tab-panel');
 
