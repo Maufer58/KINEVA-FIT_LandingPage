@@ -412,6 +412,39 @@ function probeShotStatus() {
 document.addEventListener('DOMContentLoaded', () => {
   document.getElementById('year').textContent = new Date().getFullYear();
 
+  if (document.getElementById('featureList')) {
+    const sectionCartoons = {
+      cerca: 'gym',
+      'schede-cliente': 'coach',
+      story: 'run',
+      tipologie: 'gym',
+      platforms: 'coach',
+      features: 'run',
+      analytics: 'gym',
+      history: 'run',
+      autocarico: 'gym',
+      watch: 'run',
+      ipad: 'coach',
+      'trainer-studio': 'coach',
+      'trainer-efficiency': 'gym',
+      'staff-trainers': 'coach',
+      'backup-export': 'coach',
+      'mobility-pilates': 'gym',
+      'ai-import': 'coach',
+      highlights: 'swim',
+      screens: 'run',
+      plans: 'gym',
+      download: 'coach',
+      publisher: 'coach',
+    };
+    Object.entries(sectionCartoons).forEach(([id, scene]) => {
+      const heading = document.getElementById(id)?.querySelector('h2');
+      if (!heading) return;
+      heading.parentElement.classList.add('section-cartoon-head');
+      heading.parentElement.dataset.cartoon = scene;
+    });
+  }
+
   document.querySelectorAll('[data-preview-carousel]').forEach((carousel) => {
     const slides = Array.from(carousel.querySelectorAll('.mkt-slide'));
     const controls = carousel.querySelector('.mkt-carousel-controls');
