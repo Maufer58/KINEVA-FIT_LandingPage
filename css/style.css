@@ -16,7 +16,14 @@
 .mkt-page #cosa,
 .mkt-page #come,
 .mkt-page #scarica { scroll-margin-top: 8.6rem; }
-.mkt-hero-inner { max-width: 42rem; }
+.mkt-hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(240px, 360px);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 5rem);
+}
+.mkt-hero-copy { max-width: 42rem; }
+.mkt-motion svg { width: 100%; height: auto; overflow: visible; }
 .mkt-kicker {
   margin: 0 0 0.7rem;
   font-size: 0.8rem;
@@ -86,9 +93,102 @@
   background: var(--paper);
 }
 .mkt-download p { margin: 0 0 1.2rem; max-width: 38rem; }
+.mkt-preview-note { margin: -0.5rem 0 1.25rem; color: var(--muted); font-size: 0.9rem; }
+.mkt-carousel { max-width: 900px; }
+.mkt-carousel-slides { display: grid; gap: 1rem; }
+.mkt-slide {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(140px, 220px);
+  align-items: center;
+  gap: 1rem;
+  min-height: 300px;
+  padding: clamp(1.3rem, 4vw, 2.5rem);
+  overflow: hidden;
+  border: 1px solid rgba(10, 14, 20, 0.09);
+  border-radius: 20px;
+  background: linear-gradient(125deg, #fff 0%, #eff6fa 100%);
+}
+.mkt-slide[hidden], .mkt-carousel-controls[hidden] { display: none; }
+.mkt-slide-number { color: #b83d12; font-size: 0.8rem; font-weight: 800; letter-spacing: 0.12em; }
+.mkt-slide h3 { margin: 0.65rem 0; font-family: var(--font-display); font-size: clamp(1.4rem, 3vw, 2rem); line-height: 1.15; }
+.mkt-slide p { max-width: 30rem; margin: 0; color: var(--muted); }
+.mkt-slide-visual { display: grid; place-items: center; }
+.mkt-slide-visual img {
+  width: auto;
+  height: 270px;
+  max-width: 100%;
+  object-fit: contain;
+  border: 5px solid #172330;
+  border-radius: 20px;
+  background: #172330;
+  box-shadow: 0 14px 30px rgba(10, 30, 50, 0.2);
+}
+.mkt-carousel-controls { display: flex; gap: 0.75rem; margin-top: 1rem; }
+.mkt-carousel-button {
+  min-height: 44px;
+  padding: 0.55rem 1rem;
+  border: 1px solid #9cadb8;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.mkt-carousel-button:hover { border-color: var(--teal); color: var(--teal); }
+.mkt-carousel-button:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
+.handoff-motion {
+  display: flex;
+  align-items: center;
+  width: min(100%, 440px);
+  margin: 0 0 1.5rem;
+}
+.handoff-motion-node {
+  display: grid;
+  place-items: center;
+  flex: 0 0 36px;
+  height: 36px;
+  border: 1px solid #b5cddd;
+  border-radius: 50%;
+  background: #fff;
+  color: #285677;
+  font-size: 0.7rem;
+  font-weight: 800;
+}
+.handoff-motion-track { position: relative; flex: 1; height: 2px; background: #b5cddd; }
+.handoff-motion-dot {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--volt);
+  transform: translate(-50%, -50%);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .mkt-runner { transform-origin: 150px 140px; animation: mkt-run 1.4s ease-in-out 3; }
+  .mkt-runner-arm { transform-origin: 159px 110px; animation: mkt-swing 1.4s ease-in-out 3; }
+  .mkt-runner-leg-a { transform-origin: 150px 140px; animation: mkt-swing 1.4s ease-in-out 3; }
+  .mkt-runner-leg-b { transform-origin: 157px 141px; animation: mkt-swing 1.4s ease-in-out 3 reverse; }
+  .mkt-motion-dot { animation: mkt-pulse 2s ease-in-out 3; transform-origin: center; transform-box: fill-box; }
+  .handoff-motion.is-visible .handoff-motion-dot { animation: handoff-travel 3s ease-in-out 3; }
+  .mkt-card, .search-card { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+  .mkt-card:hover, .search-card:hover { transform: translateY(-3px); box-shadow: 0 14px 28px rgba(10, 30, 50, 0.1); }
+}
+@keyframes mkt-run { 50% { transform: translateY(-5px); } }
+@keyframes mkt-swing { 50% { transform: rotate(12deg); } }
+@keyframes mkt-pulse { 50% { transform: scale(1.35); opacity: 0.7; } }
+@keyframes handoff-travel { 50% { left: 100%; } }
 @media (max-width: 800px) {
   .mkt-grid, .mkt-grid-4 { grid-template-columns: 1fr; }
   .mkt-cta .btn { width: 100%; text-align: center; }
+  .mkt-hero-inner { grid-template-columns: 1fr; gap: 0.5rem; }
+  .mkt-motion { width: min(75%, 300px); margin: 0 auto; }
+}
+@media (max-width: 480px) {
+  .mkt-slide { grid-template-columns: minmax(0, 1fr) 110px; min-height: 230px; padding: 1rem; }
+  .mkt-slide-visual img { height: 200px; border-width: 4px; border-radius: 15px; }
 }
 
 /* KINEVA landing — black, flame, ice */

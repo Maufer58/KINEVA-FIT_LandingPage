@@ -240,6 +240,7 @@ function localizeShotFile(file) {
 
 function applyLocalizedShots() {
   document.querySelectorAll('img[src*="screenshots/"], video[poster*="screenshots/"]').forEach((el) => {
+    if (el.hasAttribute('data-shot-fixed')) return;
     const attr = el.tagName === 'VIDEO' ? 'poster' : 'src';
     if (!el.dataset.shotBase) el.dataset.shotBase = el.getAttribute(attr) || '';
     const next = localizeShotFile(el.dataset.shotBase);
@@ -410,6 +411,38 @@ function probeShotStatus() {
 
 document.addEventListener('DOMContentLoaded', () => {
   document.getElementById('year').textContent = new Date().getFullYear();
+
+  document.querySelectorAll('[data-preview-carousel]').forEach((carousel) => {
+    const slides = Array.from(carousel.querySelectorAll('.mkt-slide'));
+    const controls = carousel.querySelector('.mkt-carousel-controls');
+    const previous = carousel.querySelector('[data-preview-prev]');
+    const next = carousel.querySelector('[data-preview-next]');
+    if (slides.length < 2 || !controls || !previous || !next) return;
+    let active = 0;
+    const show = (index) => {
+      active = (index + slides.length) % slides.length;
+      slides.forEach((slide, i) => { slide.hidden = i !== active; });
+    };
+    previous.addEventListener('click', () => show(active - 1));
+    next.addEventListener('click', () => show(active + 1));
+    show(0);
+    controls.hidden = false;
+  });
+
+  const handoffMotion = document.querySelector('.handoff-motion');
+  if (handoffMotion) {
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          handoffMotion.classList.add('is-visible');
+          observer.disconnect();
+        }
+      }, { threshold: 0.5 });
+      observer.observe(handoffMotion);
+    } else {
+      handoffMotion.classList.add('is-visible');
+    }
+  }
 
   const langToggle = document.getElementById('langToggle');
   langToggle?.addEventListener('click', () => window.siteI18n.toggle());
