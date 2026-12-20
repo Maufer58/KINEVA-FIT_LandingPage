@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261220l">
+  <link rel="stylesheet" href="css/style.css?v=20261220m">
   <script>
     (function () {
       var keep = { top: 1, abstract: 1, cosa: 1, come: 1, scarica: 1 };
@@ -66,23 +66,9 @@
         <p class="mkt-store" data-i18n="mkt.store">Oggi su App Store per iPhone, iPad e Apple Watch. Google Play arriva presto.</p>
         </div>
         <div class="mkt-motion" aria-hidden="true">
-          <svg viewBox="0 0 360 280" focusable="false">
-            <circle cx="180" cy="140" r="115" fill="#e1edf5"/>
-            <circle cx="180" cy="140" r="93" fill="none" stroke="#b8d5e8" stroke-width="2" stroke-dasharray="5 9"/>
-            <path d="M66 207 Q180 230 294 207" fill="none" stroke="#afc7d7" stroke-width="3" stroke-linecap="round"/>
-            <rect x="229" y="46" width="72" height="112" rx="14" fill="#152332" transform="rotate(8 265 102)"/>
-            <rect x="236" y="55" width="58" height="90" rx="8" fill="#fff" transform="rotate(8 265 102)"/>
-            <path d="M249 81h25m-25 12h34m-34 12h21" stroke="#9ab7c8" stroke-width="5" stroke-linecap="round" transform="rotate(8 265 102)"/>
-            <g class="mkt-runner">
-              <circle cx="158" cy="85" r="15" fill="#ffb28e"/>
-              <path d="M148 102 Q165 98 175 117 L161 145 L134 130 Z" fill="#ff5a1f"/>
-              <path class="mkt-runner-arm" d="M159 110 L179 129 L197 122" fill="none" stroke="#ffb28e" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-              <path class="mkt-runner-leg-a" d="M150 140 L130 163 L108 181" fill="none" stroke="#233f54" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-              <path class="mkt-runner-leg-b" d="M157 141 L174 166 L196 179" fill="none" stroke="#233f54" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-            </g>
-            <circle class="mkt-motion-dot" cx="74" cy="103" r="7" fill="#ff8d64"/>
-            <circle cx="288" cy="192" r="5" fill="#3ecbff"/>
-          </svg>
+          <div class="fitness-art fitness-art--run mkt-motion-art"></div>
+          <span class="mkt-motion-spark mkt-motion-spark--one"></span>
+          <span class="mkt-motion-spark mkt-motion-spark--two"></span>
         </div>
       </div>
     </section>
@@ -128,6 +114,34 @@
       </div>
     </section>
 
+    <section class="mkt-activities section" aria-labelledby="activities-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="mkt-kicker" data-i18n="activities.kicker">Muoviti a modo tuo</p>
+          <h2 id="activities-title" data-i18n="activities.title">Dalla palestra alla piscina, ogni movimento conta</h2>
+          <p data-i18n="activities.lead">Un'app, tante passioni. Scegli il tuo ritmo e porta con te i tuoi progressi.</p>
+        </div>
+        <div class="mkt-activity-grid">
+          <article class="mkt-activity-card reveal">
+            <div class="fitness-art fitness-art--run" aria-hidden="true"></div>
+            <h3 data-i18n="activities.run">Corri all'aperto</h3>
+          </article>
+          <article class="mkt-activity-card reveal">
+            <div class="fitness-art fitness-art--gym" aria-hidden="true"></div>
+            <h3 data-i18n="activities.gym">Allenati in palestra</h3>
+          </article>
+          <article class="mkt-activity-card reveal">
+            <div class="fitness-art fitness-art--swim" aria-hidden="true"></div>
+            <h3 data-i18n="activities.swim">Nuota a vasche</h3>
+          </article>
+          <article class="mkt-activity-card reveal">
+            <div class="fitness-art fitness-art--coach" aria-hidden="true"></div>
+            <h3 data-i18n="activities.coach">Cresci con il tuo trainer</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="mkt-section mkt-section-alt" id="cosa" aria-labelledby="mkt-what-title">
       <div class="container">
         <p class="mkt-kicker" data-i18n="mkt.what.kicker">Cosa fa</p>
@@ -159,14 +173,14 @@
         <h2 id="preview-title" data-i18n="preview.title">Il tuo allenamento, passo dopo passo</h2>
         <p class="mkt-preview-note" data-i18n="preview.note">Schermate illustrative dell'app in italiano.</p>
         <div class="mkt-carousel" data-preview-carousel>
-          <div class="mkt-carousel-slides" aria-live="polite">
+          <div class="mkt-carousel-slides" aria-live="off">
             <article class="mkt-slide">
               <div class="mkt-slide-copy">
                 <span class="mkt-slide-number">01 / 03</span>
                 <h3 data-i18n="preview.one.title">La tua scheda, sempre con te</h3>
                 <p data-i18n="preview.one.body">Ritrova i tuoi allenamenti e scegli da dove iniziare.</p>
               </div>
-              <div class="mkt-slide-visual"><img src="assets/screenshots/01-home.png" data-shot-fixed alt="" width="1080" height="2400" loading="lazy"></div>
+              <div class="mkt-slide-visual"><div class="mkt-device-frame"><img class="mkt-device-shot" src="assets/screenshots/01-home.png" data-shot-fixed alt="" width="1080" height="2400" loading="lazy"><img class="device-brand-mark device-brand-mark--phone" src="assets/icon.png" alt="" aria-hidden="true"></div></div>
             </article>
             <article class="mkt-slide">
               <div class="mkt-slide-copy">
@@ -174,7 +188,7 @@
                 <h3 data-i18n="preview.two.title">Concentrati sul movimento</h3>
                 <p data-i18n="preview.two.body">Segui la sessione e tieni sott'occhio i tuoi esercizi.</p>
               </div>
-              <div class="mkt-slide-visual"><img src="assets/screenshots/02-runner.png" data-shot-fixed alt="" width="1080" height="2400" loading="lazy"></div>
+              <div class="mkt-slide-visual"><div class="mkt-device-frame"><img class="mkt-device-shot" src="assets/screenshots/02-runner.png" data-shot-fixed alt="" width="1080" height="2400" loading="lazy"><img class="device-brand-mark device-brand-mark--phone" src="assets/icon.png" alt="" aria-hidden="true"></div></div>
             </article>
             <article class="mkt-slide">
               <div class="mkt-slide-copy">
@@ -182,12 +196,13 @@
                 <h3 data-i18n="preview.three.title">Più spazio per il trainer</h3>
                 <p data-i18n="preview.three.body">Organizza i clienti e prepara le schede da condividere.</p>
               </div>
-              <div class="mkt-slide-visual"><img src="assets/screenshots/10-trainer.png" data-shot-fixed alt="" width="1080" height="2400" loading="lazy"></div>
+              <div class="mkt-slide-visual"><div class="mkt-device-frame"><img class="mkt-device-shot" src="assets/screenshots/10-trainer.png" data-shot-fixed alt="" width="1080" height="2400" loading="lazy"><img class="device-brand-mark device-brand-mark--ipad" src="assets/icon.png" alt="" aria-hidden="true"></div></div>
             </article>
           </div>
           <div class="mkt-carousel-controls" hidden>
             <button type="button" class="mkt-carousel-button" data-preview-prev><span aria-hidden="true">←</span> <span data-i18n="preview.previous">Precedente</span></button>
             <button type="button" class="mkt-carousel-button" data-preview-next><span data-i18n="preview.next">Successiva</span> <span aria-hidden="true">→</span></button>
+            <button type="button" class="mkt-carousel-button" data-preview-toggle data-i18n="preview.pause">Pausa</button>
           </div>
         </div>
       </div>
@@ -249,7 +264,7 @@
     </div>
   </footer>
 
-  <script src="js/i18n.js?v=20261220l"></script>
-  <script src="js/main.js?v=20261220l"></script>
+  <script src="js/i18n.js?v=20261220m"></script>
+  <script src="js/main.js?v=20261220m"></script>
 </body>
 </html>

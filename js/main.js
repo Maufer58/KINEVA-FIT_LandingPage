@@ -417,16 +417,69 @@ document.addEventListener('DOMContentLoaded', () => {
     const controls = carousel.querySelector('.mkt-carousel-controls');
     const previous = carousel.querySelector('[data-preview-prev]');
     const next = carousel.querySelector('[data-preview-next]');
-    if (slides.length < 2 || !controls || !previous || !next) return;
+    const toggle = carousel.querySelector('[data-preview-toggle]');
+    if (slides.length < 2 || !controls || !previous || !next || !toggle) return;
     let active = 0;
+    let timer = null;
+    let inView = false;
+    let paused = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let interacting = false;
     const show = (index) => {
       active = (index + slides.length) % slides.length;
       slides.forEach((slide, i) => { slide.hidden = i !== active; });
     };
-    previous.addEventListener('click', () => show(active - 1));
-    next.addEventListener('click', () => show(active + 1));
+    const setToggleLabel = () => {
+      const dict = window.siteI18n?.translations?.[window.siteI18n.lang] || {};
+      toggle.textContent = dict[paused ? 'preview.play' : 'preview.pause']
+        || (paused ? 'Resume' : 'Pause');
+    };
+    const stop = () => {
+      if (!timer) return;
+      window.clearInterval(timer);
+      timer = null;
+    };
+    const update = () => {
+      stop();
+      setToggleLabel();
+      if (!paused && inView && !interacting && !document.hidden) {
+        timer = window.setInterval(() => show(active + 1), 5200);
+      }
+    };
+    previous.addEventListener('click', () => { show(active - 1); update(); });
+    next.addEventListener('click', () => { show(active + 1); update(); });
+    toggle.addEventListener('click', () => {
+      paused = !paused;
+      if (!paused) interacting = false;
+      update();
+    });
+    carousel.addEventListener('pointerenter', () => { interacting = true; update(); });
+    carousel.addEventListener('pointerleave', () => { interacting = false; update(); });
+    carousel.addEventListener('focusin', () => { interacting = true; update(); });
+    carousel.addEventListener('focusout', (event) => {
+      if (!carousel.contains(event.relatedTarget)) {
+        interacting = false;
+        update();
+      }
+    });
+    document.addEventListener('visibilitychange', update);
+    document.addEventListener('site-language-change', setToggleLabel);
+    const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+    motionPreference.addEventListener?.('change', (event) => {
+      paused = event.matches;
+      update();
+    });
     show(0);
     controls.hidden = false;
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        inView = entries.some((entry) => entry.isIntersecting);
+        update();
+      }, { threshold: 0.25 });
+      observer.observe(carousel);
+    } else {
+      inView = true;
+      update();
+    }
   });
 
   const handoffMotion = document.querySelector('.handoff-motion');
@@ -445,7 +498,10 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   const langToggle = document.getElementById('langToggle');
-  langToggle?.addEventListener('click', () => window.siteI18n.toggle());
+  langToggle?.addEventListener('click', () => {
+    window.siteI18n.toggle();
+    document.dispatchEvent(new Event('site-language-change'));
+  });
 
   const navToggle = document.getElementById('navToggle');
   const navMobile = document.getElementById('navMobile');

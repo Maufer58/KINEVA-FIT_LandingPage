@@ -23,7 +23,37 @@
   gap: clamp(2rem, 5vw, 5rem);
 }
 .mkt-hero-copy { max-width: 42rem; }
-.mkt-motion svg { width: 100%; height: auto; overflow: visible; }
+.fitness-art {
+  position: relative;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 22px;
+  background-image: url("../assets/marketing/fitness-scenes.png?v=20261220m");
+  background-repeat: no-repeat;
+  background-size: 220% 220%;
+  box-shadow: 0 16px 34px rgba(13, 37, 58, 0.13);
+}
+.fitness-art--run { background-position: left top; }
+.fitness-art--gym { background-position: right top; }
+.fitness-art--swim { background-position: left bottom; }
+.fitness-art--coach { background-position: right bottom; }
+.mkt-motion { position: relative; }
+.mkt-motion-art {
+  width: 100%;
+  border: 8px solid rgba(255, 255, 255, 0.74);
+  border-radius: 34px;
+  box-shadow: 0 26px 56px rgba(13, 37, 58, 0.18);
+}
+.mkt-motion-spark {
+  position: absolute;
+  width: 19px;
+  height: 19px;
+  border: 5px solid #ff7b42;
+  border-radius: 50%;
+  animation: mkt-spark 2.8s ease-in-out infinite;
+}
+.mkt-motion-spark--one { top: 8%; right: 7%; }
+.mkt-motion-spark--two { left: 3%; bottom: 13%; width: 13px; height: 13px; border-color: #3ecbff; animation-delay: -1.3s; }
 .mkt-kicker {
   margin: 0 0 0.7rem;
   font-size: 0.8rem;
@@ -51,6 +81,55 @@
 .mkt-cta { display: flex; flex-wrap: wrap; gap: 0.75rem; }
 .mkt-section { padding: 3.2rem 0; background: var(--mist); }
 .mkt-section-alt { background: var(--paper); }
+.mkt-activities { padding: 3.2rem 0; background: #eaf3f8; }
+.mkt-activities .section-head { margin: 0 auto 1.4rem; max-width: 46rem; text-align: center; }
+.mkt-activities .section-head h2 { margin: 0 0 0.75rem; font-family: var(--font-display); font-size: clamp(1.7rem, 3vw, 2.4rem); line-height: 1.1; }
+.mkt-activities .section-head > p:last-child { color: var(--muted); }
+.mkt-activity-grid, .theme-scene-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+.mkt-activity-card, .theme-scene-card {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 10px 24px rgba(13, 37, 58, 0.08);
+}
+.mkt-activity-card .fitness-art, .theme-scene-card .fitness-art {
+  aspect-ratio: 1 / 0.88;
+  border-radius: 0;
+  box-shadow: none;
+}
+.mkt-activity-card h3, .theme-scene-card figcaption {
+  min-height: 3.6rem;
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0.8rem 1rem;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.theme-scene-grid { margin: 1.5rem 0 0; }
+.theme-scene-card figcaption { min-height: 3.4rem; }
+.studio-scene-banner {
+  display: grid;
+  grid-template-columns: minmax(120px, 190px) minmax(0, 1fr);
+  align-items: center;
+  gap: 1.25rem;
+  margin: 1.5rem 0;
+  padding: 1rem 1.2rem;
+  border-radius: 20px;
+  background: linear-gradient(110deg, #fff4ed, #e8f7fd);
+}
+.studio-scene-banner .fitness-art { width: 100%; }
+.studio-scene-banner p { margin: 0; max-width: 38rem; font-weight: 700; line-height: 1.45; }
 .mkt-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -113,7 +192,8 @@
 .mkt-slide h3 { margin: 0.65rem 0; font-family: var(--font-display); font-size: clamp(1.4rem, 3vw, 2rem); line-height: 1.15; }
 .mkt-slide p { max-width: 30rem; margin: 0; color: var(--muted); }
 .mkt-slide-visual { display: grid; place-items: center; }
-.mkt-slide-visual img {
+.mkt-device-frame { position: relative; width: max-content; max-width: 100%; }
+.mkt-slide-visual .mkt-device-shot {
   width: auto;
   height: 270px;
   max-width: 100%;
@@ -123,7 +203,9 @@
   background: #172330;
   box-shadow: 0 14px 30px rgba(10, 30, 50, 0.2);
 }
-.mkt-carousel-controls { display: flex; gap: 0.75rem; margin-top: 1rem; }
+.mkt-device-frame .device-brand-mark--phone { top: 2rem; right: -9px; }
+.mkt-device-frame .device-brand-mark--ipad { top: 0.9rem; right: -9px; }
+.mkt-carousel-controls { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem; }
 .mkt-carousel-button {
   min-height: 44px;
   padding: 0.55rem 1rem;
@@ -167,28 +249,34 @@
   transform: translate(-50%, -50%);
 }
 @media (prefers-reduced-motion: no-preference) {
-  .mkt-runner { transform-origin: 150px 140px; animation: mkt-run 1.4s ease-in-out 3; }
-  .mkt-runner-arm { transform-origin: 159px 110px; animation: mkt-swing 1.4s ease-in-out 3; }
-  .mkt-runner-leg-a { transform-origin: 150px 140px; animation: mkt-swing 1.4s ease-in-out 3; }
-  .mkt-runner-leg-b { transform-origin: 157px 141px; animation: mkt-swing 1.4s ease-in-out 3 reverse; }
-  .mkt-motion-dot { animation: mkt-pulse 2s ease-in-out 3; transform-origin: center; transform-box: fill-box; }
+  .mkt-motion-art { animation: mkt-art-float 5.5s ease-in-out infinite; }
+  .mkt-motion-spark { animation: mkt-spark 2.8s ease-in-out infinite; }
+  .mkt-activity-card:nth-child(even) .fitness-art,
+  .theme-scene-card:nth-child(even) .fitness-art { animation: mkt-art-float 6.5s ease-in-out infinite; }
+  .mkt-activity-card:nth-child(odd) .fitness-art,
+  .theme-scene-card:nth-child(odd) .fitness-art { animation: mkt-art-float 7.5s ease-in-out -2s infinite; }
+  .studio-scene-banner .fitness-art { animation: mkt-art-float 6s ease-in-out infinite; }
   .handoff-motion.is-visible .handoff-motion-dot { animation: handoff-travel 3s ease-in-out 3; }
   .mkt-card, .search-card { transition: transform 0.2s ease, box-shadow 0.2s ease; }
   .mkt-card:hover, .search-card:hover { transform: translateY(-3px); box-shadow: 0 14px 28px rgba(10, 30, 50, 0.1); }
+  .mkt-activity-card, .theme-scene-card { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+  .mkt-activity-card:hover, .theme-scene-card:hover { transform: translateY(-4px); box-shadow: 0 16px 30px rgba(13, 37, 58, 0.14); }
 }
-@keyframes mkt-run { 50% { transform: translateY(-5px); } }
-@keyframes mkt-swing { 50% { transform: rotate(12deg); } }
-@keyframes mkt-pulse { 50% { transform: scale(1.35); opacity: 0.7; } }
+@keyframes mkt-art-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+@keyframes mkt-spark { 0%, 100% { transform: scale(0.82); opacity: 0.72; } 50% { transform: scale(1.15); opacity: 1; } }
 @keyframes handoff-travel { 50% { left: 100%; } }
 @media (max-width: 800px) {
   .mkt-grid, .mkt-grid-4 { grid-template-columns: 1fr; }
+  .mkt-activity-grid, .theme-scene-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .mkt-cta .btn { width: 100%; text-align: center; }
   .mkt-hero-inner { grid-template-columns: 1fr; gap: 0.5rem; }
   .mkt-motion { width: min(75%, 300px); margin: 0 auto; }
 }
 @media (max-width: 480px) {
   .mkt-slide { grid-template-columns: minmax(0, 1fr) 110px; min-height: 230px; padding: 1rem; }
-  .mkt-slide-visual img { height: 200px; border-width: 4px; border-radius: 15px; }
+  .mkt-slide-visual .mkt-device-shot { height: 200px; border-width: 4px; border-radius: 15px; }
+  .studio-scene-banner { grid-template-columns: 96px minmax(0, 1fr); gap: 0.85rem; padding: 0.8rem; }
+  .studio-scene-banner p { font-size: 0.88rem; }
 }
 
 /* KINEVA landing — black, flame, ice */
@@ -669,6 +757,7 @@ code {
 }
 
 .hero-phone-bezel {
+  position: relative;
   border-radius: 26px;
   padding: 9px;
   background: linear-gradient(160deg, #1a1f28, #0a0e14);
@@ -726,6 +815,7 @@ code {
 }
 
 .watch-bezel-hero {
+  position: relative;
   border-radius: 28%;
   padding: 7px;
   background: linear-gradient(145deg, #1a2230 0%, #0a0e14 55%, #05070a 100%);
@@ -740,6 +830,22 @@ code {
   border-radius: 22%;
   background: #0a0e14;
 }
+.device-brand-mark {
+  position: absolute;
+  z-index: 4;
+  display: block;
+  width: 25px;
+  height: 25px;
+  padding: 2px;
+  border: 1px solid rgba(15, 31, 44, 0.18);
+  border-radius: 50%;
+  background: #fff;
+  object-fit: contain;
+  box-shadow: 0 3px 9px rgba(10, 14, 20, 0.24);
+}
+.device-brand-mark--phone { top: -8px; right: -8px; }
+.device-brand-mark--watch { right: -8px; bottom: 10px; width: 23px; height: 23px; }
+.device-brand-mark--ipad { top: -9px; right: 3%; }
 
 .hero-trio__phone.float-y { animation-name: floatYHeroPhone; }
 .hero-trio__watch.float-y { animation-name: floatYHeroWatch; }
@@ -4573,7 +4679,9 @@ html:not([lang="en"]) .efficiency-shot-en { display: none; }
   .hero-trio__phone.float-y,
   .hero-trio__watch.float-y,
   .hero-trio__ipad.float-y,
-  .promo-tablet, .promo-phone, .ai-orbit span { animation: none; }
+  .promo-tablet, .promo-phone, .ai-orbit span,
+  .fitness-art, .mkt-motion-spark, .handoff-motion-dot { animation: none !important; }
+  .mkt-activity-card, .theme-scene-card, .mkt-card, .search-card { transition: none; }
   .is-shot-zoomed { transform: none !important; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
