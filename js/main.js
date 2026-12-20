@@ -413,35 +413,48 @@ document.addEventListener('DOMContentLoaded', () => {
   document.getElementById('year').textContent = new Date().getFullYear();
 
   if (document.getElementById('featureList')) {
-    const sectionCartoons = {
-      cerca: 'gym',
-      'schede-cliente': 'coach',
-      story: 'run',
-      tipologie: 'gym',
-      platforms: 'coach',
-      features: 'run',
-      analytics: 'gym',
-      history: 'run',
-      autocarico: 'gym',
-      watch: 'run',
-      ipad: 'coach',
-      'trainer-studio': 'coach',
-      'trainer-efficiency': 'gym',
-      'staff-trainers': 'coach',
-      'backup-export': 'coach',
-      'mobility-pilates': 'gym',
-      'ai-import': 'coach',
-      highlights: 'swim',
-      screens: 'run',
-      plans: 'gym',
-      download: 'coach',
-      publisher: 'coach',
+    const setCartoon = (element, index) => {
+      const tile = index % 16;
+      const sheet = Math.floor(index / 16) + 1;
+      const url = new URL(`assets/marketing/landing-scenes-${sheet}.png`, document.baseURI);
+      element.style.setProperty('--cartoon-image', `url("${url.href}")`);
+      element.style.setProperty('--cartoon-position',
+        `${(tile % 4) * 100 / 3}% ${Math.floor(tile / 4) * 100 / 3}%`);
     };
-    Object.entries(sectionCartoons).forEach(([id, scene]) => {
+    const sectionCartoons = {
+      cerca: 0,
+      'schede-cliente': 1,
+      story: 2,
+      tipologie: 3,
+      platforms: 4,
+      features: 5,
+      analytics: 6,
+      history: 7,
+      autocarico: 8,
+      watch: 9,
+      ipad: 10,
+      'trainer-studio': 11,
+      'trainer-efficiency': 12,
+      'staff-trainers': 13,
+      'backup-export': 14,
+      'mobility-pilates': 15,
+      'ai-import': 16,
+      highlights: 17,
+      screens: 18,
+      plans: 19,
+      download: 20,
+      publisher: 21,
+    };
+    Object.entries(sectionCartoons).forEach(([id, index]) => {
       const heading = document.getElementById(id)?.querySelector('h2');
       if (!heading) return;
       heading.parentElement.classList.add('section-cartoon-head');
-      heading.parentElement.dataset.cartoon = scene;
+      heading.parentElement.dataset.cartoon = String(index);
+      setCartoon(heading.parentElement, index);
+    });
+    document.querySelectorAll('#featureList .feature-item[data-art]').forEach((item) => {
+      const index = Number(item.dataset.art);
+      if (Number.isInteger(index) && index >= 22 && index < 40) setCartoon(item, index);
     });
   }
 

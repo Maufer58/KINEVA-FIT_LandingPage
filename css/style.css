@@ -128,7 +128,12 @@
   border-radius: 20px;
   background: linear-gradient(110deg, #fff4ed, #e8f7fd);
 }
-.studio-scene-banner .fitness-art { width: 100%; }
+.studio-scene-banner .fitness-art {
+  width: 100%;
+  background-image: url("../assets/marketing/landing-scenes-3.png");
+  background-size: 400% 400%;
+  background-position: 66.6667% 66.6667%;
+}
 .studio-scene-banner p { margin: 0; max-width: 38rem; font-weight: 700; line-height: 1.45; }
 .mkt-grid {
   display: grid;
@@ -1458,9 +1463,10 @@ code {
   aspect-ratio: 1;
   border: 4px solid rgba(255, 255, 255, 0.9);
   border-radius: 22px;
-  background-image: url("../assets/marketing/fitness-scenes.png?v=20261220m");
+  background-image: var(--cartoon-image);
   background-repeat: no-repeat;
-  background-size: 220% 220%;
+  background-size: 400% 400%;
+  background-position: var(--cartoon-position);
   box-shadow: 0 12px 26px rgba(13, 37, 58, 0.16);
 }
 .section-cartoon-head::before {
@@ -1474,11 +1480,6 @@ code {
   line-height: 1;
   text-shadow: 0 2px 6px rgba(255, 255, 255, 0.85);
 }
-.section-cartoon-head[data-cartoon="run"]::after { background-position: left top; }
-.section-cartoon-head[data-cartoon="gym"]::after { background-position: right top; }
-.section-cartoon-head[data-cartoon="swim"]::after { background-position: left bottom; }
-.section-cartoon-head[data-cartoon="coach"]::after { background-position: right bottom; }
-
 /* Features — accordion under each row (no page jump) */
 .features-hint {
   margin: 0 0 1rem;
@@ -1516,15 +1517,12 @@ code {
   aspect-ratio: 1;
   border: 3px solid rgba(255, 255, 255, 0.9);
   border-radius: 15px;
-  background-image: url("../assets/marketing/fitness-scenes.png?v=20261220m");
+  background-image: var(--cartoon-image);
   background-repeat: no-repeat;
-  background-size: 220% 220%;
+  background-size: 400% 400%;
+  background-position: var(--cartoon-position);
   box-shadow: 0 6px 16px rgba(13, 37, 58, 0.13);
 }
-.feature-item[data-art="run"] .feature-row::before { background-position: left top; }
-.feature-item[data-art="gym"] .feature-row::before { background-position: right top; }
-.feature-item[data-art="swim"] .feature-row::before { background-position: left bottom; }
-.feature-item[data-art="coach"] .feature-row::before { background-position: right bottom; }
 .feature-row:hover,
 .feature-item.is-open > .feature-row {
   background: rgba(255, 90, 31, 0.12);
@@ -1574,11 +1572,16 @@ code {
   transform: rotate(225deg);
 }
 @media (prefers-reduced-motion: no-preference) {
-  .section-cartoon-head::after { animation: cartoon-bob 4.2s ease-in-out infinite; }
+  .section-cartoon-head::after { animation: cartoon-hero 3.2s ease-in-out infinite; }
   .section-cartoon-head::before { animation: cartoon-spark 2.4s ease-in-out infinite; }
   .feature-row::before { animation: cartoon-bob 3.6s ease-in-out infinite; }
   .feature-item:nth-child(3n) .feature-row::before { animation-delay: -1.2s; }
   .feature-item:nth-child(3n + 1) .feature-row::before { animation-delay: -2.1s; }
+}
+@keyframes cartoon-hero {
+  0%, 100% { transform: translateY(0) rotate(-2deg) scale(1); }
+  35% { transform: translateY(-6px) rotate(2deg) scale(1.04); }
+  65% { transform: translateY(-3px) rotate(-1deg) scale(1.02); }
 }
 @keyframes cartoon-bob {
   0%, 100% { transform: translateY(0) rotate(-1deg); }
