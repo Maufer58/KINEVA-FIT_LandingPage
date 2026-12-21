@@ -450,7 +450,10 @@ document.addEventListener('DOMContentLoaded', () => {
       if (!heading) return;
       heading.parentElement.classList.add('section-cartoon-head');
       heading.parentElement.dataset.cartoon = String(index);
-      setCartoon(heading.parentElement, index);
+      const sheet = Math.floor(index / 4) + 1;
+      const url = new URL(`assets/marketing/section-motion-${sheet}.webp`, document.baseURI);
+      heading.parentElement.style.setProperty('--cartoon-image', `url("${url.href}")`);
+      heading.parentElement.style.setProperty('--cartoon-row', `${(index % 4) * 100 / 3}%`);
       const cartoon = document.createElement('span');
       cartoon.className = 'section-cartoon';
       cartoon.setAttribute('aria-hidden', 'true');
