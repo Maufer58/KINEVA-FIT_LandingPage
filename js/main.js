@@ -343,6 +343,7 @@ function shotCandidates(id) {
 }
 
 function setShowcaseShot(id) {
+  if (document.querySelector('.showcase-devices .marketing-scene')) return;
   const entry = SHOT_CATALOG[id];
   const img = document.getElementById('showcaseShot');
   const label = document.getElementById('showcaseShotLabel');
@@ -834,7 +835,7 @@ document.addEventListener('DOMContentLoaded', () => {
         dot.type = 'button';
         dot.className = 'studio-carousel-dot';
         dot.setAttribute('role', 'tab');
-        dot.setAttribute('aria-label', `Snapshot ${i + 1}`);
+        dot.setAttribute('aria-label', `${i + 1}`);
         dot.setAttribute('aria-selected', String(i === 0));
         dot.addEventListener('click', () => {
           stopStudioAuto();
@@ -964,132 +965,6 @@ document.addEventListener('DOMContentLoaded', () => {
       { once: true },
     );
   }
-
-  const featureShotCaption = (item, index, file) => {
-    const keys = (item.dataset.shotCaps || '')
-      .split(',')
-      .map((s) => s.trim())
-      .filter(Boolean);
-    const key = keys[index];
-    if (key && window.siteI18n?.translations) {
-      const lang = window.siteI18n.lang || 'it';
-      const dict = window.siteI18n.translations[lang] || window.siteI18n.translations.it || {};
-      if (dict[key]) return dict[key];
-    }
-    return file;
-  };
-
-  const buildFeaturePanel = (item) => {
-    const panel = item.querySelector('.feature-panel');
-    if (!panel || panel.dataset.ready === '1') return panel;
-    const shots = (item.dataset.shots || '')
-      .split(',')
-      .map((s) => s.trim())
-      .filter(Boolean);
-    const body = item.querySelector('.feature-text span')?.textContent?.trim() || '';
-    const isWatch = item.dataset.watch === '1';
-    const media = document.createElement('div');
-    media.className = isWatch ? 'feature-panel-media feature-watch-grid' : 'feature-panel-media';
-    shots.forEach((file, index) => {
-      const catEntry = Object.values(SHOT_CATALOG).find((e) => e.file === file);
-      const fallbacks = (catEntry && catEntry.legacy) ? catEntry.legacy.join(',') : '';
-      const caption = featureShotCaption(item, index, file);
-      if (isWatch) {
-        const fig = document.createElement('figure');
-        const img = document.createElement('img');
-        const shotUrl = SHOT_BASE + file;
-        img.dataset.shotBase = shotUrl;
-        img.src = localizeShotFile(shotUrl);
-        img.alt = caption;
-        img.loading = 'lazy';
-        img.dataset.fallbacks = fallbacks;
-        img.onerror = function onErr() {
-          window.strideShotFallback && window.strideShotFallback(this);
-        };
-        fig.appendChild(img);
-        const cap = document.createElement('p');
-        cap.className = 'feature-shot-cap';
-        if (item.dataset.shotCaps) {
-          const keys = item.dataset.shotCaps.split(',').map((s) => s.trim());
-          if (keys[index]) cap.setAttribute('data-i18n', keys[index]);
-        }
-        cap.textContent = caption;
-        fig.appendChild(cap);
-        media.appendChild(fig);
-      } else {
-        const isIpad = /\-ipad\./i.test(file) || (catEntry && catEntry.device === 'ipad');
-        const frame = document.createElement('div');
-        frame.className = isIpad ? 'feature-tablet' : 'feature-phone';
-        const img = document.createElement('img');
-        const shotUrl = SHOT_BASE + file;
-        img.dataset.shotBase = shotUrl;
-        img.src = localizeShotFile(shotUrl);
-        img.alt = caption;
-        img.loading = 'lazy';
-        img.dataset.fallbacks = fallbacks;
-        img.onerror = function onErr() {
-          window.strideShotFallback && window.strideShotFallback(this);
-          if (this.hidden) frame.classList.add('is-missing');
-        };
-        frame.appendChild(img);
-        const wrap = document.createElement('div');
-        wrap.appendChild(frame);
-        const cap = document.createElement('p');
-        cap.className = 'feature-shot-cap';
-        if (item.dataset.shotCaps) {
-          const keys = item.dataset.shotCaps.split(',').map((s) => s.trim());
-          if (keys[index]) cap.setAttribute('data-i18n', keys[index]);
-        }
-        cap.textContent = caption;
-        wrap.appendChild(cap);
-        media.appendChild(wrap);
-      }
-    });
-    const inner = document.createElement('div');
-    inner.className = 'feature-panel-inner';
-    const copy = document.createElement('p');
-    copy.className = 'feature-panel-copy';
-    copy.textContent = body;
-    inner.appendChild(copy);
-    inner.appendChild(media);
-    panel.appendChild(inner);
-    panel.dataset.ready = '1';
-    // Hover zoom for phones/tablets created after initLandingShotZoom.
-    panel.querySelectorAll('.feature-phone, .feature-tablet, .feature-watch-grid figure').forEach((el) => {
-      if (el.dataset.zoomBound === '1') return;
-      el.dataset.zoomBound = '1';
-      el.addEventListener('mouseenter', () => el.classList.add('is-shot-zoomed'));
-      el.addEventListener('mouseleave', () => el.classList.remove('is-shot-zoomed'));
-    });
-    return panel;
-  };
-
-  document.querySelectorAll('#featureList .feature-item').forEach((item) => {
-    const btn = item.querySelector('.feature-row');
-    const panel = item.querySelector('.feature-panel');
-    if (!btn || !panel) return;
-    btn.addEventListener('click', () => {
-      const willOpen = !item.classList.contains('is-open');
-      document.querySelectorAll('#featureList .feature-item.is-open').forEach((openItem) => {
-        if (openItem === item) return;
-        openItem.classList.remove('is-open');
-        openItem.querySelector('.feature-row')?.setAttribute('aria-expanded', 'false');
-        const p = openItem.querySelector('.feature-panel');
-        if (p) p.hidden = true;
-      });
-      if (willOpen) {
-        buildFeaturePanel(item);
-        item.classList.add('is-open');
-        btn.setAttribute('aria-expanded', 'true');
-        panel.hidden = false;
-        item.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-      } else {
-        item.classList.remove('is-open');
-        btn.setAttribute('aria-expanded', 'false');
-        panel.hidden = true;
-      }
-    });
-  });
 
   setShowcaseShot('01');
   initBillingToggle();

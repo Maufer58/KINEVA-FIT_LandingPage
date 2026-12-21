@@ -37,6 +37,63 @@
 .fitness-art--gym { background-position: right top; }
 .fitness-art--swim { background-position: left bottom; }
 .fitness-art--coach { background-position: right bottom; }
+.fitness-art--outdoor, .fitness-art--machine, .fitness-art--barbell,
+.fitness-art--coaching, .fitness-art--lunges, .fitness-art--bench {
+  background-image: url("../assets/marketing/new-scenes-2.webp");
+  background-size: 400% 400%;
+}
+.fitness-art--outdoor { background-position: 100% 100%; }
+.fitness-art--machine { background-position: 33.3333% 0; }
+.fitness-art--barbell { background-position: 66.6667% 0; }
+.fitness-art--coaching { background-position: 33.3333% 33.3333%; }
+.fitness-art--lunges { background-position: 0 0; }
+.fitness-art--bench { background-position: 100% 0; }
+.marketing-scene {
+  width: min(100%, 360px);
+  aspect-ratio: 1;
+  margin: 1rem auto;
+  border-radius: 22px;
+  background: url("../assets/marketing/new-scenes-1.webp") no-repeat 0 0 / 400% 400%;
+  box-shadow: 0 16px 34px rgba(13, 37, 58, 0.13);
+}
+.marketing-scene--history { background-position: 33.3333% 33.3333%; }
+.marketing-scene--home-workout { background-position: 66.6667% 33.3333%; }
+.marketing-scene--workbench { background-position: 0 66.6667%; }
+.marketing-scene--staff-work { background-position: 66.6667% 66.6667%; }
+.marketing-scene--planning { background-position: 100% 66.6667%; }
+.marketing-scene--delivery { background-position: 0 100%; }
+.marketing-scene--pilates { background-position: 66.6667% 100%; }
+.marketing-scene--ai { background-position: 100% 100%; }
+.marketing-scene--print, .marketing-scene--registers, .marketing-scene--registry,
+.marketing-scene--client, .marketing-scene--team, .marketing-scene--efficiency,
+.marketing-scene--community, .marketing-scene--pilates-addon {
+  background-image: url("../assets/marketing/new-scenes-2.webp");
+}
+.marketing-scene--print { background-position: 0 66.6667%; }
+.marketing-scene--registers { background-position: 33.3333% 66.6667%; }
+.marketing-scene--registry { background-position: 66.6667% 66.6667%; }
+.marketing-scene--client { background-position: 100% 66.6667%; }
+.marketing-scene--team { background-position: 66.6667% 33.3333%; }
+.marketing-scene--efficiency { background-position: 0 33.3333%; }
+.marketing-scene--community { background-position: 66.6667% 100%; }
+.marketing-scene--pilates-addon { background-position: 0 100%; }
+.marketing-scene--bio {
+  background-image: url("../assets/marketing/new-scenes-2.webp");
+  background-position: 100% 33.3333%;
+}
+.marketing-motion {
+  background-image: url("../assets/marketing/new-motion.webp");
+  background-size: 400% 400%;
+  background-position: 0 var(--motion-row);
+}
+.marketing-motion--home { --motion-row: 0%; }
+.marketing-motion--detail { --motion-row: 33.3333%; }
+.marketing-motion--analytics { --motion-row: 66.6667%; }
+.marketing-motion--watch { --motion-row: 100%; }
+.sheet-print > .marketing-scene { width: min(100%, 150px); margin: 1rem 0 0; }
+.studio-snap > .marketing-scene { width: min(100%, 280px); }
+.plans-addon-copy > .marketing-scene { width: min(100%, 160px); margin: 1rem 0 0; }
+.illustration-note { font-size: 0.85rem; color: var(--muted); }
 .mkt-motion { position: relative; }
 .mkt-motion-art {
   width: 100%;
@@ -116,7 +173,7 @@
   font-weight: 700;
   line-height: 1.25;
 }
-.theme-scene-grid { margin: 1.5rem 0 0; }
+.theme-scene-grid { margin: 1.5rem 0 0; grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .theme-scene-card figcaption { min-height: 3.4rem; }
 .studio-scene-banner {
   display: grid;
@@ -130,9 +187,9 @@
 }
 .studio-scene-banner .fitness-art {
   width: 100%;
-  background-image: url("../assets/marketing/landing-scenes-3.png");
+  background-image: url("../assets/marketing/new-scenes-1.webp");
   background-size: 400% 400%;
-  background-position: 66.6667% 66.6667%;
+  background-position: 100% 0;
 }
 .studio-scene-banner p { margin: 0; max-width: 38rem; font-weight: 700; line-height: 1.45; }
 .mkt-grid {
@@ -255,6 +312,10 @@
 }
 @media (prefers-reduced-motion: no-preference) {
   .mkt-motion-art { animation: mkt-art-float 5.5s ease-in-out infinite; }
+  .marketing-motion { animation: marketing-motion-frames 3.2s steps(1, end) infinite; }
+  .mkt-motion-art.marketing-motion {
+    animation: marketing-motion-frames 3.2s steps(1, end) infinite, mkt-art-float 5.5s ease-in-out infinite;
+  }
   .mkt-motion-spark { animation: mkt-spark 2.8s ease-in-out infinite; }
   .mkt-activity-card:nth-child(even) .fitness-art,
   .theme-scene-card:nth-child(even) .fitness-art { animation: mkt-art-float 6.5s ease-in-out infinite; }
@@ -268,6 +329,12 @@
   .mkt-activity-card:hover, .theme-scene-card:hover { transform: translateY(-4px); box-shadow: 0 16px 30px rgba(13, 37, 58, 0.14); }
 }
 @keyframes mkt-art-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+@keyframes marketing-motion-frames {
+  0%, 100% { background-position: 0 var(--motion-row); }
+  25% { background-position: 33.3333% var(--motion-row); }
+  50% { background-position: 66.6667% var(--motion-row); }
+  75% { background-position: 100% var(--motion-row); }
+}
 @keyframes mkt-spark { 0%, 100% { transform: scale(0.82); opacity: 0.72; } 50% { transform: scale(1.15); opacity: 1; } }
 @keyframes handoff-travel { 50% { left: 100%; } }
 @media (max-width: 800px) {
@@ -1479,12 +1546,7 @@ code {
   line-height: 1;
   text-shadow: 0 2px 6px rgba(255, 255, 255, 0.85);
 }
-/* Features — accordion under each row (no page jump) */
-.features-hint {
-  margin: 0 0 1rem;
-  color: var(--muted);
-  font-size: 0.95rem;
-}
+/* Features */
 .feature-list {
   display: flex;
   flex-direction: column;
@@ -1495,7 +1557,7 @@ code {
 }
 .feature-row {
   display: grid;
-  grid-template-columns: 2.45rem 52px minmax(0, 1fr) 1.25rem;
+  grid-template-columns: 2.45rem 52px minmax(0, 1fr);
   gap: 0.8rem;
   align-items: start;
   width: 100%;
@@ -1503,10 +1565,8 @@ code {
   padding: 1.25rem 0.25rem;
   border: 0;
   background: transparent;
-  cursor: pointer;
   font-family: var(--font-body);
   color: inherit;
-  transition: background 0.2s ease, padding-left 0.2s ease;
 }
 .feature-cartoon {
   position: relative;
@@ -1521,11 +1581,6 @@ code {
   background-size: 400% 400%;
   background-position: var(--cartoon-position);
   box-shadow: 0 6px 16px rgba(13, 37, 58, 0.13);
-}
-.feature-row:hover,
-.feature-item.is-open > .feature-row {
-  background: rgba(255, 90, 31, 0.12);
-  padding-left: 0.55rem;
 }
 .feature-num {
   font-family: var(--font-display);
@@ -1716,7 +1771,7 @@ code {
 }
 @media (max-width: 640px) {
   .feature-panel { padding-left: 0.25rem; }
-  .feature-row { grid-template-columns: 2rem 44px minmax(0, 1fr) 0.9rem; gap: 0.55rem; }
+  .feature-row { grid-template-columns: 2rem 44px minmax(0, 1fr); gap: 0.55rem; }
   .feature-cartoon { width: 44px; border-radius: 13px; }
   .feature-watch-grid {
     grid-template-columns: repeat(2, minmax(0, 88px));
@@ -3043,6 +3098,17 @@ body.shot-lightbox-open {
   margin: 0.15rem 0 0;
   color: rgba(230, 235, 241, 0.82);
   line-height: 1.45;
+}
+.studio-activity-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 1.5rem 0;
+}
+.studio-activity-links a {
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  padding: 0.5rem 0.9rem;
 }
 .sheet-print-slots {
   display: grid;
