@@ -451,10 +451,20 @@ document.addEventListener('DOMContentLoaded', () => {
       heading.parentElement.classList.add('section-cartoon-head');
       heading.parentElement.dataset.cartoon = String(index);
       setCartoon(heading.parentElement, index);
+      const cartoon = document.createElement('span');
+      cartoon.className = 'section-cartoon';
+      cartoon.setAttribute('aria-hidden', 'true');
+      heading.parentElement.appendChild(cartoon);
     });
     document.querySelectorAll('#featureList .feature-item[data-art]').forEach((item) => {
       const index = Number(item.dataset.art);
-      if (Number.isInteger(index) && index >= 22 && index < 40) setCartoon(item, index);
+      const row = item.querySelector('.feature-row');
+      if (!row || !Number.isInteger(index) || index < 22 || index >= 40) return;
+      setCartoon(item, index);
+      const cartoon = document.createElement('span');
+      cartoon.className = 'feature-cartoon';
+      cartoon.setAttribute('aria-hidden', 'true');
+      row.appendChild(cartoon);
     });
   }
 

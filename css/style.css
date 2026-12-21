@@ -1454,8 +1454,7 @@ code {
   min-height: clamp(5.5rem, 10vw, 8rem);
   padding-right: clamp(6.25rem, 14vw, 9.5rem);
 }
-.section-cartoon-head::after {
-  content: "";
+.section-cartoon {
   position: absolute;
   top: 0;
   right: 0;
@@ -1509,8 +1508,8 @@ code {
   color: inherit;
   transition: background 0.2s ease, padding-left 0.2s ease;
 }
-.feature-row::before {
-  content: "";
+.feature-cartoon {
+  position: relative;
   grid-column: 2;
   grid-row: 1;
   width: 52px;
@@ -1572,11 +1571,25 @@ code {
   transform: rotate(225deg);
 }
 @media (prefers-reduced-motion: no-preference) {
-  .section-cartoon-head::after { animation: cartoon-hero 3.2s ease-in-out infinite; }
+  .section-cartoon { animation: cartoon-hero 3.2s ease-in-out infinite; }
   .section-cartoon-head::before { animation: cartoon-spark 2.4s ease-in-out infinite; }
-  .feature-row::before { animation: cartoon-bob 3.6s ease-in-out infinite; }
-  .feature-item:nth-child(3n) .feature-row::before { animation-delay: -1.2s; }
-  .feature-item:nth-child(3n + 1) .feature-row::before { animation-delay: -2.1s; }
+  .feature-cartoon { animation: cartoon-bob 3.6s ease-in-out infinite; }
+  .feature-item:nth-child(3n) .feature-cartoon { animation-delay: -1.2s; }
+  .feature-item:nth-child(3n + 1) .feature-cartoon { animation-delay: -2.1s; }
+  .section-cartoon, .feature-cartoon, .fitness-art { transition: scale 0.22s ease, box-shadow 0.22s ease; }
+}
+@media (hover: hover) and (pointer: fine) {
+  .section-cartoon:hover, .feature-cartoon:hover, .fitness-art:hover {
+    scale: 1.65;
+    z-index: 20;
+    box-shadow: 0 16px 36px rgba(13, 37, 58, 0.28);
+  }
+  .feature-cartoon:hover { scale: 2; }
+  .fitness-art:hover { scale: 1.2; }
+  .feature-item:hover { position: relative; z-index: 20; }
+  .mkt-activity-card:hover, .theme-scene-card:hover { z-index: 20; }
+  .mkt-activity-card, .theme-scene-card { overflow: visible; }
+  .mkt-activity-card .fitness-art, .theme-scene-card .fitness-art { border-radius: 18px 18px 0 0; }
 }
 @keyframes cartoon-hero {
   0%, 100% { transform: translateY(0) rotate(-2deg) scale(1); }
@@ -1695,7 +1708,7 @@ code {
 @media (max-width: 640px) {
   .feature-panel { padding-left: 0.25rem; }
   .feature-row { grid-template-columns: 2rem 44px minmax(0, 1fr) 0.9rem; gap: 0.55rem; }
-  .feature-row::before { width: 44px; border-radius: 13px; }
+  .feature-cartoon { width: 44px; border-radius: 13px; }
   .feature-watch-grid {
     grid-template-columns: repeat(2, minmax(0, 88px));
   }
@@ -4758,8 +4771,8 @@ html:not([lang="en"]) .efficiency-shot-en { display: none; }
   .hero-trio__ipad.float-y,
   .promo-tablet, .promo-phone, .ai-orbit span,
   .fitness-art, .mkt-motion-spark, .handoff-motion-dot,
-  .section-cartoon-head::before, .section-cartoon-head::after,
-  .feature-row::before { animation: none !important; }
+  .section-cartoon-head::before, .section-cartoon,
+  .feature-cartoon { animation: none !important; }
   .mkt-activity-card, .theme-scene-card, .mkt-card, .search-card { transition: none; }
   .is-shot-zoomed { transform: none !important; }
   .reveal { opacity: 1; transform: none; transition: none; }
