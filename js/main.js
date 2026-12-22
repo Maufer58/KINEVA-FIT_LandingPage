@@ -472,6 +472,170 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  const featureList = document.getElementById('featureList');
+  const featureScreenshotCaptions = {
+    '01-home.png': ['Home con le schede pronte per allenarti', 'Home screen with workouts ready to start'],
+    '02-runner.png': ['Sessione guidata con esercizi e tempi', 'Guided session with exercises and timings'],
+    '03-calendar.png': ['Calendario delle sessioni pianificate', 'Calendar of planned workouts'],
+    '04-analytics-ipad.png': ['Analisi dei progressi su iPad', 'Progress analytics on iPad'],
+    '04-progress.png': ['Andamento dei progressi e degli obiettivi', 'Progress and goals overview'],
+    '05-history.png': ['Storico delle sessioni concluse', 'History of completed sessions'],
+    '06-editor.png': ['Editor per comporre la scheda', 'Workout plan editor'],
+    '07-settings.png': ['Impostazioni e preferenze personali', 'Settings and personal preferences'],
+    '08-watch-active.png': ['Apple Watch · allenamento in corso', 'Apple Watch · workout in progress'],
+    '08-watch-done.png': ['Apple Watch · riepilogo della sessione', 'Apple Watch · workout summary'],
+    '08-watch-list.png': ['Apple Watch · scegli una scheda', 'Apple Watch · choose a workout'],
+    '08-watch-start.png': ['Apple Watch · avvia la sessione', 'Apple Watch · start the session'],
+    '09-gps-map.png': ['Percorso GPS della sessione outdoor', 'GPS route for the outdoor session'],
+    '10-trainer.png': ['Area trainer · clienti e schede', 'Trainer workspace · clients and programs'],
+    '11-studio-ipad.png': ['Panoramica dello studio su iPad', 'Studio overview on iPad'],
+    '12-prep-checklist.png': ['Checklist per preparare l’allenamento', 'Checklist to get ready for training'],
+    '13-ai-import.png': ['Acquisizione della scheda da una foto', 'Capture a workout plan from a photo'],
+    '14-summary-reminder.png': ['Riepilogo dell’allenamento con promemoria', 'Workout summary with a reminder'],
+    '15-history-detail.png': ['Dettaglio di una sessione nello storico', 'Workout details in the history'],
+    '16-gps-charts.png': ['Grafici di passo e prestazioni GPS', 'GPS pace and performance charts'],
+    '17-exercise-editor.png': ['Dettaglio esercizio e tecnica di allenamento', 'Exercise details and training technique'],
+    '18-exercise-gif.png': ['Dimostrazione del movimento con animazione', 'Animated exercise demonstration'],
+    '19-muscle-map.png': ['Mappa dei gruppi muscolari coinvolti', 'Map of the muscles involved'],
+    '20-ai-result.png': ['Scheda estratta dall’AI, da verificare', 'AI-extracted workout plan to review'],
+    '21-mobility.png': ['Esercizi e progressioni di mobilità', 'Mobility exercises and progressions'],
+    '21-pilates.png': ['Pilates · impostazione dell’esercizio', 'Pilates · exercise setup'],
+    '21-pilates2.png': ['Pilates · esecuzione dell’esercizio', 'Pilates · exercise in progress'],
+    '22-swim-setup.png': ['Impostazione della sessione di nuoto', 'Swim session setup'],
+    '23-swim-session.png': ['Sessione in vasca · serie e distanza', 'Pool session · sets and distance'],
+    '28-scheda-a4.png': ['Scheda illustrata pronta per la stampa A4', 'Illustrated workout sheet ready for A4 printing'],
+    '28-scheda-contatti.png': ['Dati e contatti dello studio', 'Studio details and contact information'],
+    '28-scheda-menu.png': ['Azioni e stampa della scheda', 'Workout sheet actions and printing'],
+  };
+  const screenshotCaption = (file, item, index) => {
+    const languageIndex = window.siteI18n?.lang === 'it' ? 0 : 1;
+    return featureScreenshotCaptions[file]?.[languageIndex]
+      || `${item.querySelector('.feature-text strong')?.textContent || 'KINEVA FIT'} · ${index + 1}`;
+  };
+  featureList?.querySelectorAll('.feature-item').forEach((item, index) => {
+    const row = item.querySelector('.feature-row');
+    if (!row) return;
+
+    const panel = document.createElement('div');
+    panel.className = 'feature-panel';
+    panel.id = `feature-panel-${item.dataset.art || index + 1}`;
+    panel.hidden = true;
+    row.insertAdjacentElement('afterend', panel);
+    row.setAttribute('role', 'button');
+    row.setAttribute('tabindex', '0');
+    row.setAttribute('aria-expanded', 'false');
+    row.setAttribute('aria-controls', panel.id);
+
+    const chevron = document.createElement('span');
+    chevron.className = 'feature-chevron';
+    chevron.setAttribute('aria-hidden', 'true');
+    row.appendChild(chevron);
+
+    const buildPanel = () => {
+      if (panel.dataset.ready === '1') return;
+      const shots = (item.dataset.shots || '').split(',').map((file) => file.trim()).filter(Boolean);
+      const watchSequence = item.dataset.watch === '1';
+      const media = document.createElement('div');
+      media.className = watchSequence ? 'feature-panel-media feature-watch-grid' : 'feature-panel-media';
+
+      shots.forEach((file, shotIndex) => {
+        const figure = document.createElement('figure');
+        let frame = figure;
+        if (!watchSequence) {
+          frame = document.createElement('div');
+          frame.className = /ipad|scheda-a4/i.test(file) ? 'feature-tablet' : 'feature-phone';
+        }
+        const image = document.createElement('img');
+        image.dataset.shotBase = SHOT_BASE + file;
+        image.dataset.fallbacks = file;
+        image.src = localizeShotFile(image.dataset.shotBase);
+        image.alt = screenshotCaption(file, item, shotIndex);
+        image.loading = 'lazy';
+        image.decoding = 'async';
+        if (watchSequence) {
+          image.width = 374;
+          image.height = 446;
+        }
+        image.onerror = function onError() {
+          window.strideShotFallback?.(this);
+        };
+        frame.appendChild(image);
+        if (!watchSequence) figure.appendChild(frame);
+
+        const caption = document.createElement('figcaption');
+        caption.className = 'feature-shot-cap';
+        caption.dataset.screenshotFile = file;
+        caption.dataset.screenshotIndex = String(shotIndex);
+        caption.textContent = image.alt;
+        figure.appendChild(caption);
+        media.appendChild(figure);
+      });
+
+      const inner = document.createElement('div');
+      inner.className = 'feature-panel-inner';
+      const copyText = item.querySelector('.feature-text span')?.textContent?.trim();
+      if (copyText) {
+        const copy = document.createElement('p');
+        copy.className = 'feature-panel-copy';
+        copy.textContent = copyText;
+        inner.appendChild(copy);
+      }
+      inner.appendChild(media);
+      panel.appendChild(inner);
+      panel.dataset.ready = '1';
+    };
+
+    const closeOthers = () => {
+      featureList.querySelectorAll('.feature-item.is-open').forEach((openItem) => {
+        if (openItem === item) return;
+        openItem.classList.remove('is-open');
+        openItem.querySelector('.feature-row')?.setAttribute('aria-expanded', 'false');
+        const openPanel = openItem.querySelector('.feature-panel');
+        if (openPanel) openPanel.hidden = true;
+      });
+    };
+
+    const toggle = () => {
+      const willOpen = !item.classList.contains('is-open');
+      closeOthers();
+      if (willOpen) {
+        buildPanel();
+        item.classList.add('is-open');
+        row.setAttribute('aria-expanded', 'true');
+        panel.hidden = false;
+      } else {
+        item.classList.remove('is-open');
+        row.setAttribute('aria-expanded', 'false');
+        panel.hidden = true;
+      }
+    };
+
+    row.addEventListener('click', toggle);
+    row.addEventListener('keydown', (event) => {
+      if (event.key !== 'Enter' && event.key !== ' ') return;
+      event.preventDefault();
+      toggle();
+    });
+  });
+
+  document.addEventListener('site-language-change', () => {
+    featureList?.querySelectorAll('.feature-shot-cap[data-screenshot-file]').forEach((caption) => {
+      const item = caption.closest('.feature-item');
+      const index = Number(caption.dataset.screenshotIndex || 0);
+      const description = screenshotCaption(caption.dataset.screenshotFile, item, index);
+      caption.textContent = description;
+      const image = caption.parentElement.querySelector('img');
+      if (image) {
+        image.alt = description;
+        image.dataset.tried = '';
+        image.hidden = false;
+        image.src = localizeShotFile(
+          image.dataset.shotBase || `${SHOT_BASE}${caption.dataset.screenshotFile}`,
+        );
+      }
+    });
+  });
+
   document.querySelectorAll('[data-preview-carousel]').forEach((carousel) => {
     const slides = Array.from(carousel.querySelectorAll('.mkt-slide'));
     const controls = carousel.querySelector('.mkt-carousel-controls');
@@ -540,6 +704,18 @@ document.addEventListener('DOMContentLoaded', () => {
       inView = true;
       update();
     }
+  });
+
+  document.querySelectorAll('[data-feature-accordion-list]').forEach((list) => {
+    const items = Array.from(list.querySelectorAll('[data-feature-accordion]'));
+    items.forEach((item) => {
+      item.addEventListener('toggle', () => {
+        if (!item.open) return;
+        items.forEach((other) => {
+          if (other !== item) other.open = false;
+        });
+      });
+    });
   });
 
   const handoffMotion = document.querySelector('.handoff-motion');
@@ -1066,6 +1242,9 @@ function initLandingShotZoom() {
     '.feature-phone',
     '.feature-tablet',
     '.feature-watch-grid figure',
+    '.mkt-feature-shots figure',
+    '.mkt-watch-sequence figure',
+    '.mkt-slide-visual .mkt-device-frame',
     '.studio-snap-frame',
     '.analytics-shot',
     '.plans-addon-shot',
@@ -1090,10 +1269,14 @@ function initLandingShotZoom() {
     hero.addEventListener('mouseleave', () => frame.classList.remove('is-shot-zoomed'));
   });
 
-  // Feature accordion builds phones lazily — bind on open / mouseover.
-  document.getElementById('featureList')?.addEventListener('mouseover', (ev) => {
-    const target = ev.target.closest('.feature-phone, .feature-watch-grid figure');
-    if (target) bindZoom(target);
+  const featureList = document.getElementById('featureList');
+  featureList?.addEventListener('pointerover', (event) => {
+    const target = event.target.closest('.feature-phone, .feature-tablet, .feature-watch-grid figure');
+    if (target) target.classList.add('is-shot-zoomed');
+  });
+  featureList?.addEventListener('pointerout', (event) => {
+    const target = event.target.closest('.feature-phone, .feature-tablet, .feature-watch-grid figure');
+    if (target && !target.contains(event.relatedTarget)) target.classList.remove('is-shot-zoomed');
   });
 }
 

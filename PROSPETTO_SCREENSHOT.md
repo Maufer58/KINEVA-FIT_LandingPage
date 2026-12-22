@@ -94,6 +94,8 @@ Proporzioni: iPhone il più alto, iPad il più largo, Watch il più piccolo.
 | 3 · Sessione | `08-watch-active.png` | Serie / reps / recupero in corso |
 | 4 · Fine | `08-watch-done.png` | Fine sessione + sync verso iPhone |
 
+Per la versione inglese della landing usa le controparti `08-watch-list-en.png`, `08-watch-start-en.png`, `08-watch-active-en.png` e `08-watch-done-en.png`.
+
 **Formato:** PNG **quadrato** (es. 390×390 o 450×450).  
 **Fallback:** `08-watch.png` oppure `watch.png`.
 

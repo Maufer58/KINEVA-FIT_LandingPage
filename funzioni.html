@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="canonical" href="https://kineva-fit.synapse-digital-adv-app.com/funzioni.html">
-  <link rel="stylesheet" href="css/style.css?v=20261221d">
+  <link rel="stylesheet" href="css/style.css?v=20261222h">
   <script>
     (function () {
       function go() {
@@ -157,7 +157,69 @@
           </ul>
           <p class="hero-types-strip" data-i18n="hero.typesStrip">Serie · Timer · Crono · Piramide · Drop · Rest-pause · Super set · Circuiti · T21 · GPS · Nuoto</p>
         </div>
-        <div class="hero-visual"><div class="marketing-scene marketing-motion marketing-motion--detail" aria-hidden="true"></div></div>
+        <div class="hero-visual hero-visual--devices">
+          <div class="marketing-scene marketing-motion marketing-motion--detail hero-visual-art" aria-hidden="true"></div>
+          <p id="hero-devices-caption" class="hero-device-caption" data-i18n="hero.devices.caption">Schermate reali su iPhone, Apple Watch e iPad</p>
+          <div class="hero-trio" role="group" aria-labelledby="hero-devices-caption">
+            <div class="hero-trio__watch float-y float-y-delay-a">
+              <div class="watch-bezel watch-bezel-hero">
+                <img class="hero-watch-shot"
+                     src="assets/screenshots/08-watch-hero.png?v=20261222f"
+                     alt="Apple Watch — KINEVA FIT al polso"
+                     data-i18n-alt="hero.devices.watchAlt"
+                     width="374"
+                     height="446"
+                     data-shot-fixed
+                     data-fallbacks="08-watch-list.png,08-watch.png,watch.png"
+                     onerror="window.strideWatchShotFallback && window.strideWatchShotFallback(this)">
+              </div>
+              <span class="hero-device-label">Apple Watch</span>
+            </div>
+            <div class="hero-trio__phone float-y">
+              <div class="device-bezel hero-phone-bezel">
+                <img class="hero-phone-shot lang-it"
+                     src="assets/screenshots/26-efficiency-iphone-it.png?v=20261222f"
+                     alt="KINEVA FIT su iPhone — efficienza dell’allenamento"
+                     data-i18n-alt="hero.devices.iphoneAlt"
+                     width="1170"
+                     height="2700"
+                     data-shot-fixed>
+                <img class="hero-phone-shot lang-en"
+                     src="assets/screenshots/26-efficiency-iphone-en.png?v=20261222f"
+                     alt="KINEVA FIT on iPhone — workout efficiency"
+                     data-i18n-alt="hero.devices.iphoneAlt"
+                     width="1170"
+                     height="2700"
+                     data-shot-fixed>
+              </div>
+              <span class="hero-device-label">iPhone</span>
+            </div>
+            <div class="hero-trio__ipad float-y float-y-delay-b">
+              <div class="hero-ipad-frame">
+                <div class="hero-ipad-chrome">
+                  <span class="hero-ipad-cam" aria-hidden="true"></span>
+                  <div class="hero-ipad-screen">
+                    <img class="hero-ipad-shot lang-it"
+                         src="assets/screenshots/26-efficiency-ipad-it.png?v=20261222f"
+                         alt="KINEVA FIT su iPad — efficienza dell’allenamento"
+                         data-i18n-alt="hero.devices.ipadAlt"
+                         width="900"
+                         height="720"
+                         data-shot-fixed>
+                    <img class="hero-ipad-shot lang-en"
+                         src="assets/screenshots/26-efficiency-ipad-en.png?v=20261222f"
+                         alt="KINEVA FIT on iPad — workout efficiency"
+                         data-i18n-alt="hero.devices.ipadAlt"
+                         width="900"
+                         height="720"
+                         data-shot-fixed>
+                  </div>
+                </div>
+              </div>
+              <span class="hero-device-label">iPad</span>
+            </div>
+          </div>
+        </div>
       </div>
       <p class="hero-platforms" data-i18n="platforms.strip">Android · iPhone · iPad · Apple Watch</p>
     </section>
@@ -340,8 +402,9 @@
           <h2 data-i18n="features.title">Cosa puoi fare</h2>
           <p data-i18n="features.subtitle">Dalla scheda al polso: le funzioni che fanno la differenza.</p>
         </div>
+        <p class="features-hint reveal" data-i18n="features.hint">Apri una voce per vedere i relativi screenshot.</p>
         <div class="feature-list" id="featureList">
-          <article class="feature-item reveal" data-art="22">
+          <article class="feature-item reveal" data-art="22" data-shots="01-home.png,06-editor.png">
             <div class="feature-row">
               <span class="feature-num">01</span>
               <span class="feature-text">
@@ -350,7 +413,7 @@
               </span>
             </div>
           </article>
-          <article class="feature-item reveal" data-art="23">
+          <article class="feature-item reveal" data-art="23" data-shots="06-editor.png,17-exercise-editor.png">
             <div class="feature-row">
               <span class="feature-num">06</span>
               <span class="feature-text">
@@ -359,7 +422,7 @@
               </span>
             </div>
           </article>
-          <article class="feature-item reveal" data-art="24">
+          <article class="feature-item reveal" data-art="24" data-shots="02-runner.png,14-summary-reminder.png">
             <div class="feature-row">
               <span class="feature-num">02</span>
               <span class="feature-text">
@@ -368,7 +431,7 @@
               </span>
             </div>
           </article>
-          <article class="feature-item reveal" data-art="25">
+          <article class="feature-item reveal" data-art="25" data-shots="12-prep-checklist.png,14-summary-reminder.png">
             <div class="feature-row">
               <span class="feature-num">12</span>
               <span class="feature-text">
@@ -377,7 +440,7 @@
               </span>
             </div>
           </article>
-          <article class="feature-item reveal" data-art="26">
+          <article class="feature-item reveal" data-art="26" data-shots="14-summary-reminder.png">
             <div class="feature-row">
               <span class="feature-num">14</span>
               <span class="feature-text">
@@ -386,7 +449,7 @@
               </span>
             </div>
           </article>
-          <article class="feature-item reveal" data-art="27">
+          <article class="feature-item reveal" data-art="27" data-shots="04-progress.png,04-analytics-ipad.png">
             <div class="feature-row">
               <span class="feature-num">04</span>
               <span class="feature-text">
@@ -395,7 +458,7 @@
               </span>
             </div>
           </article>
-          <article class="feature-item reveal" data-art="28">
+          <article class="feature-item reveal" data-art="28" data-shots="19-muscle-map.png,18-exercise-gif.png">
             <div class="feature-row">
               <span class="feature-num">07</span>
               <span class="feature-text">
@@ -404,7 +467,7 @@
               </span>
             </div>
           </article>
-          <article class="feature-item reveal" data-art="29">
+          <article class="feature-item reveal" data-art="29" data-shots="09-gps-map.png,16-gps-charts.png">
             <div class="feature-row">
               <span class="feature-num">09</span>
               <span class="feature-text">
@@ -413,7 +476,7 @@
               </span>
             </div>
           </article>
-          <article class="feature-item reveal" data-art="30">
+          <article class="feature-item reveal" data-art="30" data-shots="08-watch-list.png,08-watch-start.png,08-watch-active.png,08-watch-done.png" data-watch="1">
             <div class="feature-row">
               <span class="feature-num">08</span>
               <span class="feature-text">
@@ -422,7 +485,7 @@
               </span>
             </div>
           </article>
-          <article class="feature-item reveal" data-art="31">
+          <article class="feature-item reveal" data-art="31" data-shots="10-trainer.png,11-studio-ipad.png">
             <div class="feature-row">
               <span class="feature-num">10</span>
               <span class="feature-text">
@@ -431,7 +494,7 @@
               </span>
             </div>
           </article>
-          <article class="feature-item reveal" data-art="32">
+          <article class="feature-item reveal" data-art="32" data-shots="28-scheda-menu.png,28-scheda-a4.png">
             <div class="feature-row">
               <span class="feature-num">28</span>
               <span class="feature-text">
@@ -440,7 +503,7 @@
               </span>
             </div>
           </article>
-          <article class="feature-item reveal" data-art="33">
+          <article class="feature-item reveal" data-art="33" data-shots="07-settings.png,28-scheda-contatti.png">
             <div class="feature-row">
               <span class="feature-num">26</span>
               <span class="feature-text">
@@ -449,7 +512,7 @@
               </span>
             </div>
           </article>
-          <article class="feature-item reveal" data-art="34">
+          <article class="feature-item reveal" data-art="34" data-shots="03-calendar.png">
             <div class="feature-row">
               <span class="feature-num">03</span>
               <span class="feature-text">
@@ -458,7 +521,7 @@
               </span>
             </div>
           </article>
-          <article class="feature-item reveal" data-art="35">
+          <article class="feature-item reveal" data-art="35" data-shots="05-history.png,15-history-detail.png">
             <div class="feature-row">
               <span class="feature-num">05</span>
               <span class="feature-text">
@@ -467,7 +530,7 @@
               </span>
             </div>
           </article>
-          <article class="feature-item reveal" data-art="36">
+          <article class="feature-item reveal" data-art="36" data-shots="13-ai-import.png,20-ai-result.png">
             <div class="feature-row">
               <span class="feature-num">13</span>
               <span class="feature-text">
@@ -476,7 +539,7 @@
               </span>
             </div>
           </article>
-          <article class="feature-item reveal" data-art="37">
+          <article class="feature-item reveal" data-art="37" data-shots="22-swim-setup.png,23-swim-session.png">
             <div class="feature-row">
               <span class="feature-num">11</span>
               <span class="feature-text">
@@ -485,7 +548,7 @@
               </span>
             </div>
           </article>
-          <article class="feature-item reveal" data-art="38">
+          <article class="feature-item reveal" data-art="38" data-shots="21-mobility.png">
             <div class="feature-row">
               <span class="feature-num">24</span>
               <span class="feature-text">
@@ -494,7 +557,7 @@
               </span>
             </div>
           </article>
-          <article class="feature-item reveal" data-art="39">
+          <article class="feature-item reveal" data-art="39" data-shots="21-pilates.png,21-pilates2.png">
             <div class="feature-row">
               <span class="feature-num">25</span>
               <span class="feature-text">
@@ -1957,7 +2020,7 @@
     </div>
   </footer>
 
-  <script src="js/i18n.js?v=20261221d"></script>
-  <script src="js/main.js?v=20261221d"></script>
+  <script src="js/i18n.js?v=20261222h"></script>
+  <script src="js/main.js?v=20261222h"></script>
 </body>
 </html>
