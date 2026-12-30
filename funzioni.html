@@ -10,8 +10,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="canonical" href="https://kineva-fit.synapse-digital-adv-app.com/funzioni.html">
-  <link rel="stylesheet" href="css/style.css?v=20261222h">
+  <link rel="stylesheet" href="css/style.css?v=20261230b">
   <script>
+    (function () {
+      var q = new URLSearchParams(window.location.search);
+      if (q.get('studioPlan') !== '1' && q.get('STUDIO_PLAN_OFFERED') !== 'true') {
+        document.documentElement.classList.add('studio-plan-hidden');
+      }
+    })();
     (function () {
       function go() {
         if ((location.hash || '') === '#abstract') location.replace('index.html#abstract');

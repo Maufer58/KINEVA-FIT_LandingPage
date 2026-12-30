@@ -66,9 +66,11 @@
 
   window.applyStudioPlanGating = function applyStudioPlanGating() {
     if (window.KINEVA_SITE_CONFIG.studioPlanOffered) {
+      document.documentElement.classList.remove('studio-plan-hidden');
       document.body.classList.remove('studio-plan-hidden');
       return;
     }
+    document.documentElement.classList.add('studio-plan-hidden');
     document.body.classList.add('studio-plan-hidden');
 
     ['trainer-studio', 'staff-trainers'].forEach((id) => markStudioOnly(document.getElementById(id)));
@@ -102,4 +104,14 @@
       if (visible.length === 0) markStudioOnly(drop);
     });
   };
+
+  function runStudioPlanGating() {
+    window.applyStudioPlanGating();
+  }
+
+  if (document.body) {
+    runStudioPlanGating();
+  } else {
+    document.addEventListener('DOMContentLoaded', runStudioPlanGating, { once: true });
+  }
 })();

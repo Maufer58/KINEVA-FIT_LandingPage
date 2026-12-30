@@ -5150,6 +5150,9 @@ html:not([lang="en"]) .efficiency-shot-en { display: none; }
 }
 
 /* Studio & Gym hidden until STUDIO_PLAN_OFFERED (see js/site_plan.js). */
-body.studio-plan-hidden .studio-only {
+html.studio-plan-hidden .studio-only,
+html.studio-plan-hidden [data-studio-only],
+body.studio-plan-hidden .studio-only,
+body.studio-plan-hidden [data-studio-only] {
   display: none !important;
 }

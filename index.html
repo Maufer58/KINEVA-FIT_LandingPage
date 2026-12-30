@@ -3,14 +3,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta id="meta-description" name="description" content="KINEVA FIT: schede, GPS e Apple Watch. Per chi si allena da solo, per il personal trainer e per lo studio.">
-  <title>KINEVA FIT — Allenamento, trainer e studio</title>
+  <meta id="meta-description" name="description" content="KINEVA FIT: schede, GPS e Apple Watch. Per chi si allena da solo e per il personal trainer.">
+  <title>KINEVA FIT — Allenamento e trainer</title>
+  <script>
+    (function () {
+      var q = new URLSearchParams(window.location.search);
+      if (q.get('studioPlan') !== '1' && q.get('STUDIO_PLAN_OFFERED') !== 'true') {
+        document.documentElement.classList.add('studio-plan-hidden');
+      }
+    })();
+  </script>
   <link rel="canonical" href="https://kineva-fit.synapse-digital-adv-app.com/">
   <link rel="icon" href="assets/icon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261222h">
+  <link rel="stylesheet" href="css/style.css?v=20261230b">
   <script>
     (function () {
       var keep = { top: 1, abstract: 1, cosa: 1, come: 1, scarica: 1 };
@@ -58,7 +66,7 @@
         <div class="mkt-hero-copy">
         <p class="mkt-kicker" data-i18n="mkt.kicker">App di fitness</p>
         <h1 data-i18n="mkt.title">Allenati. O fai allenare.</h1>
-        <p class="mkt-lead" data-i18n="mkt.lead">Schede, GPS e Apple Watch. Per chi si allena da solo, per il personal trainer e per lo studio.</p>
+        <p class="mkt-lead" data-i18n="mkt.lead">Schede, GPS e Apple Watch. Per chi si allena da solo e per il personal trainer.</p>
         <div class="mkt-cta">
           <a class="btn btn-primary" href="https://apps.apple.com/it/app/kineva-fit/id6824980745" target="_blank" rel="noopener" data-i18n="download.apple">Scarica su App Store</a>
           <a class="btn btn-ghost mkt-ghost" href="funzioni.html" data-i18n="mkt.cta.detail">Vedi tutte le funzioni</a>
@@ -78,12 +86,12 @@
         <div class="section-head">
           <p class="abstract-kicker" data-i18n="abstract.kicker">In breve</p>
           <h2 id="abstract-title" data-i18n="abstract.title">A chi è rivolta, con quali profili, su quali dispositivi</h2>
-          <p data-i18n="abstract.lead">KINEVA FIT è l’app di allenamento per chi si allena, per il personal trainer e per lo studio.</p>
+          <p data-i18n="abstract.lead">KINEVA FIT è l’app di allenamento per chi si allena e per il personal trainer.</p>
         </div>
         <div class="abstract-grid">
           <article class="abstract-card">
             <h3 data-i18n="abstract.who.title">A chi è rivolta</h3>
-            <p data-i18n="abstract.who.body">A chi si allena da solo in palestra, a casa o all’aperto. Al personal trainer che scrive le schede e le assegna. Allo studio che coordina più trainer e più clienti.</p>
+            <p data-i18n="abstract.who.body">A chi si allena da solo in palestra, a casa o all’aperto. Al personal trainer che scrive le schede e le assegna.</p>
             <ul>
               <li data-i18n="abstract.who.1">Atleti e chi si allena in autonomia</li>
               <li data-i18n="abstract.who.2">Personal trainer</li>
@@ -92,7 +100,7 @@
           </article>
           <article class="abstract-card">
             <h3 data-i18n="abstract.profiles.title">Profili</h3>
-            <p data-i18n="abstract.profiles.body">Si parte dal Free. Athlete Pro è per allenarsi senza limiti di schede. Piano Pro è il piano del trainer. Studio &amp; Gym è per lo studio.</p>
+            <p data-i18n="abstract.profiles.body">Si parte dal Free. Athlete Pro è per allenarsi senza limiti di schede. Piano Pro è il piano del trainer.</p>
             <ul>
               <li data-i18n="abstract.profiles.1">Free — prova l’app</li>
               <li data-i18n="abstract.profiles.2">Athlete Pro — allenamento completo</li>
@@ -305,7 +313,7 @@
         <ol class="mkt-steps">
           <li>
             <strong data-i18n="mkt.how.1.title">Scegli il piano</strong>
-            <span data-i18n="mkt.how.1.body">Free, Athlete Pro, Piano Pro o Studio &amp; Gym. La prova, se c’è, la gestisce lo Store.</span>
+            <span data-i18n="mkt.how.1.body">Free, Athlete Pro o Piano Pro. La prova, se c’è, la gestisce lo Store.</span>
           </li>
           <li>
             <strong data-i18n="mkt.how.2.title">Allenati, o assegna</strong>
@@ -357,8 +365,8 @@
     </div>
   </footer>
 
-  <script src="js/site_plan.js?v=20261230a"></script>
-  <script src="js/i18n.js?v=20261230a"></script>
-  <script src="js/main.js?v=20261230a"></script>
+  <script src="js/site_plan.js?v=20261230b"></script>
+  <script src="js/i18n.js?v=20261230b"></script>
+  <script src="js/main.js?v=20261230b"></script>
 </body>
 </html>
