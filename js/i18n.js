@@ -578,7 +578,7 @@ const translations = {
     'studio.portal.errExpired': 'Questo codice è scaduto. Aprine uno nuovo in Impostazioni → Trainer Pro.',
     'studio.portal.errOff': 'Download non disponibile in questo momento.',
     'studio.portal.errFile': 'Il file non è pronto. Riprova più tardi.',
-    'studio.portal.disclaimer': 'KINEVA FIT Studio è lo stesso strumento dell’app: un diario di allenamento, non un strumento di allenamento. Non fa indicazioni specialistiche. Schede e carichi li scrive chi usa il programma. Con una nota fisica, in fase di attesa, dopo una lunga pausa dall'allenamento o sotto i 18 anni, rivolgiti a un professionista abilitato prima di iniziare.',
+    'studio.portal.disclaimer': 'KINEVA FIT Studio è lo stesso strumento dell’app: un diario di allenamento, non un strumento di allenamento. Non fa indicazioni specialistiche. Schede e carichi li scrive chi usa il programma. Con una nota fisica, in fase di attesa, dopo una lunga pausa dall’allenamento o sotto i 18 anni, rivolgiti a un professionista abilitato prima di iniziare.',
     'studio.portal.images': 'Le GIF animate restano nell’app. Il programma non le contiene: per ogni esercizio mostra al massimo tre fotogrammi fissi (inizio, metà, fine), con licenza Gym Visual. È vietato estrarli, copiarli, cederli o ridistribuirli, e usarli in modo non conforme a quella licenza. Non sono un catalogo a parte.',
     'studio.brollCaption': 'Clienti e strumenti Trainer Pro — anteprima in-app',
     'studio.g1.title': 'Gestione massiva schede',
