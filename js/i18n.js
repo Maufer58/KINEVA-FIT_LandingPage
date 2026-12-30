@@ -36,6 +36,76 @@ const translations = {
     'abstract.profiles.2': 'Athlete Pro — allenamento completo',
     'abstract.profiles.3': 'Piano Pro — Trainer Pro, fino a 100 clienti',
     'abstract.profiles.4': 'Studio & Gym — clienti illimitati e staff',
+    'abstract.lead.noStudio':
+      'KINEVA FIT è l’app di allenamento per chi si allena e per il personal trainer.',
+    'abstract.who.body.noStudio':
+      'A chi si allena da solo in palestra, a casa o all’aperto. Al personal trainer che scrive le schede e le assegna.',
+    'abstract.profiles.body.noStudio':
+      'Si parte dal Free. Athlete Pro è per allenarsi senza limiti di schede. Piano Pro è il piano del trainer.',
+    'mkt.seo.title.noStudio': 'KINEVA FIT — Allenamento e trainer',
+    'mkt.seo.description.noStudio':
+      'KINEVA FIT: schede, GPS e Apple Watch. Per chi si allena da solo e per il personal trainer.',
+    'mkt.lead.noStudio':
+      'Schede, GPS e Apple Watch. Per chi si allena da solo e per il personal trainer.',
+    'mkt.who.body.noStudio': 'A chi si allena da solo. Al personal trainer.',
+    'mkt.profiles.body.noStudio':
+      'Free per provare. Athlete Pro per allenarsi. Piano Pro per il trainer, fino a 100 clienti.',
+    'mkt.how.1.body.noStudio':
+      'Free, Athlete Pro o Piano Pro. La prova, se c’è, la gestisce lo Store.',
+    'mkt.how.2.body.noStudio':
+      'Chi si allena segue la propria scheda. Il trainer la prepara e la manda.',
+    'seo.title.noStudio': 'KINEVA FIT — Schede, GPS e Apple Watch',
+    'seo.description.noStudio':
+      'App di fitness per palestra, corsa, workout e forza. Il personal trainer invia le schede ai clienti. Pilates e mobilità. Schede, GPS e Apple Watch.',
+    'hero.eyebrow.noStudio': 'Per chi si allena da solo. Anche per il personal trainer.',
+    'hero.lead.noStudio':
+      'KINEVA FIT è l’app di fitness per palestra, corsa, Pilates e mobilità. Il personal trainer crea le schede e le invia ai clienti. Schede, GPS e Apple Watch.',
+    'search.title.noStudio': 'Palestra, Pilates, mobilità e personal trainer',
+    'search.lead.noStudio':
+      'Chi cerca un’app di fitness, di Pilates, di mobilità o per il personal trainer trova lo stesso prodotto.',
+    'search.trainer.title.noStudio': 'App per personal trainer',
+    'search.trainer.body.noStudio':
+      'Crei le schede, le assegni e le invii ai clienti. Piano Pro: fino a 100 clienti. Chi le riceve le importa sul proprio iPhone.',
+    'search.pilates.body.noStudio':
+      '49 esercizi Pilates, mat e macchina. Acquisto una tantum per Athlete Pro e Piano Pro.',
+    'plans.offeringNote.noStudio':
+      'Nell’app (versione corrente) puoi abbonarti a Free, Athlete Pro e Piano Pro.',
+    'plans.addon.pilates.body.noStudio':
+      '49 esercizi mat + macchina con note e silhouette. Acquisto una tantum da Athlete Pro e Piano Pro.',
+    'nav.group.trainer.noStudio': 'Trainer Pro',
+    'ipad.cta.noStudio': 'Vedi i piani Trainer',
+    'analytics.cta.noStudio': 'Vedi piani con analytics',
+    'mobility.body.noStudio':
+      '49 esercizi Pilates, mat e macchina: acquistabile una tantum da Athlete Pro e Piano Pro. I protocolli di mobilità partono dal Piano Pro.',
+    'features.trainer.title.noStudio': 'Trainer Pro',
+    'ipad.caption.noStudio': 'iPad · Trainer Pro',
+    'ipad.line.noStudio': 'Lo schermo più grande, per te o per i tuoi clienti.',
+    'ipad.recommend.kicker.noStudio': 'Piano Pro, su iPhone e su iPad',
+    'ipad.recommend.seat.noStudio':
+      'L’iPad conta come un dispositivo della licenza (Piano Pro: 2 posti, Apple Watch escluso).',
+    'ipad.body.noStudio':
+      'Su iPad gestisci profili, schede e consegna: File, Email o WhatsApp, PDF illustrato (GIF + QR) — con Piano Pro.',
+    'handoff.s1.plan.noStudio': 'Piano Pro, a pagamento',
+    'handoff.s1.body.noStudio':
+      'Scrive la scheda in app, poi usa Esporta / Invia Schede. Esce un file JSON con gli esercizi, non il backup dell’app.',
+    'analytics.caption.noStudio': 'Athlete Pro · Piano Pro',
+    'hist.c3.body.noStudio':
+      'Piano Pro: gli ultimi 28 giorni su ogni cliente, con riepilogo in testata.',
+    'features.sheet.body.noStudio':
+      'Piano Pro: dalla Home stampi la scheda illustrata sulla stampante già collegata. Tre foto, QR, note, serie, target, recupero, kg salvati e la colonna da compilare. In testata telefono, indirizzo ed email se li hai inseriti.',
+    'features.pilates.body.noStudio':
+      'Pacchetto con esercizi mat e macchina, note e silhouette. Acquisto una tantum per Athlete Pro e Piano Pro.',
+    'mobility.s1.body.noStudio':
+      'Il catalogo mobilità è in libreria da Piano Pro. I protocolli si assegnano ai clienti da Piano Pro, con filtri su limiti motori e focus posturali.',
+    'backup.routines.who.noStudio':
+      'Mittente: Piano Pro a pagamento (non in prova). Voce: Esporta / Invia Schede.',
+    'backup.pdf.who.noStudio':
+      'PDF tabella: Athlete Pro+ a pagamento. Stampa della scheda illustrata: solo Piano Pro a pagamento (non in prova). Dalla Home → ⋯ sulla scheda → Esporta programma.',
+    'plans.athlete.f3.noStudio':
+      'PDF scheda: tabella compatta o illustrata (GIF + QR YouTube). La stampa diretta è su Piano Pro',
+    'screens.trainer.title.noStudio': 'Trainer Pro',
+    'more.h7.body.noStudio':
+      'Manuali Upper/Lower/Core/Mobilità (Piano Pro): QR YouTube, silhouette e logo studio (GIF solo in-app).',
     'abstract.devices.title': 'Dispositivi',
     'abstract.devices.body': 'iPhone per schede e sessione. iPad per lo schermo grande. Apple Watch al polso. Android è previsto: oggi l’app è su App Store, Google Play arriva presto.',
     'abstract.devices.1': 'iPhone',
@@ -980,6 +1050,76 @@ const translations = {
     'abstract.profiles.2': 'Athlete Pro — full training',
     'abstract.profiles.3': 'Pro Plan — Trainer Pro, up to 100 clients',
     'abstract.profiles.4': 'Studio & Gym — unlimited clients and staff',
+    'abstract.lead.noStudio':
+      'KINEVA FIT is the training app for people who train and for personal trainers.',
+    'abstract.who.body.noStudio':
+      'People who train alone at the gym, at home or outdoors. Personal trainers who write programs and assign them.',
+    'abstract.profiles.body.noStudio':
+      'Start on Free. Athlete Pro is for training without a program cap. Pro Plan is the trainer plan.',
+    'mkt.seo.title.noStudio': 'KINEVA FIT — Training and coaches',
+    'mkt.seo.description.noStudio':
+      'KINEVA FIT: programs, GPS and Apple Watch. For people who train alone and for personal trainers.',
+    'mkt.lead.noStudio':
+      'Programs, GPS and Apple Watch. For people who train alone and for personal trainers.',
+    'mkt.who.body.noStudio': 'People who train alone. Personal trainers.',
+    'mkt.profiles.body.noStudio':
+      'Free to try. Athlete Pro to train. Pro Plan for the coach, up to 100 clients.',
+    'mkt.how.1.body.noStudio':
+      'Free, Athlete Pro or Pro Plan. Any trial is handled by the App Store.',
+    'mkt.how.2.body.noStudio':
+      'Trainees follow their program. The coach writes it and sends it.',
+    'seo.title.noStudio': 'KINEVA FIT — Programs, GPS and Apple Watch',
+    'seo.description.noStudio':
+      'Fitness app for gym, running, workouts and strength. Personal trainers send programs to clients. Pilates and mobility. Programs, GPS and Apple Watch.',
+    'hero.eyebrow.noStudio': 'For people who train alone — and for personal trainers.',
+    'hero.lead.noStudio':
+      'KINEVA FIT is a fitness app for gym, running, Pilates and mobility. Personal trainers build programs and send them to clients. Programs, GPS and Apple Watch.',
+    'search.title.noStudio': 'Gym, Pilates, mobility and personal trainer',
+    'search.lead.noStudio':
+      'Whether you want a fitness, Pilates or mobility app, or one for a personal trainer, it is the same product.',
+    'search.trainer.title.noStudio': 'App for personal trainers',
+    'search.trainer.body.noStudio':
+      'You build programs, assign them and send them to clients. Pro Plan: up to 100 clients. Recipients import on their own iPhone.',
+    'search.pilates.body.noStudio':
+      '49 Pilates exercises, mat and machine. One-time purchase on Athlete Pro and Pro Plan.',
+    'plans.offeringNote.noStudio':
+      'In the app (current version) you can subscribe to Free, Athlete Pro and Pro Plan.',
+    'plans.addon.pilates.body.noStudio':
+      '49 mat + machine exercises with coaching notes and muscle maps. One-time purchase on Athlete Pro and Pro Plan.',
+    'nav.group.trainer.noStudio': 'Trainer Pro',
+    'ipad.cta.noStudio': 'See Trainer plans',
+    'analytics.cta.noStudio': 'See plans with analytics',
+    'mobility.body.noStudio':
+      '49 Pilates exercises, mat and machine: one-time purchase on Athlete Pro and Pro Plan. Mobility protocols start on Pro Plan.',
+    'features.trainer.title.noStudio': 'Trainer Pro',
+    'ipad.caption.noStudio': 'iPad · Trainer Pro',
+    'ipad.line.noStudio': 'A larger screen, for you or for your clients.',
+    'ipad.recommend.kicker.noStudio': 'Pro Plan on iPhone and on iPad',
+    'ipad.recommend.seat.noStudio':
+      'An iPad counts as one licensed device (Pro Plan: 2 seats, Apple Watch excluded).',
+    'ipad.body.noStudio':
+      'On iPad manage profiles, programs and delivery: File, Email or WhatsApp, illustrated PDFs (GIF + QR) — on Pro Plan.',
+    'handoff.s1.plan.noStudio': 'Paid Pro Plan',
+    'handoff.s1.body.noStudio':
+      'You write the program in the app, then use Export / Send Routines. You get a JSON file of exercises, not a full app backup.',
+    'analytics.caption.noStudio': 'Athlete Pro · Pro Plan',
+    'hist.c3.body.noStudio':
+      'Pro Plan: the last 28 days on each client, with a summary at the top.',
+    'features.sheet.body.noStudio':
+      'Pro Plan: from Home you print the illustrated sheet on the printer already connected. Three frames, QR, notes, sets, target, rest, saved load and a column to fill in. Phone, address and email in the header when you entered them.',
+    'features.pilates.body.noStudio':
+      'Mat and machine exercises, notes and silhouettes. One-time purchase on Athlete Pro and Pro Plan.',
+    'mobility.s1.body.noStudio':
+      'The mobility catalog is in the library from Pro Plan. Client protocols are assigned on Pro Plan, with motor-limit and postural filters.',
+    'backup.routines.who.noStudio':
+      'Sender: paid Pro Plan (not during trial). Action: Export / Send Routines.',
+    'backup.pdf.who.noStudio':
+      'PDF table: paid Athlete Pro+. Illustrated-sheet print: Pro Plan only, paid (not during trial). From Home → ⋯ on the program → Export program.',
+    'plans.athlete.f3.noStudio':
+      'Program PDF: compact table or illustrated (GIF + YouTube QR). Direct printing is on Pro Plan',
+    'screens.trainer.title.noStudio': 'Trainer Pro',
+    'more.h7.body.noStudio':
+      'Upper/Lower/Core/Mobility manuals (Pro Plan): YouTube QR, silhouettes and branding (GIFs in-app only).',
     'abstract.devices.title': 'Devices',
     'abstract.devices.body': 'iPhone for programs and sessions. iPad for the large screen. Apple Watch on the wrist. Android is planned: today the app is on the App Store, Google Play is coming soon.',
     'abstract.devices.1': 'iPhone',
@@ -1906,8 +2046,13 @@ window.siteI18n = {
     if (metaDescription && dict[descKey]) {
       metaDescription.setAttribute('content', dict[descKey]);
     }
+    const hideStudio = !window.KINEVA_SITE_CONFIG?.studioPlanOffered;
+    const studioI18n = window.KINEVA_STUDIO_HIDDEN_I18N || {};
     document.querySelectorAll('[data-i18n]').forEach((el) => {
-      const key = el.getAttribute('data-i18n');
+      let key = el.getAttribute('data-i18n');
+      if (hideStudio && studioI18n[key] && dict[studioI18n[key]]) {
+        key = studioI18n[key];
+      }
       if (dict[key]) el.textContent = dict[key];
     });
     document.querySelectorAll('[data-i18n-alt]').forEach((el) => {
@@ -1931,6 +2076,7 @@ window.siteI18n = {
     const toggle = document.getElementById('langToggle');
     if (toggle) toggle.textContent = lang === 'it' ? 'EN' : 'IT';
     if (typeof window.applyLocalizedShots === 'function') window.applyLocalizedShots();
+    if (typeof window.applyStudioPlanGating === 'function') window.applyStudioPlanGating();
   },
 
   toggle() {
@@ -1939,5 +2085,6 @@ window.siteI18n = {
 };
 
 document.addEventListener('DOMContentLoaded', () => {
+  if (typeof window.applyStudioPlanGating === 'function') window.applyStudioPlanGating();
   window.siteI18n.apply(window.siteI18n.lang);
 });

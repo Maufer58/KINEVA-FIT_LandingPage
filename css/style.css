@@ -5148,3 +5148,8 @@ html:not([lang="en"]) .efficiency-shot-en { display: none; }
     font-size: 1.5rem;
   }
 }
+
+/* Studio & Gym hidden until STUDIO_PLAN_OFFERED (see js/site_plan.js). */
+body.studio-plan-hidden .studio-only {
+  display: none !important;
+}
