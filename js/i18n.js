@@ -844,7 +844,7 @@ const translations = {
     'plans.perMonth': '/ mese',
     'plans.subscribe': 'Abbonati ora',
     'plans.offeringNote':
-      'Nell’app (versione corrente) puoi abbonarti a Free, Athlete Pro e Piano Pro. Studio & Gym è descritto sotto come catalogo palestra ma non è acquistabile dal paywall di questa versione.',
+      'Nell’app puoi abbonarti a Free, Athlete Pro, Piano Pro e Studio & Gym (oltre ad add-on Pilates e booster AI). Prezzi e disponibilità dipendono da App Store / Google Play.',
     'plans.studio.badge': 'Non in vendita nell’app',
     'plans.studio.unavailableCta':
       'In preparazione — non acquistabile dall’app in questa versione',
@@ -1858,7 +1858,7 @@ const translations = {
     'plans.perMonth': '/ month',
     'plans.subscribe': 'Subscribe now',
     'plans.offeringNote':
-      'In the app (current version) you can subscribe to Free, Athlete Pro, and Pro Plan. Studio & Gym is described below for gyms but is not purchasable from this version’s paywall.',
+      'In the app you can subscribe to Free, Athlete Pro, Pro Plan, and Studio & Gym (plus Pilates add-on and AI booster packs). Pricing and availability depend on the App Store / Google Play.',
     'plans.studio.badge': 'Not sold in the app',
     'plans.studio.unavailableCta':
       'In preparation — not purchasable from the app in this version',

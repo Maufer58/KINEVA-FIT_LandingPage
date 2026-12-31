@@ -8,7 +8,7 @@
   <script>
     (function () {
       var q = new URLSearchParams(window.location.search);
-      if (q.get('studioPlan') !== '1' && q.get('STUDIO_PLAN_OFFERED') !== 'true') {
+      if (q.get('studioPlan') === '0' || q.get('STUDIO_PLAN_OFFERED') === 'false') {
         document.documentElement.classList.add('studio-plan-hidden');
       }
     })();

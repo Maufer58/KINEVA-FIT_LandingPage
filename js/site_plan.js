@@ -1,16 +1,16 @@
 /**
  * Keep in sync with app [studioPlanOffered] (lib/constants/studio_plan_availability.dart).
- * Default: Studio & Gym hidden on the public landing until shipped in the Store.
+ * Default: Studio & Gym visible on the public landing (same as app default).
  *
- * Preview with Studio visible: ?studioPlan=1 on index.html or funzioni.html
+ * Preview with Studio hidden: ?studioPlan=0 or ?STUDIO_PLAN_OFFERED=false
  */
 (function () {
   const params = new URLSearchParams(window.location.search);
-  const fromQuery =
-    params.get('studioPlan') === '1' || params.get('STUDIO_PLAN_OFFERED') === 'true';
+  const hideFromQuery =
+    params.get('studioPlan') === '0' || params.get('STUDIO_PLAN_OFFERED') === 'false';
 
   window.KINEVA_SITE_CONFIG = {
-    studioPlanOffered: fromQuery,
+    studioPlanOffered: !hideFromQuery,
   };
 
   /** i18n keys swapped when Studio is hidden (value = alternate dict key). */
@@ -64,7 +64,21 @@
     if (el) el.classList.add('studio-only');
   }
 
+  function applyStudioPaywallCard() {
+    const card = document.querySelector('.paywall-card[data-tier="studio"]');
+    if (!card) return;
+    const offered = window.KINEVA_SITE_CONFIG.studioPlanOffered;
+    card.classList.toggle('paywall-card--unavailable', !offered);
+    const prep = card.querySelector('.paywall-prep-badge');
+    const unavail = card.querySelector('.paywall-unavailable-cta');
+    const cta = card.querySelector('.paywall-cta');
+    if (prep) prep.hidden = offered;
+    if (unavail) unavail.hidden = offered;
+    if (cta) cta.hidden = !offered;
+  }
+
   window.applyStudioPlanGating = function applyStudioPlanGating() {
+    applyStudioPaywallCard();
     if (window.KINEVA_SITE_CONFIG.studioPlanOffered) {
       document.documentElement.classList.remove('studio-plan-hidden');
       document.body.classList.remove('studio-plan-hidden');

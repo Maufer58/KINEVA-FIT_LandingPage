@@ -14,7 +14,7 @@
   <script>
     (function () {
       var q = new URLSearchParams(window.location.search);
-      if (q.get('studioPlan') !== '1' && q.get('STUDIO_PLAN_OFFERED') !== 'true') {
+      if (q.get('studioPlan') === '0' || q.get('STUDIO_PLAN_OFFERED') === 'false') {
         document.documentElement.classList.add('studio-plan-hidden');
       }
     })();
@@ -1798,7 +1798,7 @@
           </button>
         </div>
         <p class="billing-hint" id="billingHint" data-i18n="plans.annualHint">Pagamento unico · 2 mesi omaggio (−17%)</p>
-        <p class="plans-offering-note" data-i18n="plans.offeringNote">Nell’app (versione corrente) puoi abbonarti a Free, Athlete Pro e Piano Pro. Studio &amp; Gym è descritto sotto come catalogo palestra ma non è acquistabile dal paywall di questa versione.</p>
+        <p class="plans-offering-note" data-i18n="plans.offeringNote">Nell’app puoi abbonarti a Free, Athlete Pro, Piano Pro e Studio &amp; Gym (oltre ad add-on Pilates e booster AI). Prezzi e disponibilità dipendono da App Store / Google Play.</p>
 
         <div class="paywall-cards">
           <article class="paywall-card" data-tier="athlete" style="--tier: #42a5f5">
@@ -1874,8 +1874,8 @@
             <a class="paywall-cta" href="#download" data-i18n="plans.subscribe">Abbonati ora</a>
           </article>
 
-          <article class="paywall-card paywall-card--unavailable" data-tier="studio" style="--tier: #3ecbff">
-            <p class="paywall-prep-badge" data-i18n="plans.studio.badge">Non in vendita nell’app</p>
+          <article class="paywall-card" data-tier="studio" style="--tier: #3ecbff">
+            <p class="paywall-prep-badge" data-i18n="plans.studio.badge" hidden>Non in vendita nell’app</p>
             <header class="paywall-card-head">
               <h3 data-i18n="plans.studio.name">Studio & Gym</h3>
             </header>
@@ -1909,7 +1909,8 @@
               <li data-i18n="plans.studio.f20">Backup totale clienti e svuota dati clienti, con presa visione e PIN</li>
               <li data-i18n="plans.studio.f21">Riprogramma sedute dal calendario: filtri, anteprima e spostamento in blocco</li>
             </ul>
-            <p class="paywall-unavailable-cta" data-i18n="plans.studio.unavailableCta">In preparazione — non acquistabile dall’app in questa versione</p>
+            <a class="paywall-cta" href="#download" data-i18n="plans.subscribe">Abbonati ora</a>
+            <p class="paywall-unavailable-cta" data-i18n="plans.studio.unavailableCta" hidden>In preparazione — non acquistabile dall’app in questa versione</p>
           </article>
         </div>
 
