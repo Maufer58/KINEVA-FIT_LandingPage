@@ -89,7 +89,7 @@
 
     ['trainer-studio', 'staff-trainers'].forEach((id) => markStudioOnly(document.getElementById(id)));
 
-    markStudioOnly(document.querySelector('.paywall-card[data-tier="studio"]'));
+    // Keep full paywall (#plans) visible — only marketing/nav copy uses studio-only.
     markStudioOnly(document.querySelector('.plans-offering-note'));
 
     document.querySelectorAll('[data-studio-only]').forEach((el) => el.classList.add('studio-only'));
