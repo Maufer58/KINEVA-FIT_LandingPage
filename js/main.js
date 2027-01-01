@@ -1394,6 +1394,15 @@ function initShotLightbox() {
   };
 
   document.addEventListener('click', (ev) => {
+    const galleryImg = ev.target.closest?.(
+      '.analytics-gallery img, .history-shots img, .studio-shot-grid img, .studio-snap-slot img, .efficiency-shots img',
+    );
+    if (galleryImg?.getAttribute('src') && !galleryImg.hidden) {
+      ev.preventDefault();
+      const cap = galleryImg.closest('figure')?.querySelector('figcaption')?.textContent?.trim() || '';
+      open(galleryImg.currentSrc || galleryImg.src, galleryImg.alt || '', cap);
+      return;
+    }
     const hit = ev.target.closest?.(
       '.studio-snap-frame, .ipad-pro-frame, .ipad-pro-shot.is-active, .analytics-shot, .plans-addon-shot, .efficiency-shot-frame',
     );
