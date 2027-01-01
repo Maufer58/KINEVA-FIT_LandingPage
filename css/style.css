@@ -325,6 +325,55 @@
   from { opacity: 0; transform: translateY(-5px); }
   to { opacity: 1; transform: translateY(0); }
 }
+.mkt-cartoon-carousel-wrap { margin: 0 0 2rem; }
+.mkt-cartoon-carousel-lead {
+  margin: 0 0 0.85rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.mkt-cartoon-carousel { max-width: 920px; margin: 0; }
+.mkt-cartoon-carousel-note { margin: 0.75rem 0 0; max-width: 42rem; }
+.mkt-slide--cartoon .mkt-cartoon-art,
+.mkt-slide--cartoon .marketing-scene,
+.mkt-slide--cartoon .marketing-motion {
+  width: min(100%, clamp(148px, 30vw, 220px));
+  margin: 0;
+}
+.mkt-cartoon-art--sprite {
+  aspect-ratio: 1;
+  border: 5px solid rgba(255, 255, 255, 0.88);
+  border-radius: 24px;
+  background-repeat: no-repeat;
+  background-size: 400% 400%;
+  box-shadow: 0 16px 34px rgba(13, 37, 58, 0.14);
+}
+.mkt-cartoon-art--features {
+  background-image: url("../assets/marketing/section-motion-2.webp");
+  --cartoon-row: 33.3333%;
+  background-position: 0% var(--cartoon-row);
+}
+.mkt-slide--cartoon .marketing-scene,
+.mkt-slide--cartoon .marketing-motion {
+  border: 5px solid rgba(255, 255, 255, 0.88);
+}
+.mkt-cartoon-jump {
+  margin-top: 1rem;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid rgba(10, 102, 194, 0.35);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--teal);
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+.mkt-cartoon-jump:hover { border-color: var(--teal); background: rgba(10, 102, 194, 0.06); }
+.mkt-cartoon-jump:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
+.mkt-slide--what-analytics-fallback { display: none; }
+html.studio-plan-hidden .mkt-slide--what-analytics-fallback { display: grid; }
+.mkt-slide--what-analytics-fallback[data-cartoon-fallback-off] { display: none !important; }
 .mkt-carousel { max-width: 900px; }
 .mkt-carousel-slides { display: grid; gap: 1rem; }
 .mkt-slide {
@@ -403,6 +452,8 @@
 @media (prefers-reduced-motion: no-preference) {
   .mkt-motion-art { animation: mkt-art-float 5.5s ease-in-out infinite; }
   .marketing-motion { animation: marketing-motion-frames 3.2s steps(1, end) infinite; }
+  .mkt-cartoon-art--features { animation: section-cartoon-frames 2.8s steps(1, end) infinite; }
+  .mkt-slide--cartoon .marketing-scene { animation: mkt-art-float 6.2s ease-in-out infinite; }
   .mkt-motion-art.marketing-motion {
     animation: marketing-motion-frames 3.2s steps(1, end) infinite, mkt-art-float 5.5s ease-in-out infinite;
   }

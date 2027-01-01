@@ -82,6 +82,7 @@
     if (window.KINEVA_SITE_CONFIG.studioPlanOffered) {
       document.documentElement.classList.remove('studio-plan-hidden');
       document.body.classList.remove('studio-plan-hidden');
+      document.dispatchEvent(new CustomEvent('kineva-studio-plan-change'));
       return;
     }
     document.documentElement.classList.add('studio-plan-hidden');
@@ -117,6 +118,8 @@
       const visible = links.filter((a) => !a.classList.contains('studio-only'));
       if (visible.length === 0) markStudioOnly(drop);
     });
+
+    document.dispatchEvent(new CustomEvent('kineva-studio-plan-change'));
   };
 
   function runStudioPlanGating() {

@@ -658,22 +658,58 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  document.querySelectorAll('[data-preview-carousel]').forEach((carousel) => {
+  const carouselSlidesVisible = (carousel) => {
     const slides = Array.from(carousel.querySelectorAll('.mkt-slide'));
+    return slides.filter((slide) => window.getComputedStyle(slide).display !== 'none');
+  };
+
+  const syncWhatCartoonFallback = () => {
+    const carousel = document.querySelector('[data-what-cartoon-carousel]');
+    if (!carousel) return;
+    const studioHidden = document.documentElement.classList.contains('studio-plan-hidden')
+      || document.body.classList.contains('studio-plan-hidden');
+    carousel.querySelectorAll('.mkt-slide--what-analytics-fallback').forEach((slide) => {
+      slide.toggleAttribute('data-cartoon-fallback-off', !studioHidden);
+    });
+  };
+  syncWhatCartoonFallback();
+
+  document.querySelectorAll('[data-mkt-feature-open]').forEach((button) => {
+    button.addEventListener('click', () => {
+      const list = document.querySelector('[data-feature-accordion-list]');
+      if (!list) return;
+      const items = Array.from(list.querySelectorAll('[data-feature-accordion]'));
+      const index = Number(button.dataset.mktFeatureOpen);
+      const item = items[index];
+      if (!item || window.getComputedStyle(item).display === 'none') return;
+      items.forEach((other) => { other.open = other === item; });
+      item.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+  });
+
+  document.querySelectorAll('[data-preview-carousel]').forEach((carousel) => {
     const controls = carousel.querySelector('.mkt-carousel-controls');
     const previous = carousel.querySelector('[data-preview-prev]');
     const next = carousel.querySelector('[data-preview-next]');
     const toggle = carousel.querySelector('[data-preview-toggle]');
-    if (slides.length < 2 || !controls || !previous || !next || !toggle) return;
+    if (!controls || !previous || !next || !toggle) return;
     let active = 0;
     let timer = null;
     let inView = false;
     let paused = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     let interacting = false;
+    const visibleSlides = () => carouselSlidesVisible(carousel);
     const show = (index) => {
-      active = (index + slides.length) % slides.length;
-      slides.forEach((slide, i) => { slide.hidden = i !== active; });
+      const slides = visibleSlides();
+      if (!slides.length) return;
+      active = ((index % slides.length) + slides.length) % slides.length;
+      carousel.querySelectorAll('.mkt-slide').forEach((slide) => { slide.hidden = true; });
+      slides[active].hidden = false;
     };
+    if (visibleSlides().length < 2) {
+      show(0);
+      return;
+    }
     const setToggleLabel = () => {
       const dict = window.siteI18n?.translations?.[window.siteI18n.lang] || {};
       toggle.textContent = dict[paused ? 'preview.play' : 'preview.pause']
@@ -714,8 +750,18 @@ document.addEventListener('DOMContentLoaded', () => {
       paused = event.matches;
       update();
     });
+    const refreshSlides = () => {
+      if (carousel.matches('[data-what-cartoon-carousel]')) syncWhatCartoonFallback();
+      const count = visibleSlides().length;
+      if (count < 1) return;
+      if (active >= count) active = 0;
+      show(active);
+      controls.hidden = count < 2;
+      update();
+    };
     show(0);
-    controls.hidden = false;
+    controls.hidden = visibleSlides().length < 2;
+    document.addEventListener('kineva-studio-plan-change', refreshSlides);
     if ('IntersectionObserver' in window) {
       const observer = new IntersectionObserver((entries) => {
         inView = entries.some((entry) => entry.isIntersecting);
@@ -726,6 +772,7 @@ document.addEventListener('DOMContentLoaded', () => {
       inView = true;
       update();
     }
+    carousel._refreshPreviewSlides = refreshSlides;
   });
 
   document.querySelectorAll('[data-feature-accordion-list]').forEach((list) => {
