@@ -19,7 +19,7 @@ Metti qui i PNG con i **nomi esatti** della checklist.
 | Hero (iPhone + Watch + iPad) | `01-home.png` · `08-watch-hero.png` · `10-ipad-hero.png` |
 | Gallery telefono `#screens` | `01-home.png` … `07-settings.png`, `09-gps-map.png`, `10-trainer.png` (1 device per tab) |
 | Promemoria allenamento (nuovi) | `07-settings.png` (rifare) · `12-prep-checklist.png` · `14-summary-reminder.png` · `08-watch-done.png` (rifare) |
-| Watch (`#watch` + tab 08) — sequenza 4 passi | `08-watch-list/start/active/done.png` |
+| Watch (`#watch` + tab 08) — sequenza 4 passi | `08-watch-{list,start,active,done}.png` + varianti EN `08-watch-{list,start,active,done}-en.png` |
 | iPad (`#ipad`) — 1 snapshot | `10-trainer-ipad.png` *(non toccato in aggiornamento iPhone)* |
 | Checklist / riepilogo | `12-prep-checklist.png` · `14-summary-reminder.png` |
 | Extra iPhone gallery | `15-history-detail.png` · `16-gps-charts.png` · `17-exercise-editor.png` |
