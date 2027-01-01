@@ -172,7 +172,7 @@
             <div class="hero-trio__watch float-y float-y-delay-a">
               <div class="watch-bezel watch-bezel-hero">
                 <img class="hero-watch-shot"
-                     src="assets/screenshots/08-watch-hero.png?v=20261222f"
+                     src="assets/screenshots/08-watch-hero.png?v=20270102a"
                      alt="Apple Watch — KINEVA FIT al polso"
                      data-i18n-alt="hero.devices.watchAlt"
                      width="374"
@@ -186,14 +186,14 @@
             <div class="hero-trio__phone float-y">
               <div class="device-bezel hero-phone-bezel">
                 <img class="hero-phone-shot lang-it"
-                     src="assets/screenshots/26-efficiency-iphone-it.png?v=20261222f"
+                     src="assets/screenshots/26-efficiency-iphone-it.png?v=20270102a"
                      alt="KINEVA FIT su iPhone — efficienza dell’allenamento"
                      data-i18n-alt="hero.devices.iphoneAlt"
                      width="1170"
                      height="2700"
                      data-shot-fixed>
                 <img class="hero-phone-shot lang-en"
-                     src="assets/screenshots/26-efficiency-iphone-en.png?v=20261222f"
+                     src="assets/screenshots/26-efficiency-iphone-en.png?v=20270102a"
                      alt="KINEVA FIT on iPhone — workout efficiency"
                      data-i18n-alt="hero.devices.iphoneAlt"
                      width="1170"
@@ -208,14 +208,14 @@
                   <span class="hero-ipad-cam" aria-hidden="true"></span>
                   <div class="hero-ipad-screen">
                     <img class="hero-ipad-shot lang-it"
-                         src="assets/screenshots/26-efficiency-ipad-it.png?v=20261222f"
+                         src="assets/screenshots/26-efficiency-ipad-it.png?v=20270102a"
                          alt="KINEVA FIT su iPad — efficienza dell’allenamento"
                          data-i18n-alt="hero.devices.ipadAlt"
                          width="900"
                          height="720"
                          data-shot-fixed>
                     <img class="hero-ipad-shot lang-en"
-                         src="assets/screenshots/26-efficiency-ipad-en.png?v=20261222f"
+                         src="assets/screenshots/26-efficiency-ipad-en.png?v=20270102a"
                          alt="KINEVA FIT on iPad — workout efficiency"
                          data-i18n-alt="hero.devices.ipadAlt"
                          width="900"
@@ -412,7 +412,7 @@
         </div>
         <p class="features-hint reveal" data-i18n="features.hint">Apri una voce per vedere i relativi screenshot.</p>
         <div class="feature-list" id="featureList">
-          <article class="feature-item reveal" data-art="22" data-shots="01-home.png,06-editor.png">
+          <article class="feature-item reveal" data-art="22" data-shots="33-athlete-scope-iphone.png,33-home-schede-scope-iphone.png,01-home.png">
             <div class="feature-row">
               <span class="feature-num">01</span>
               <span class="feature-text">
@@ -493,7 +493,7 @@
               </span>
             </div>
           </article>
-          <article class="feature-item reveal" data-art="31" data-shots="10-trainer.png,11-studio-ipad.png">
+          <article class="feature-item reveal" data-art="31" data-shots="33-athlete-scope-iphone.png,10-trainer.png,10-trainer-ipad.png">
             <div class="feature-row">
               <span class="feature-num">10</span>
               <span class="feature-text">
@@ -1116,6 +1116,11 @@
                 <h4 data-i18n="studio.g7.c6.title">Trasferimento trainer tra dispositivi</h4>
                 <p data-i18n="studio.g7.c6.body">Export/import del profilo trainer (clienti, schede e storico) per spostare uno staff da un iPad/iPhone a un altro, senza mescolare gli spazi degli altri trainer.</p>
               </article>
+              <article class="studio-card">
+                <span class="studio-card-num">23</span>
+                <h4 data-i18n="studio.g7.c7.title">Matrici gruppi atleti</h4>
+                <p data-i18n="studio.g7.c7.body">Mappa atleti × gruppi (Calendario, anagrafica clienti, Assegnazioni o Apri mappa completa): i chip gruppo filtrano subito righe e colonne; si apre la mappa piena con lo stesso filtro.</p>
+              </article>
             </div>
           </div>
         </div>
@@ -1594,6 +1599,8 @@
 
         <div class="screens-tabs reveal" role="tablist" aria-label="Aree dell’app">
           <button class="tab active" role="tab" aria-selected="true" data-tab="home" data-shot="01" data-i18n="screens.tabHome">01 · Home</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="athleteScope" data-shot="33" data-i18n="screens.tabAthleteScope">33 · Ambito atleta</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="sheetsScope" data-shot="33b" data-i18n="screens.tabSheetsScope">33b · Schede</button>
           <button class="tab" role="tab" aria-selected="false" data-tab="runner" data-shot="02" data-i18n="screens.tabRunner">02 · Runner</button>
           <button class="tab" role="tab" aria-selected="false" data-tab="calendar" data-shot="03" data-i18n="screens.tabCalendar">03 · Calendario</button>
           <button class="tab" role="tab" aria-selected="false" data-tab="progress" data-shot="04" data-i18n="screens.tabProgress">04 · Progressi</button>
@@ -1620,6 +1627,21 @@
                 <li data-i18n="screens.home.l2">Toggle barra/mappa muscolare KINEVA per routine</li>
                 <li data-i18n="screens.home.l3">Invio Watch (singolo o Gestione batch) con stato Consegnato / In coda / Errore</li>
                 <li data-i18n="screens.home.l4">Esporta programma: File, Email o WhatsApp — tabella compatta o illustrata (GIF + QR)</li>
+              </ul>
+            </div>
+            <div class="tab-panel" data-panel="athleteScope">
+              <h3 data-i18n="screens.athleteScope.title">Ambito atleta in Home</h3>
+              <p data-i18n="screens.athleteScope.body">Con Piano Pro e Studio, quando selezioni un cliente in Home resta chiaro chi stai gestendo: colore, striscia laterale e messaggio opzionale.</p>
+              <ul>
+                <li data-i18n="screens.athleteScope.l1">Vista Oggi e desk trainer con atleta attivo</li>
+                <li data-i18n="screens.athleteScope.l2">Snack opzionale al cambio atleta (Impostazioni → Sicurezza)</li>
+              </ul>
+            </div>
+            <div class="tab-panel" data-panel="sheetsScope">
+              <h3 data-i18n="screens.sheetsScope.title">Schede nel contesto cliente</h3>
+              <p data-i18n="screens.sheetsScope.body">Le routine e le azioni sulla scheda restano legate al profilo atleta scelto finché non torni al supervisore o cambi cliente.</p>
+              <ul>
+                <li data-i18n="screens.sheetsScope.l1">Sezione Schede dal desk con ambito visibile</li>
               </ul>
             </div>
             <div class="tab-panel" data-panel="runner">
@@ -2060,7 +2082,7 @@
   </footer>
 
   <script src="js/site_plan.js?v=20261231a"></script>
-  <script src="js/i18n.js?v=20261230a"></script>
-  <script src="js/main.js?v=20261230a"></script>
+  <script src="js/i18n.js?v=20270102a"></script>
+  <script src="js/main.js?v=20270102a"></script>
 </body>
 </html>
