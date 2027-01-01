@@ -193,6 +193,18 @@ const SHOT_CATALOG = {
     label: '#25 · 21-pilates.png',
     tab: 'pilates',
   },
+  '33': {
+    file: '33-athlete-scope-iphone.png',
+    legacy: ['01-home.png', 'home.png'],
+    label: '#33 · ambito atleta',
+    tab: 'athleteScope',
+  },
+  '33b': {
+    file: '33-home-schede-scope-iphone.png',
+    legacy: ['01-home.png'],
+    label: '#33b · schede in ambito',
+    tab: 'sheetsScope',
+  },
 };
 
 const SHOT_BASE = 'assets/screenshots/';
@@ -212,7 +224,8 @@ const EN_SHOT_FILES = new Set(
    20-ai-result-en.png 21-mobility-en.png 21-pilates-en.png 21-pilates2-en.png
    21-runner-rest-en.png 22-swim-setup-en.png 23-swim-session-en.png
    24-mobility-en.png 25-pilates-en.png 27-assignment-matrix-ipad-en.png
-   28-scheda-a4-en.png 28-scheda-contatti-en.png 28-scheda-menu-en.png`
+   28-scheda-a4-en.png 28-scheda-contatti-en.png 28-scheda-menu-en.png
+   33-athlete-scope-iphone-en.png 33-home-schede-scope-iphone-en.png`
     .split(/\s+/)
     .filter(Boolean),
 );
@@ -506,6 +519,15 @@ document.addEventListener('DOMContentLoaded', () => {
     '28-scheda-a4.png': ['Scheda illustrata pronta per la stampa A4', 'Illustrated workout sheet ready for A4 printing'],
     '28-scheda-contatti.png': ['Dati e contatti dello studio', 'Studio details and contact information'],
     '28-scheda-menu.png': ['Azioni e stampa della scheda', 'Workout sheet actions and printing'],
+    '33-athlete-scope-iphone.png': [
+      'Oggi con atleta attivo — tinta e feedback',
+      'Today with active athlete — tint and scope cue',
+    ],
+    '33-home-schede-scope-iphone.png': [
+      'Schede nel contesto del cliente selezionato',
+      'Workouts while a client is selected',
+    ],
+    '10-trainer-ipad.png': ['Anagrafica clienti su iPad', 'Client registry on iPad'],
   };
   const screenshotCaption = (file, item, index) => {
     const languageIndex = window.siteI18n?.lang === 'it' ? 0 : 1;
