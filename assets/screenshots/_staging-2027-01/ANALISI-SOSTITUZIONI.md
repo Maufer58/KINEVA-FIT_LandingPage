@@ -28,10 +28,12 @@ La landing **non è stata modificata** (nessun HTML/CSS/JS). I PNG qui sotto son
 
 - Runner (`02`, `21`), Editor (`06`, `17`), checklist (`12`), avviso fine scheda (`14`), GPS (`09`, `16`), Watch (`08*`), AI (`13`, `20`), nuoto (`22`, `23`), mobilità/Pilates (`24`, `25`), dettaglio storico (`15`), mock iPad legacy (`06-editor-ipad`, `10-ipad-hero`, `11-studio-ipad`, ecc.) finché non richiesti.
 
-## Integrazione (dopo OK)
+## Integrazione
 
-1. Copiare i PNG approvati in `website/assets/screenshots/` con i nomi esatti della tabella landing.
-2. Aggiornare eventuale `?v=` su `index.html` / `funzioni.html`.
-3. `./tool/sync_public_sites.sh --landing-only` quando si vuole pubblicare.
+**2027-01-01:** PNG promossi in `website/assets/screenshots/`; cache `?v=20270101a` su `index.html` e `funzioni.html`; accordion trainer su `10-trainer-ipad.png`.
+
+**Nota:** in questo staging `10-trainer-ipad.png` e `27-assignment-matrix-ipad.png` hanno lo stesso hash (stessa cattura). Rigenerare la matrice con lo script se serve uno shot distinto.
+
+Per ripetere la promozione: copiare ` _staging-2027-01/*.png` → `../` (esclusi README/MD), poi sync landing.
 
 Copia mirror: `/opt/cursor/artifacts/landing-screenshots-staging/`.
