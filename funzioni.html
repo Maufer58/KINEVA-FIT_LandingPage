@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="canonical" href="https://kineva-fit.synapse-digital-adv-app.com/funzioni.html">
-  <link rel="stylesheet" href="css/style.css?v=20261230b">
+  <link rel="stylesheet" href="css/style.css?v=20270102a">
   <script>
     (function () {
       var q = new URLSearchParams(window.location.search);
@@ -893,87 +893,12 @@
           <p data-i18n="studio.visualCaption">Un percorso condiviso: il trainer prepara, l'atleta si allena, i progressi restano a portata di mano.</p>
         </div>
         <nav class="studio-activity-links reveal" aria-label="Attività Studio">
-          <a href="#staff-manage" data-i18n="studio.activity.staff">Gestisci lo staff</a>
-          <a href="#staff-assign" data-i18n="studio.activity.clients">Assegna e condividi clienti</a>
-          <a href="#sala-clienti" data-i18n="studio.activity.day">Organizza la giornata</a>
-          <a href="#analytics" data-i18n="studio.activity.progress">Controlla i progressi</a>
-          <a href="#staff-transfer" data-i18n="studio.activity.transfer">Trasferisci un trainer</a>
+          <a href="#studioCarousel" data-i18n="studio.activity.staff">Gestisci lo staff</a>
+          <a href="#studioCarousel" data-i18n="studio.activity.clients">Assegna e condividi clienti</a>
+          <a href="#studioCarousel" data-i18n="studio.activity.day">Organizza la giornata</a>
+          <a href="#studioCarousel" data-i18n="studio.activity.progress">Controlla i progressi</a>
+          <a href="#studioCarousel" data-i18n="studio.activity.transfer">Trasferisci un trainer</a>
         </nav>
-
-        <ol class="studio-workflow reveal" aria-label="Flusso trainer">
-          <li>
-            <strong data-i18n="studio.flow1.title">1 · Crea le schede del profilo</strong>
-            <span data-i18n="studio.flow1.body">Componi sul tuo profilo: template, tecniche avanzate e T21.</span>
-          </li>
-          <li>
-            <strong data-i18n="studio.flow2.title">2 · Assegna a clienti e trainer</strong>
-            <span data-i18n="studio.flow2.body">Una scheda a un cliente, o una scheda a un trainer. In Studio la griglia non manda tutto a tutti.</span>
-          </li>
-          <li>
-            <strong data-i18n="studio.flow3.title">3 · Consegna, stampa e governa</strong>
-            <span data-i18n="studio.flow3.body">PDF, stampa dei registri e, per il Supervisore, autorizzazione a modificare la scheda dello studio.</span>
-          </li>
-        </ol>
-
-        <div class="sheet-print reveal" id="sheet-print">
-          <h3 data-i18n="studio.sheet.title">Scheda da consegnare in palestra</h3>
-          <p data-i18n="studio.sheet.body">Solo Piano Pro e Studio &amp; Gym, con abbonamento a pagamento. Home → ⋯ → Stampa manda la scheda illustrata in A4 orizzontale alla stampante Wi-Fi o Bluetooth già collegata. Restano foto, QR, note, serie, target, recupero e kg; Fatte si compila a mano. Telefono, indirizzo ed email compaiono se li salvi in Dati Studio.</p>
-          <div class="marketing-scene marketing-scene--print" aria-hidden="true"></div>
-        </div>
-
-        <div class="sheet-print reveal" id="studio-sheets">
-          <h3 data-i18n="studio.sheets.title">Schede dello studio e registri</h3>
-          <p data-i18n="studio.sheets.body">Il supervisore assegna una scheda a un trainer per volta, da una griglia. Senza autorizzazione il trainer non la modifica: può mandarla ai clienti e adattare solo la loro copia. Trainer Pro e Studio stampano, in A4 orizzontale, la matrice clienti/trainer e la matrice schede/trainer.</p>
-          <div class="marketing-scene marketing-scene--registers" aria-hidden="true"></div>
-        </div>
-
-        <div class="sheet-print reveal" id="client-registry">
-          <h3 data-i18n="studio.registry.title">Stampa anagrafica clienti</h3>
-          <p data-i18n="studio.registry.body">Da Anagrafica clienti, l’icona stampante prepara il PDF in A4 orizzontale. Ci finiscono i clienti visibili a chi stampa. I campi che il proprietario ha nascosto restano fuori dalla pagina. Il file nasce sul dispositivo e va solo alla stampante o al canale scelto da chi stampa.</p>
-          <div class="marketing-scene marketing-scene--registry" aria-hidden="true"></div>
-        </div>
-
-        <div class="sheet-print reveal" id="sala-clienti">
-          <h3 data-i18n="studio.floor.title">Sala, clienti e giornata</h3>
-          <p data-i18n="studio.floor.lead">Piano Pro e Studio &amp; Gym. La Home si apre su Oggi. Anagrafica, calendario e disponibilità restano sul dispositivo.</p>
-          <ol class="efficiency-cards">
-            <li>
-              <strong data-i18n="studio.floor.c1.title">Oggi</strong>
-              <span data-i18n="studio.floor.c1.body">Sedute del giorno in ordine di orario, e chi è da richiamare. Avvia, Assente e Completa. Una seduta completata può tornare pianificata o assente. Il trainer vede i propri clienti; il supervisore vede la sala.</span>
-            </li>
-            <li>
-              <strong data-i18n="studio.floor.c2.title">Anagrafica clienti</strong>
-              <span data-i18n="studio.floor.c2.body">Elenco a tutta pagina, filtri Tutti, Attivi e Sospesi, e su Studio uno o più trainer. Sotto ogni nome: date di presenza e di assenza. Quattro segnali dicono se ci sono schede, storico, biometria e calendario. Il filtro cerca anche sport, limitazioni e mobilità.</span>
-            </li>
-            <li>
-              <strong data-i18n="studio.floor.c3.title">Calendario clienti</strong>
-              <span data-i18n="studio.floor.c3.body">Sedute e appuntamenti, con ricerca e selezione anche multipla dei clienti. Le sedute si distinguono in pianificate, completate e assenze. Il supervisore dispone delle viste giorno, settimana, mese e anno.</span>
-            </li>
-            <li>
-              <strong data-i18n="studio.floor.availability.title">Disponibilità trainer</strong>
-              <span data-i18n="studio.floor.availability.body">In Studio &amp; Gym, da Oggi apri fasce settimanali e calendario mensile dei trainer: giorni liberi, orari per singole giornate e sovrapposizioni. Il supervisore può bloccare gli orari: le modifiche alle fasce settimanali del trainer attendono approvazione; le eccezioni giornaliere sono bloccate, non inviate come richiesta.</span>
-            </li>
-            <li>
-              <strong data-i18n="studio.floor.c4.title">Foto e profilo</strong>
-              <span data-i18n="studio.floor.c4.body">Le foto di clienti, trainer e studio si accendono da Immagini in anagrafica. Ogni utente, anche il supervisore e il trainer, apre la propria anagrafica e i dati biometrici. Su Piano Pro e Studio: Backup totale clienti e Svuota dati clienti, con presa visione e PIN.</span>
-            </li>
-          </ol>
-          <h4 data-i18n="studio.navigation.title">Cinque aree, un profilo attivo</h4>
-          <p data-i18n="studio.navigation.body">Home, Calendario, Dati/Statistiche, Storico e Impostazioni: su telefono la barra è in basso, su tablet è laterale. Selezionare un cliente da analizzare non cambia il profilo trainer o supervisore con cui hai effettuato l’accesso.</p>
-        </div>
-
-        <div class="studio-portal reveal" id="studio-portal">
-          <h3 data-i18n="studio.portal.title">Portale da scrivania</h3>
-          <p data-i18n="studio.portal.body">Anagrafiche, schede e note esercizio da Mac o PC, poi Importa Schede sull’app. Il file si scarica solo con il codice personale dell’abbonamento annuale di Piano Pro o Studio &amp; Gym, da Impostazioni → Trainer Pro. Non vale per il mensile, in prova, né con Free o Athlete Pro. Nel portale, Mobilità compare solo con quel codice; Pilates è incluso con Studio &amp; Gym, mentre con Piano Pro serve il Pacchetto Pilates acquistato. Il programma non contiene le GIF animate: ogni esercizio ha al massimo tre immagini fisse.</p>
-          <form id="studio-portal-form" autocomplete="off">
-            <label for="studio-portal-code" data-i18n="studio.portal.label">Codice del portale</label>
-            <input id="studio-portal-code" name="code" type="text" inputmode="text" autocomplete="off" spellcheck="false" required>
-            <button class="btn btn-primary" type="submit" data-i18n="studio.portal.submit">Scarica il portale</button>
-            <p id="studio-portal-msg" role="status" hidden></p>
-          </form>
-          <p data-i18n="studio.portal.disclaimer">KINEVA FIT Studio è lo stesso strumento dell’app: un diario di allenamento, non un strumento di allenamento. Non fa indicazioni specialistiche. Schede e carichi li scrive chi usa il programma. Con una nota fisica, in fase di attesa, dopo una lunga pausa dall'allenamento o sotto i 18 anni, rivolgiti a un professionista abilitato prima di iniziare.</p>
-          <p data-i18n="studio.portal.images">Le GIF animate restano nell’app. Il programma non le contiene: per ogni esercizio mostra al massimo tre fotogrammi fissi (inizio, metà, fine), con licenza Gym Visual. È vietato estrarli, copiarli, cederli o ridistribuirli, e usarli in modo non conforme a quella licenza. Non sono un catalogo a parte.</p>
-        </div>
 
         <div class="studio-snaps-head reveal">
           <h3 data-i18n="studio.snaps.title">Lo studio, attività per attività</h3>
@@ -1063,7 +988,82 @@
             <button type="button" class="studio-carousel-nav studio-carousel-nav--next" data-studio-carousel-next aria-label="Attività successiva">›</button>
           </div>
           <div class="studio-carousel-dots" role="tablist" aria-label="Scegli attività" data-studio-carousel-dots></div>
-          <p class="studio-carousel-hint" data-i18n="studio.snaps.carouselHint">Scorri · 6 attività</p>
+          <p class="studio-carousel-hint" data-i18n="studio.snaps.carouselHint">Scorri · 6 attività · avanzamento automatico quando la sezione è visibile</p>
+        </div>
+
+        <ol class="studio-workflow reveal" aria-label="Flusso trainer">
+          <li>
+            <strong data-i18n="studio.flow1.title">1 · Crea le schede del profilo</strong>
+            <span data-i18n="studio.flow1.body">Componi sul tuo profilo: template, tecniche avanzate e T21.</span>
+          </li>
+          <li>
+            <strong data-i18n="studio.flow2.title">2 · Assegna a clienti e trainer</strong>
+            <span data-i18n="studio.flow2.body">Una scheda a un cliente, o una scheda a un trainer. In Studio la griglia non manda tutto a tutti.</span>
+          </li>
+          <li>
+            <strong data-i18n="studio.flow3.title">3 · Consegna, stampa e governa</strong>
+            <span data-i18n="studio.flow3.body">PDF, stampa dei registri e, per il Supervisore, autorizzazione a modificare la scheda dello studio.</span>
+          </li>
+        </ol>
+
+        <div class="sheet-print reveal" id="sheet-print">
+          <h3 data-i18n="studio.sheet.title">Scheda da consegnare in palestra</h3>
+          <p data-i18n="studio.sheet.body">Solo Piano Pro e Studio &amp; Gym, con abbonamento a pagamento. Home → ⋯ → Stampa manda la scheda illustrata in A4 orizzontale alla stampante Wi-Fi o Bluetooth già collegata. Restano foto, QR, note, serie, target, recupero e kg; Fatte si compila a mano. Telefono, indirizzo ed email compaiono se li salvi in Dati Studio.</p>
+          <div class="marketing-scene marketing-scene--print" aria-hidden="true"></div>
+        </div>
+
+        <div class="sheet-print reveal" id="studio-sheets">
+          <h3 data-i18n="studio.sheets.title">Schede dello studio e registri</h3>
+          <p data-i18n="studio.sheets.body">Il supervisore assegna una scheda a un trainer per volta, da una griglia. Senza autorizzazione il trainer non la modifica: può mandarla ai clienti e adattare solo la loro copia. Trainer Pro e Studio stampano, in A4 orizzontale, la matrice clienti/trainer e la matrice schede/trainer.</p>
+          <div class="marketing-scene marketing-scene--registers" aria-hidden="true"></div>
+        </div>
+
+        <div class="sheet-print reveal" id="client-registry">
+          <h3 data-i18n="studio.registry.title">Stampa anagrafica clienti</h3>
+          <p data-i18n="studio.registry.body">Da Anagrafica clienti, l’icona stampante prepara il PDF in A4 orizzontale. Ci finiscono i clienti visibili a chi stampa. I campi che il proprietario ha nascosto restano fuori dalla pagina. Il file nasce sul dispositivo e va solo alla stampante o al canale scelto da chi stampa.</p>
+          <div class="marketing-scene marketing-scene--registry" aria-hidden="true"></div>
+        </div>
+
+        <div class="sheet-print reveal" id="sala-clienti">
+          <h3 data-i18n="studio.floor.title">Sala, clienti e giornata</h3>
+          <p data-i18n="studio.floor.lead">Piano Pro e Studio &amp; Gym. La Home si apre su Oggi. Anagrafica, calendario e disponibilità restano sul dispositivo.</p>
+          <ol class="efficiency-cards">
+            <li>
+              <strong data-i18n="studio.floor.c1.title">Oggi</strong>
+              <span data-i18n="studio.floor.c1.body">Sedute del giorno in ordine di orario, e chi è da richiamare. Avvia, Assente e Completa. Una seduta completata può tornare pianificata o assente. Il trainer vede i propri clienti; il supervisore vede la sala.</span>
+            </li>
+            <li>
+              <strong data-i18n="studio.floor.c2.title">Anagrafica clienti</strong>
+              <span data-i18n="studio.floor.c2.body">Elenco a tutta pagina, filtri Tutti, Attivi e Sospesi, e su Studio uno o più trainer. Sotto ogni nome: date di presenza e di assenza. Quattro segnali dicono se ci sono schede, storico, biometria e calendario. Il filtro cerca anche sport, limitazioni e mobilità.</span>
+            </li>
+            <li>
+              <strong data-i18n="studio.floor.c3.title">Calendario clienti</strong>
+              <span data-i18n="studio.floor.c3.body">Sedute e appuntamenti, con ricerca e selezione anche multipla dei clienti. Le sedute si distinguono in pianificate, completate e assenze. Il supervisore dispone delle viste giorno, settimana, mese e anno.</span>
+            </li>
+            <li>
+              <strong data-i18n="studio.floor.availability.title">Disponibilità trainer</strong>
+              <span data-i18n="studio.floor.availability.body">In Studio &amp; Gym, da Oggi apri fasce settimanali e calendario mensile dei trainer: giorni liberi, orari per singole giornate e sovrapposizioni. Il supervisore può bloccare gli orari: le modifiche alle fasce settimanali del trainer attendono approvazione; le eccezioni giornaliere sono bloccate, non inviate come richiesta.</span>
+            </li>
+            <li>
+              <strong data-i18n="studio.floor.c4.title">Foto e profilo</strong>
+              <span data-i18n="studio.floor.c4.body">Le foto di clienti, trainer e studio si accendono da Immagini in anagrafica. Ogni utente, anche il supervisore e il trainer, apre la propria anagrafica e i dati biometrici. Su Piano Pro e Studio: Backup totale clienti e Svuota dati clienti, con presa visione e PIN.</span>
+            </li>
+          </ol>
+          <h4 data-i18n="studio.navigation.title">Cinque aree, un profilo attivo</h4>
+          <p data-i18n="studio.navigation.body">Home, Calendario, Dati/Statistiche, Storico e Impostazioni: su telefono la barra è in basso, su tablet è laterale. Selezionare un cliente da analizzare non cambia il profilo trainer o supervisore con cui hai effettuato l’accesso.</p>
+        </div>
+
+        <div class="studio-portal reveal" id="studio-portal">
+          <h3 data-i18n="studio.portal.title">Portale da scrivania</h3>
+          <p data-i18n="studio.portal.body">Anagrafiche, schede e note esercizio da Mac o PC, poi Importa Schede sull’app. Il file si scarica solo con il codice personale dell’abbonamento annuale di Piano Pro o Studio &amp; Gym, da Impostazioni → Trainer Pro. Non vale per il mensile, in prova, né con Free o Athlete Pro. Nel portale, Mobilità compare solo con quel codice; Pilates è incluso con Studio &amp; Gym, mentre con Piano Pro serve il Pacchetto Pilates acquistato. Il programma non contiene le GIF animate: ogni esercizio ha al massimo tre immagini fisse.</p>
+          <form id="studio-portal-form" autocomplete="off">
+            <label for="studio-portal-code" data-i18n="studio.portal.label">Codice del portale</label>
+            <input id="studio-portal-code" name="code" type="text" inputmode="text" autocomplete="off" spellcheck="false" required>
+            <button class="btn btn-primary" type="submit" data-i18n="studio.portal.submit">Scarica il portale</button>
+            <p id="studio-portal-msg" role="status" hidden></p>
+          </form>
+          <p data-i18n="studio.portal.disclaimer">KINEVA FIT Studio è lo stesso strumento dell’app: un diario di allenamento, non un strumento di allenamento. Non fa indicazioni specialistiche. Schede e carichi li scrive chi usa il programma. Con una nota fisica, in fase di attesa, dopo una lunga pausa dall'allenamento o sotto i 18 anni, rivolgiti a un professionista abilitato prima di iniziare.</p>
+          <p data-i18n="studio.portal.images">Le GIF animate restano nell’app. Il programma non le contiene: per ogni esercizio mostra al massimo tre fotogrammi fissi (inizio, metà, fine), con licenza Gym Visual. È vietato estrarli, copiarli, cederli o ridistribuirli, e usarli in modo non conforme a quella licenza. Non sono un catalogo a parte.</p>
         </div>
 
         <div class="marketing-scene marketing-scene--team" aria-hidden="true"></div>

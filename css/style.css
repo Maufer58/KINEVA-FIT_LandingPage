@@ -184,6 +184,11 @@
   padding: 1rem 1.2rem;
   border-radius: 20px;
   background: linear-gradient(110deg, #fff4ed, #e8f7fd);
+  color: var(--ink);
+}
+.promo-studio .studio-scene-banner,
+.promo-studio .studio-scene-banner p {
+  color: var(--ink);
 }
 .studio-scene-banner .fitness-art {
   width: 100%;
